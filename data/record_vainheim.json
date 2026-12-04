@@ -12,6 +12,11 @@
   "summary": "",
   "revision": 1,
   "relationships": [],
+  "themes": {
+    "secondary": [
+      "tinh-tu"
+    ]
+  },
   "sections": [
     {
       "id": "sec_1791816565675_mlsmj3",
