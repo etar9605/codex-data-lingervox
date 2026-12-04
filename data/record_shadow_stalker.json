@@ -8,7 +8,7 @@
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -18,7 +18,7 @@
         {
           "kind": "image",
           "text": "Shadow Stalker",
-          "url": "https://etarbox.onrender.com/static/31cfb3.png"
+          "url": "shadow_stalker"
         }
       ]
     },
@@ -32,7 +32,7 @@
             "STR": "10 (+0)",
             "DEX": "18 (+4)",
             "CON": "17 (+3)",
-            "INT": "16 (+3)\t",
+            "INT": "16 (+3)",
             "WIS": "14 (+2)",
             "CHA": "8 (–1)"
           }
