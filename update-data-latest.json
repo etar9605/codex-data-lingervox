@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.8_1796373477283",
-  "toVersion": "2.1.8",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.8",
+  "packageId": "wu_github_v2.1.9_1796373535843",
+  "toVersion": "2.1.9",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.9",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-04T08:37:57.283Z",
+  "createdAt": "2026-12-04T08:38:55.843Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -1214,7 +1214,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
