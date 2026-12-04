@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.11_1796373969610",
-  "toVersion": "2.1.11",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.11",
+  "packageId": "wu_github_v2.1.12_1796374022091",
+  "toVersion": "2.1.12",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.12",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-04T08:46:09.610Z",
+  "createdAt": "2026-12-04T08:47:02.091Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -2159,7 +2159,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2169,7 +2169,7 @@
             {
               "kind": "image",
               "text": "Shadow Stalker",
-              "url": "https://etarbox.onrender.com/static/31cfb3.png"
+              "url": "shadow_stalker"
             }
           ]
         },
@@ -2183,7 +2183,7 @@
                 "STR": "10 (+0)",
                 "DEX": "18 (+4)",
                 "CON": "17 (+3)",
-                "INT": "16 (+3)\t",
+                "INT": "16 (+3)",
                 "WIS": "14 (+2)",
                 "CHA": "8 (–1)"
               }
