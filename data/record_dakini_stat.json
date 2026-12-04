@@ -8,7 +8,7 @@
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
@@ -18,7 +18,7 @@
         {
           "kind": "image",
           "text": "Dakini",
-          "url": "dakini"
+          "url": "dakini_s_stat"
         }
       ]
     },
