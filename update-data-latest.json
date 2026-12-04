@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.12_1796374022091",
-  "toVersion": "2.1.12",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.12",
+  "packageId": "wu_github_v2.1.13_1796374066941",
+  "toVersion": "2.1.13",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.13",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-04T08:47:02.091Z",
+  "createdAt": "2026-12-04T08:47:46.940Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -464,7 +464,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
@@ -474,7 +474,7 @@
             {
               "kind": "image",
               "text": "Dakini",
-              "url": "dakini"
+              "url": "dakini_s_stat"
             }
           ]
         },
