@@ -3,13 +3,14 @@
   "title": "Chúa Tể Dối Trá",
   "subtitle": "Vị Thần Của Sự Thật & Gian Dối",
   "category": "factions",
-  "typeLabel": "OFFICIAL RECORD · DEITY",
+  "typeLabel": "RECORD · DEITY",
   "aliases": [
     "Vị Thần Hai Mặt",
     "Chúa Tể Đêm Đen"
   ],
   "lead": "Cổ thần quyền năng đứng giữa ranh giới của chân lý và dối lừa, kẻ chi phối những giao ước bí mật nơi đáy vực thẳm.",
-  "revision": 2,
+  "summary": "",
+  "revision": 3,
   "relationships": [
     {
       "targetId": "record_ayinviel",
