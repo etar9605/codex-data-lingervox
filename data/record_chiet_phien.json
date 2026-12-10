@@ -4,13 +4,13 @@
   "subtitle": "Vật Phẩm",
   "category": "items",
   "categoryName": "Vật Phẩm",
-  "typeLabel": "OFFICIAL RECORD · ITEM",
+  "typeLabel": "RECORD · ITEM",
   "aliases": [
     "Fan"
   ],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
