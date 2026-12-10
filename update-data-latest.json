@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.29_1796896944896",
-  "toVersion": "2.1.29",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.29",
+  "packageId": "wu_github_v2.1.30_1796897014838",
+  "toVersion": "2.1.30",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.30",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:02:24.896Z",
+  "createdAt": "2026-12-10T10:03:34.838Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -2924,13 +2924,14 @@
       "title": "Tel-charvia",
       "subtitle": "Phù Thủy Tro Đỏ · Hộ Vệ Ảo Ảnh",
       "category": "characters",
-      "typeLabel": "OFFICIAL RECORD · CHARACTER",
+      "typeLabel": "RECORD · CHARACTER",
       "aliases": [
         "Tro Đỏ",
         "Ma Nữ Tro Rừng"
       ],
       "lead": "Một trong những ma pháp sư cổ xưa nhất còn lưu lại nhân thế, người duy nhất có khả năng xoa dịu cơn cuồng nộ của Ayinviel.",
-      "revision": 2,
+      "summary": "",
+      "revision": 3,
       "relationships": [
         {
           "targetId": "record_ayinviel",
@@ -2973,13 +2974,15 @@
       "title": "Tháp Tro Đỏ",
       "subtitle": "Bí Ẩn Vùng Hoang Mạc Cực Bắc",
       "category": "places",
-      "typeLabel": "OFFICIAL RECORD · LOCATION",
+      "typeLabel": "RECORD · LOCATION",
       "aliases": [
         "Tháp Phù Thủy",
         "Crimson Ash Spire"
       ],
       "lead": "Ngọn tháp sừng sững giữa biển tro xám, nơi những luồng ma lực cổ xưa bảo vệ những linh hồn bị trục xuất khỏi ánh trăng.",
-      "revision": 2,
+      "summary": "",
+      "revision": 3,
+      "relationships": [],
       "sections": [
         {
           "id": "overview",
@@ -3000,11 +3003,11 @@
       "subtitle": "Etar's Manuscript",
       "category": "spells",
       "categoryName": "Ma Thuật",
-      "typeLabel": "OFFICIAL RECORD · SPELL",
+      "typeLabel": "RECORD · SPELL",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3029,13 +3032,15 @@
       "title": "Thuật Thức Thời Quang",
       "subtitle": "Cấm Thuật Phân Thân & Nghịch Chuyển Dòng Chảy",
       "category": "lore",
-      "typeLabel": "OFFICIAL RECORD · LORE",
+      "typeLabel": "RECORD · LORE",
       "aliases": [
         "Ma Pháp Thời Gian",
         "Chrono-Arcana"
       ],
       "lead": "Tri thức ma pháp tối cao cho phép người thi triển can thiệp vào các nhánh rẽ thời gian và duy trì thực thể đa điểm.",
-      "revision": 2,
+      "summary": "",
+      "revision": 3,
+      "relationships": [],
       "sections": [
         {
           "id": "knowledge",
@@ -3056,11 +3061,11 @@
       "subtitle": "Vật Phẩm",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3091,11 +3096,11 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3105,7 +3110,7 @@
             {
               "kind": "image",
               "text": "Tiểu thuyết 6,66",
-              "url": "tieu_thuyet_666"
+              "url": "tieu_thuyet_6_66"
             },
             {
               "kind": "paragraph",
