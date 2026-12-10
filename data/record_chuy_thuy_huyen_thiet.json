@@ -8,7 +8,7 @@
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
@@ -18,7 +18,7 @@
         {
           "kind": "image",
           "text": "Chủy Thủy Huyền Thiết",
-          "url": "chuy_thuy_huyen_thiet"
+          "url": "chuy-thu-huyen-thiet"
         },
         {
           "kind": "paragraph",
