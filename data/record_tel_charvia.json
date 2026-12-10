@@ -3,13 +3,14 @@
   "title": "Tel-charvia",
   "subtitle": "Phù Thủy Tro Đỏ · Hộ Vệ Ảo Ảnh",
   "category": "characters",
-  "typeLabel": "OFFICIAL RECORD · CHARACTER",
+  "typeLabel": "RECORD · CHARACTER",
   "aliases": [
     "Tro Đỏ",
     "Ma Nữ Tro Rừng"
   ],
   "lead": "Một trong những ma pháp sư cổ xưa nhất còn lưu lại nhân thế, người duy nhất có khả năng xoa dịu cơn cuồng nộ của Ayinviel.",
-  "revision": 2,
+  "summary": "",
+  "revision": 3,
   "relationships": [
     {
       "targetId": "record_ayinviel",
