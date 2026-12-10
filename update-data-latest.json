@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.28_1796896891051",
-  "toVersion": "2.1.28",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.28",
+  "packageId": "wu_github_v2.1.29_1796896944896",
+  "toVersion": "2.1.29",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.29",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:01:31.051Z",
+  "createdAt": "2026-12-10T10:02:24.896Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3126,11 +3126,11 @@
       "subtitle": "",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3161,11 +3161,11 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3175,7 +3175,7 @@
             {
               "kind": "image",
               "text": "Trọng Thạch Anh",
-              "url": "trong_thach_anh"
+              "url": "thach_anh_tim"
             },
             {
               "kind": "paragraph",
