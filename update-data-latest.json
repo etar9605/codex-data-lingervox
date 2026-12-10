@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.31_1796897042586",
-  "toVersion": "2.1.31",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.31",
+  "packageId": "wu_github_v2.1.32_1796897100488",
+  "toVersion": "2.1.32",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.32",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:04:02.586Z",
+  "createdAt": "2026-12-10T10:05:00.488Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -2267,11 +2267,11 @@
       "subtitle": "Medium Aberration, Chaotic Neutral",
       "category": "monsters",
       "categoryName": "Ma Vật",
-      "typeLabel": "OFFICIAL RECORD · MONSTER",
+      "typeLabel": "RECORD · MONSTER",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2286,10 +2286,10 @@
             {
               "kind": "stats",
               "stats": {
-                "STR": "18 (+4)\t",
+                "STR": "18 (+4)",
                 "DEX": "20 (+5)",
                 "CON": "20 (+5)",
-                "INT": "18 (+4)\t",
+                "INT": "18 (+4)",
                 "WIS": "18 (+4)",
                 "CHA": "20 (+5)"
               }
@@ -2338,11 +2338,11 @@
       "subtitle": "Large Monstrosity, Unaligned",
       "category": "monsters",
       "categoryName": "Ma Vật",
-      "typeLabel": "OFFICIAL RECORD · MONSTER",
+      "typeLabel": "RECORD · MONSTER",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2402,12 +2402,12 @@
       "category": "subclasses",
       "categoryName": "Vũ Kỹ",
       "categoryName_en": "Dance Technique",
-      "typeLabel": "OFFICIAL RECORD · SUBCLASS",
+      "typeLabel": "RECORD · SUBCLASS",
       "aliases": [],
       "lead": "Các vũ công dòng kiếm tự hào về khả năng chiến đấu của họ hơn hầu hết các vũ công khác, xoay người lao tới bằng cơ thể cũng như lưỡi kiếm và đem đến một vũ điệu chết chóc.",
       "lead_en": "Sword-style dancers take greater pride in their combat skills than most other dancers; they spin and charge forward using both their bodies and their swords, performing a deadly dance.",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2503,13 +2503,13 @@
       "category": "subclasses",
       "categoryName": "Vũ Kỹ",
       "categoryName_en": "Dance Technique",
-      "typeLabel": "OFFICIAL RECORD · SUBCLASS",
+      "typeLabel": "RECORD · SUBCLASS",
       "aliases": [
         "Dòng Hội Huy"
       ],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2547,7 +2547,6 @@
             },
             {
               "kind": "table",
-              "title": "",
               "headers": [
                 "Level",
                 "Spells"
@@ -2650,12 +2649,12 @@
       "category": "subclasses",
       "categoryName": "Vũ Kỹ",
       "categoryName_en": "Dance Technique",
-      "typeLabel": "OFFICIAL RECORD · SUBCLASS",
+      "typeLabel": "RECORD · SUBCLASS",
       "aliases": [],
       "lead": "Không ai biết được những Enchanter mong đợi điều gì. Họ có vô số phép thuật và khả năng. Nghệ thuật khiêu vũ rất phức tạp và tinh tế vì vậy khi đối mặt với một Enchanter, những gì bạn thấy chưa chắc đã là cái bạn nhận được.",
       "lead_en": "No one knows what to expect from an Enchanter. They possess countless spells and abilities. The art of dance is intricate and subtle, so when facing an Enchanter, what you see may not be what you get.",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2752,11 +2751,11 @@
       "category": "subclasses",
       "categoryName": "Vũ Kỹ",
       "categoryName_en": "Dance Technique",
-      "typeLabel": "OFFICIAL RECORD · SUBCLASS",
+      "typeLabel": "RECORD · SUBCLASS",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
