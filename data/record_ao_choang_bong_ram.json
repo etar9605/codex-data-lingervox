@@ -4,11 +4,11 @@
   "subtitle": "Vật Phẩm Ma Thuật",
   "category": "items",
   "categoryName": "Vật Phẩm",
-  "typeLabel": "OFFICIAL RECORD · ARTIFACT",
+  "typeLabel": "RECORD · ARTIFACT",
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 3,
+  "revision": 4,
   "relationships": [],
   "sections": [
     {
@@ -17,7 +17,8 @@
       "blocks": [
         {
           "kind": "image",
-          "url": "ao-choang-bong-ram"
+          "text": "Áo choàng bóng râm",
+          "url": "ao choang bong ram"
         },
         {
           "kind": "paragraph",
