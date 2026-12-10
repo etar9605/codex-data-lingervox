@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.14_1796895185545",
-  "toVersion": "2.1.14",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.14",
+  "packageId": "wu_github_v2.1.15_1796895352503",
+  "toVersion": "2.1.15",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.15",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T09:33:05.545Z",
+  "createdAt": "2026-12-10T09:35:52.503Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -1807,14 +1807,28 @@
       "title": "Nhẫn Ảo Ảnh Isode",
       "subtitle": "Cổ Vật Ký Ức & Tinh Hồn",
       "category": "items",
+      "categoryName": "Vật phẩm ma thuật",
       "typeLabel": "OFFICIAL RECORD · ARTIFACT",
       "aliases": [
         "Nhẫn Isode",
         "Chiếc Nhẫn Ánh Trăng"
       ],
       "lead": "Chiếc nhẫn bạc nạm đá opal mặt trăng mà Ayinviel luôn mang theo bên mình, vật phẩm chứa đựng phần ký ức ấm áp duy nhất của hắn.",
-      "revision": 2,
+      "summary": "",
+      "revision": 3,
+      "relationships": [],
       "sections": [
+        {
+          "id": "sec_1796895182190_pkiudf",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "image",
+              "text": "Nhẫn Ảo Ảnh Isode",
+              "url": "nhan_ao_anh_isode"
+            }
+          ]
+        },
         {
           "id": "powers",
           "title": "Năng lực & Ý nghĩa",
