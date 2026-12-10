@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.38_1796897556129",
-  "toVersion": "2.1.38",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.38",
+  "packageId": "wu_github_v2.1.39_1796897589405",
+  "toVersion": "2.1.39",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.39",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:12:36.129Z",
+  "createdAt": "2026-12-10T10:13:09.405Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -79,7 +79,7 @@
       "subtitle": "Hiền Triết Ảo Ảnh · Á Thần",
       "category": "characters",
       "categoryName": "Nhân Vật",
-      "typeLabel": "OFFICIAL RECORD · DEITY",
+      "typeLabel": "RECORD · DEITY",
       "aliases": [
         "Ngải Nhân",
         "Ngải Nhân Vire",
@@ -91,7 +91,7 @@
       ],
       "lead": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
       "summary": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
-      "revision": 1.001,
+      "revision": 2.001,
       "relationships": [
         {
           "targetId": "record_illiasviel",
