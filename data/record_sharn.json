@@ -4,11 +4,11 @@
   "subtitle": "Medium Aberration, Chaotic Neutral",
   "category": "monsters",
   "categoryName": "Ma Vật",
-  "typeLabel": "OFFICIAL RECORD · MONSTER",
+  "typeLabel": "RECORD · MONSTER",
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -23,10 +23,10 @@
         {
           "kind": "stats",
           "stats": {
-            "STR": "18 (+4)\t",
+            "STR": "18 (+4)",
             "DEX": "20 (+5)",
             "CON": "20 (+5)",
-            "INT": "18 (+4)\t",
+            "INT": "18 (+4)",
             "WIS": "18 (+4)",
             "CHA": "20 (+5)"
           }
