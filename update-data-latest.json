@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.45_1796897870122",
-  "toVersion": "2.1.45",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.45",
+  "packageId": "wu_github_v2.1.46_1796897892574",
+  "toVersion": "2.1.46",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.46",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:17:50.121Z",
+  "createdAt": "2026-12-10T10:18:12.574Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -373,7 +373,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
@@ -383,7 +383,7 @@
             {
               "kind": "image",
               "text": "Chủy Thủy Huyền Thiết",
-              "url": "chuy_thuy_huyen_thiet"
+              "url": "chuy-thu-huyen-thiet"
             },
             {
               "kind": "paragraph",
