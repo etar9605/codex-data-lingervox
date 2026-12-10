@@ -3,13 +3,15 @@
   "title": "Thuật Thức Thời Quang",
   "subtitle": "Cấm Thuật Phân Thân & Nghịch Chuyển Dòng Chảy",
   "category": "lore",
-  "typeLabel": "OFFICIAL RECORD · LORE",
+  "typeLabel": "RECORD · LORE",
   "aliases": [
     "Ma Pháp Thời Gian",
     "Chrono-Arcana"
   ],
   "lead": "Tri thức ma pháp tối cao cho phép người thi triển can thiệp vào các nhánh rẽ thời gian và duy trì thực thể đa điểm.",
-  "revision": 2,
+  "summary": "",
+  "revision": 3,
+  "relationships": [],
   "sections": [
     {
       "id": "knowledge",
