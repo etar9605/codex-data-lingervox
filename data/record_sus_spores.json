@@ -4,11 +4,11 @@
   "subtitle": "Medium Plant, Any Neutral Alignment",
   "category": "monsters",
   "categoryName": "Ma Vật",
-  "typeLabel": "OFFICIAL RECORD · MONSTER",
+  "typeLabel": "RECORD · MONSTER",
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -18,7 +18,7 @@
         {
           "kind": "image",
           "text": "Sú Spores",
-          "url": "sus_spores"
+          "url": "su_spores"
         },
         {
           "kind": "stats",
