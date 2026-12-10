@@ -3,13 +3,15 @@
   "title": "Khế Ước Dối Trá",
   "subtitle": "Bản Giao Ước Bất Khả Hủy Thần Ma",
   "category": "items",
-  "typeLabel": "OFFICIAL RECORD · ARTIFACT",
+  "typeLabel": "RECORD · ARTIFACT",
   "aliases": [
     "Pact of Lies",
     "Giao Ước Máu"
   ],
   "lead": "Văn tự cổ được khắc bằng máu của á thần trên da dê đen cổ đại, trói buộc linh hồn Ayin với vị thần của Sự Thật và Gian Dối.",
-  "revision": 2,
+  "summary": "",
+  "revision": 3,
+  "relationships": [],
   "sections": [
     {
       "id": "clause",
