@@ -4,13 +4,13 @@
   "subtitle": "",
   "category": "places",
   "categoryName": "Địa Điểm",
-  "typeLabel": "OFFICIAL RECORD · PLACE",
+  "typeLabel": "RECORD · PLACE",
   "aliases": [
     "Li Căn"
   ],
   "lead": "Mọi người đều biết đây là một nơi cực kỳ trù phú và giàu có, lưng dựa núi, mặt nhìn sông, còn có hồ Monika xinh đẹp và những vũ công uyển chuyển như nước.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "themes": {
     "secondary": [
@@ -73,11 +73,6 @@
       "id": "sec_1791817173074_tf17b6",
       "title": "Lạc Khởi thị",
       "blocks": [
-        {
-          "kind": "image",
-          "text": "Không Gian Chi Lực",
-          "url": ""
-        },
         {
           "kind": "paragraph",
           "text": "Lạc Khởi tộc nhân nổi tiếng với mái tóc bạch kim bắt mắt, khác biệt với hầu hết những người Li Căn khác. Một vài người trong gia tộc sẽ được truyền thừa đôi mắt màu lam tím sẫm như dải ngân hà vào đêm, những người này có khả năng thao túng một vùng không gian nhỏ, thông thường khi thiên phú này được bộc lộ họ sẽ được dạy dỗ cẩn thận để có thể chế tạo ra những vật phẩm ma thuật có thuộc tính không gian với tác dụng lưu trữ đồ vật.\n\nTất nhiên không phải người nào được dạy cũng học thành tài nhưng đây chính là nguồn gốc khiến Lạc Khởi thị đứng vững gót chân trong Thập Đại Gia Tộc suốt hàng trăm năm."
@@ -154,7 +149,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Phương thị được mệnh danh là gia tộc của những bậc thầy phong thủy và kiến trúc. Không chỉ hiểu biết về địa mạch, người Phương thị còn có khả năng \"nghe\" được âm thanh từ lòng đất, điều này giúp họ xây dựng những công trình kiên cố trường tồn với thời gian.\n\nNgười ta thường truyền tai nhau rằng bất kỳ công trình nào có sự góp mặt của Phương gia đều sẽ mang lại may mắn và phồn thịnh cho chủ nhân. Phương Hàn, một vị đại sư nổi tiếng trong lịch sử, từng là kiến trúc sư chính của Cung điện Hoàng gia hiện tại.\n\nThiên phú này đòi hỏi người dùng phải có một tâm trí thật sự bình ổn. Sự hỗn loạn và tham vọng có thể khiến họ mất đi khả năng cảm nhận thiên nhiên, đây chính là điều mà Phương thị phải tự đấu tranh qua nhiều thế hệ.\n\n"
+          "text": "Phương thị được mệnh danh là gia tộc của những bậc thầy phong thủy và kiến trúc. Không chỉ hiểu biết về địa mạch, người Phương thị còn có khả năng \"nghe\" được âm thanh từ lòng đất, điều này giúp họ xây dựng những công trình kiên cố trường tồn với thời gian.\n\nNgười ta thường truyền tai nhau rằng bất kỳ công trình nào có sự góp mặt của Phương gia đều sẽ mang lại may mắn và phồn thịnh cho chủ nhân. Phương Hàn, một vị đại sư nổi tiếng trong lịch sử, từng là kiến trúc sư chính của Cung điện Hoàng gia hiện tại.\n\nThiên phú này đòi hỏi người dùng phải có một tâm trí thật sự bình ổn. Sự hỗn loạn và tham vọng có thể khiến họ mất đi khả năng cảm nhận thiên nhiên, đây chính là điều mà Phương thị phải tự đấu tranh qua nhiều thế hệ."
         }
       ]
     },
