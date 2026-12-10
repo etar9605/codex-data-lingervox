@@ -4,13 +4,13 @@
   "subtitle": "Etar's Manuscript",
   "category": "spells",
   "categoryName": "Ma Thuật",
-  "typeLabel": "OFFICIAL RECORD · SPELL",
+  "typeLabel": "RECORD · SPELL",
   "aliases": [
     "Keeper’s Word"
   ],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
