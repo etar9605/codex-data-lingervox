@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.43_1796897743936",
-  "toVersion": "2.1.43",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.43",
+  "packageId": "wu_github_v2.1.44_1796897827546",
+  "toVersion": "2.1.44",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.44",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:15:43.936Z",
+  "createdAt": "2026-12-10T10:17:07.546Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -49,7 +49,7 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ARTIFACT",
+      "typeLabel": "RECORD · ARTIFACT",
       "aliases": [],
       "lead": "",
       "summary": "",
