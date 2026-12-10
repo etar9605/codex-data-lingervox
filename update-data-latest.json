@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.23_1796896210406",
-  "toVersion": "2.1.23",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.23",
+  "packageId": "wu_github_v2.1.24_1796896370933",
+  "toVersion": "2.1.24",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.24",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T09:50:10.406Z",
+  "createdAt": "2026-12-10T09:52:50.932Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3923,7 +3923,7 @@
       ],
       "lead": "Một đất nước nhỏ dựa vào phong thổ tươi đẹp cùng tôn giáo phát triển mà tự xưng Vương quốc thánh Zerbrechens.",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3933,7 +3933,6 @@
             {
               "kind": "table",
               "title": "Cổ Thần",
-              "caption": "",
               "headers": [
                 "Tên cổ",
                 "Danh",
@@ -4052,7 +4051,6 @@
             {
               "kind": "table",
               "title": "Tân Thần",
-              "caption": "",
               "headers": [
                 "Danh",
                 "Hiệu",
@@ -4150,7 +4148,7 @@
             {
               "kind": "image",
               "text": "Zerb's map",
-              "url": "zerb_map"
+              "url": "zerbrechens"
             }
           ]
         }
