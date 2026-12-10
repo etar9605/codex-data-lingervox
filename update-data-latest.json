@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.25_1796896795619",
-  "toVersion": "2.1.25",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.25",
+  "packageId": "wu_github_v2.1.26_1796896833501",
+  "toVersion": "2.1.26",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.26",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T09:59:55.619Z",
+  "createdAt": "2026-12-10T10:00:33.500Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3650,13 +3650,15 @@
       "title": "Vụ Nguyệt Thành",
       "subtitle": "Cố Đô Sương Mù & Các Hiệp Sĩ",
       "category": "places",
-      "typeLabel": "OFFICIAL RECORD · LOCATION",
+      "typeLabel": "RECORD · LOCATION",
       "aliases": [
         "Thành Phố Trăng Sương",
         "Cố Đô Vụ Nguyệt"
       ],
       "lead": "Thành phố cổ quanh năm chìm trong màn sương bàng bạc, từng là trung tâm chính trị và quân sự vinh quang của Zerbrechens.",
-      "revision": 2,
+      "summary": "",
+      "revision": 3,
+      "relationships": [],
       "sections": [
         {
           "id": "geography",
@@ -3677,11 +3679,11 @@
       "subtitle": "Medium Beast, Unaligned",
       "category": "monsters",
       "categoryName": "Ma Vật",
-      "typeLabel": "OFFICIAL RECORD · MONSTER",
+      "typeLabel": "RECORD · MONSTER",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
@@ -3733,13 +3735,13 @@
       "subtitle": "Dòng Băng Tuyết",
       "category": "races",
       "categoryName": "Chủng Tộc",
-      "typeLabel": "OFFICIAL RECORD · RACE",
+      "typeLabel": "RECORD · RACE",
       "aliases": [
         "Á Lợi Á Tư"
       ],
       "lead": "Một chủng tộc cực kì hiếm gặp và rất ít xuất hiện trong các tài liệu thông thường. Còn gọi là Á Lợi Á Tư theo ngôn ngữ phương Đông. Mặc dù thượng tôn sức mạnh thể chất nhưng các Yali-yasi chưa bao giờ là những kẻ võ phu ngu ngốc, mỗi một Yali-yasi đều là một chuyên gia trong lĩnh vực của riêng họ mà ít người nào bì kịp.",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "themes": {
         "secondary": [
