@@ -8,7 +8,7 @@
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 3,
+  "revision": 4,
   "relationships": [],
   "sections": [
     {
@@ -17,7 +17,8 @@
       "blocks": [
         {
           "kind": "image",
-          "url": "ban-thao-du-phong"
+          "text": "Bản thảo dự phòng",
+          "url": "ban_thao_du_phong"
         },
         {
           "kind": "paragraph",
