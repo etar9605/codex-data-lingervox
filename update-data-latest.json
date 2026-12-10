@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.33_1796897195018",
-  "toVersion": "2.1.33",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.33",
+  "packageId": "wu_github_v2.1.34_1796897326781",
+  "toVersion": "2.1.34",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.34",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:06:35.018Z",
+  "createdAt": "2026-12-10T10:08:46.781Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -1585,11 +1585,11 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -1620,11 +1620,11 @@
       "subtitle": "Huge Elemental, Unaligned",
       "category": "monsters",
       "categoryName": "Ma Vật",
-      "typeLabel": "OFFICIAL RECORD · MONSTER",
+      "typeLabel": "RECORD · MONSTER",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
@@ -1696,13 +1696,13 @@
       "subtitle": "Vũ Khí",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [
         "Wood Umbrella"
       ],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -1733,11 +1733,11 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -1768,11 +1768,11 @@
       "subtitle": "Vũ Khí Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "themes": {
         "secondary": [
@@ -1808,14 +1808,14 @@
       "subtitle": "Cổ Vật Ký Ức & Tinh Hồn",
       "category": "items",
       "categoryName": "Vật phẩm ma thuật",
-      "typeLabel": "OFFICIAL RECORD · ARTIFACT",
+      "typeLabel": "RECORD · ARTIFACT",
       "aliases": [
         "Nhẫn Isode",
         "Chiếc Nhẫn Ánh Trăng"
       ],
       "lead": "Chiếc nhẫn bạc nạm đá opal mặt trăng mà Ayinviel luôn mang theo bên mình, vật phẩm chứa đựng phần ký ức ấm áp duy nhất của hắn.",
       "summary": "",
-      "revision": 3,
+      "revision": 4,
       "relationships": [],
       "sections": [
         {
@@ -1848,11 +1848,11 @@
       "subtitle": "Vũ Khí",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -1883,11 +1883,11 @@
       "subtitle": "Tiền tệ | Vật liệu",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -1914,11 +1914,11 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -1949,13 +1949,13 @@
       "subtitle": "",
       "category": "places",
       "categoryName": "Địa Điểm",
-      "typeLabel": "OFFICIAL RECORD · PLACE",
+      "typeLabel": "RECORD · PLACE",
       "aliases": [
         "Li Căn"
       ],
       "lead": "Mọi người đều biết đây là một nơi cực kỳ trù phú và giàu có, lưng dựa núi, mặt nhìn sông, còn có hồ Monika xinh đẹp và những vũ công uyển chuyển như nước.",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "themes": {
         "secondary": [
@@ -2018,11 +2018,6 @@
           "id": "sec_1791817173074_tf17b6",
           "title": "Lạc Khởi thị",
           "blocks": [
-            {
-              "kind": "image",
-              "text": "Không Gian Chi Lực",
-              "url": ""
-            },
             {
               "kind": "paragraph",
               "text": "Lạc Khởi tộc nhân nổi tiếng với mái tóc bạch kim bắt mắt, khác biệt với hầu hết những người Li Căn khác. Một vài người trong gia tộc sẽ được truyền thừa đôi mắt màu lam tím sẫm như dải ngân hà vào đêm, những người này có khả năng thao túng một vùng không gian nhỏ, thông thường khi thiên phú này được bộc lộ họ sẽ được dạy dỗ cẩn thận để có thể chế tạo ra những vật phẩm ma thuật có thuộc tính không gian với tác dụng lưu trữ đồ vật.\n\nTất nhiên không phải người nào được dạy cũng học thành tài nhưng đây chính là nguồn gốc khiến Lạc Khởi thị đứng vững gót chân trong Thập Đại Gia Tộc suốt hàng trăm năm."
@@ -2099,7 +2094,7 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Phương thị được mệnh danh là gia tộc của những bậc thầy phong thủy và kiến trúc. Không chỉ hiểu biết về địa mạch, người Phương thị còn có khả năng \"nghe\" được âm thanh từ lòng đất, điều này giúp họ xây dựng những công trình kiên cố trường tồn với thời gian.\n\nNgười ta thường truyền tai nhau rằng bất kỳ công trình nào có sự góp mặt của Phương gia đều sẽ mang lại may mắn và phồn thịnh cho chủ nhân. Phương Hàn, một vị đại sư nổi tiếng trong lịch sử, từng là kiến trúc sư chính của Cung điện Hoàng gia hiện tại.\n\nThiên phú này đòi hỏi người dùng phải có một tâm trí thật sự bình ổn. Sự hỗn loạn và tham vọng có thể khiến họ mất đi khả năng cảm nhận thiên nhiên, đây chính là điều mà Phương thị phải tự đấu tranh qua nhiều thế hệ.\n\n"
+              "text": "Phương thị được mệnh danh là gia tộc của những bậc thầy phong thủy và kiến trúc. Không chỉ hiểu biết về địa mạch, người Phương thị còn có khả năng \"nghe\" được âm thanh từ lòng đất, điều này giúp họ xây dựng những công trình kiên cố trường tồn với thời gian.\n\nNgười ta thường truyền tai nhau rằng bất kỳ công trình nào có sự góp mặt của Phương gia đều sẽ mang lại may mắn và phồn thịnh cho chủ nhân. Phương Hàn, một vị đại sư nổi tiếng trong lịch sử, từng là kiến trúc sư chính của Cung điện Hoàng gia hiện tại.\n\nThiên phú này đòi hỏi người dùng phải có một tâm trí thật sự bình ổn. Sự hỗn loạn và tham vọng có thể khiến họ mất đi khả năng cảm nhận thiên nhiên, đây chính là điều mà Phương thị phải tự đấu tranh qua nhiều thế hệ."
             }
           ]
         },
