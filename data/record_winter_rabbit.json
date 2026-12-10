@@ -8,7 +8,7 @@
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -18,13 +18,13 @@
         {
           "kind": "image",
           "text": "Winter Rabbit",
-          "url": "https://etarbox.onrender.com/static/1h-rabit.png"
+          "url": "winter_rabbit"
         },
         {
           "kind": "stats",
           "stats": {
             "STR": "7 (-2)",
-            "DEX": "10 (+0)\t",
+            "DEX": "10 (+0)",
             "CON": "9 (-1)",
             "INT": "15 (+2)",
             "WIS": "18 (+4)",
