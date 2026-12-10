@@ -3,7 +3,7 @@
   "title": "Kiều Nguyệt Lâm",
   "subtitle": "Nguyệt Mẫu · Lâm Nguyệt Thần",
   "category": "factions",
-  "typeLabel": "OFFICIAL RECORD · GODDESS",
+  "typeLabel": "RECORD · GODDESS",
   "aliases": [
     "Nguyệt Mẫu",
     "Lâm Nguyệt Công Chúa",
@@ -12,28 +12,24 @@
   ],
   "lead": "Nữ thần của mặt trăng và những khu rừng. Cai quản các ánh sáng trong đêm, sự lãng mạn và là vị thần bảo hộ cho những cô gái dưới 27 tuổi.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [
     {
-      "targetRecordId": "",
       "name": "Illiadvier",
       "relation": "Hảo hữu",
       "detail": ""
     },
     {
-      "targetRecordId": "",
       "name": "Tian Xiao",
       "relation": "Hảo hữu",
       "detail": ""
     },
     {
-      "targetRecordId": "",
       "name": "Rate",
       "relation": "???",
       "detail": ""
     },
     {
-      "targetRecordId": "",
       "name": "Tet-enchan",
       "relation": "Đồng niên",
       "detail": ""
