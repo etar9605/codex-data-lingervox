@@ -4,13 +4,13 @@
   "subtitle": "Tri thức thế giới",
   "category": "lore",
   "categoryName": "Tri Thức",
-  "typeLabel": "OFFICIAL RECORD · LORE",
+  "typeLabel": "RECORD · LORE",
   "aliases": [
     "Văn Hải"
   ],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "themes": {
     "secondary": [
@@ -94,8 +94,6 @@
       "blocks": [
         {
           "kind": "table",
-          "title": "",
-          "caption": "",
           "headers": [
             "Tên cổ",
             "Thần Chức"
