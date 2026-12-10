@@ -3,14 +3,15 @@
   "title": "Illiasviel",
   "subtitle": "Hiệp Sĩ Vụ Nguyệt Thứ 12 · Ánh Sáng Isode",
   "category": "characters",
-  "typeLabel": "OFFICIAL RECORD · CHARACTER",
+  "typeLabel": "RECORD · CHARACTER",
   "aliases": [
     "Isode",
     "Hiệp sĩ thứ 12",
     "Nữ Hiệp Sĩ Ánh Trăng"
   ],
   "lead": "Nữ hiệp sĩ kiên định của Zerbrechens, người mang danh hiệu Isode và là ngọn đèn soi sáng cuộc đời tăm tối của Ayinviel.",
-  "revision": 2,
+  "summary": "",
+  "revision": 3,
   "relationships": [
     {
       "targetId": "record_ayinviel",
