@@ -3,13 +3,15 @@
   "title": "Tháp Tro Đỏ",
   "subtitle": "Bí Ẩn Vùng Hoang Mạc Cực Bắc",
   "category": "places",
-  "typeLabel": "OFFICIAL RECORD · LOCATION",
+  "typeLabel": "RECORD · LOCATION",
   "aliases": [
     "Tháp Phù Thủy",
     "Crimson Ash Spire"
   ],
   "lead": "Ngọn tháp sừng sững giữa biển tro xám, nơi những luồng ma lực cổ xưa bảo vệ những linh hồn bị trục xuất khỏi ánh trăng.",
-  "revision": 2,
+  "summary": "",
+  "revision": 3,
+  "relationships": [],
   "sections": [
     {
       "id": "overview",
