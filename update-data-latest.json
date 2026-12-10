@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.26_1796896833501",
-  "toVersion": "2.1.26",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.26",
+  "packageId": "wu_github_v2.1.27_1796896857442",
+  "toVersion": "2.1.27",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.27",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:00:33.500Z",
+  "createdAt": "2026-12-10T10:00:57.442Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3424,11 +3424,11 @@
       "subtitle": "",
       "category": "races",
       "categoryName": "Chủng Tộc",
-      "typeLabel": "OFFICIAL RECORD · RACE",
+      "typeLabel": "RECORD · RACE",
       "aliases": [],
       "lead": "Ma cà rồng có liên quan đến thuật chiêu hồn. Sự tồn tại của họ dựa trên việc rút cạn sinh lực của sinh vật khác để cung cấp năng lượng cho sự tồn tại của bản thân và đặt cuộc sống của chính họ lên trên tất cả các mối quan tâm khác. Về mặt triết học, họ không gò bó mình bằng những quy tắc đạo đức giả tạo mà tin rằng kẻ mạnh có thể và nên lấy những gì họ cần từ kẻ yếu.",
       "summary": "Ma cà rồng có liên quan đến thuật chiêu hồn. Sự tồn tại của họ dựa trên việc rút cạn sinh lực của sinh vật khác để cung cấp năng lượng cho sự tồn tại của bản thân và đặt cuộc sống của chính họ lên trên tất cả các mối quan tâm khác. Về mặt triết học, họ không gò bó mình bằng những quy tắc đạo đức giả tạo mà tin rằng kẻ mạnh có thể và nên lấy những gì họ cần từ kẻ yếu.",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
@@ -3616,11 +3616,11 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
