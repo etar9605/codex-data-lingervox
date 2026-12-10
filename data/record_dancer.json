@@ -7,14 +7,14 @@
   "subtitle_en": "Fluid Movements",
   "category": "classes",
   "categoryName": "Lưu Phái",
-  "typeLabel": "OFFICIAL RECORD · CLASS",
+  "typeLabel": "RECORD · CLASS",
   "aliases": [
     "Vũ Công"
   ],
   "lead": "Các dancer đã tồn tại từ những buổi bình minh đầu tiên trên dòng thời gian, từ khi có âm nhạc. Một số người chỉ đơn thuần là biểu diễn, một số khác lại là những đấu sĩ điêu luyện và một số khác nữa lại có năng khiếu về những ma thuật cầu kỳ. Dancer nào cũng nhanh nhẹn, uyển chuyển và vô dùng duyên dáng.",
   "lead_en": "Dancers have existed since the very dawn of time, ever since music first came into being. Some are simply performers, others are skilled warriors, and still others possess a talent for intricate magic. Every dancer is agile, graceful, and incredibly charming.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -336,7 +336,7 @@
     },
     {
       "id": "sec_1791807450988_wgswe4",
-      "title": " Uyển Chuyển Như Nước",
+      "title": "Uyển Chuyển Như Nước",
       "title_en": "Fluid Movements",
       "blocks": [
         {
@@ -347,29 +347,29 @@
         {
           "kind": "callout",
           "title": "Di Chuyển Duyên Dáng",
-          "body": "Bắt đầu từ level 2, khi dùng dash action, bạn có thể dùng thêm bonus action để thực hiện một loạt các động tác nhào lộn và nhảy múa phức tạp, khiến OA nhắm vào bạn bị dis và cho phép bạn bỏ qua địa hình khó khăn như thể bạn đã ở trên địa hình bình thường. Bắt đầu từ level 11, bạn có thể áp dụng tính năng này để leo trèo cũng như di chuyển trên các bề mặt thẳng đứng mà không bị ngã trong quá trình di chuyển.",
           "title_en": "Graceful Movement",
+          "body": "Bắt đầu từ level 2, khi dùng dash action, bạn có thể dùng thêm bonus action để thực hiện một loạt các động tác nhào lộn và nhảy múa phức tạp, khiến OA nhắm vào bạn bị dis và cho phép bạn bỏ qua địa hình khó khăn như thể bạn đã ở trên địa hình bình thường. Bắt đầu từ level 11, bạn có thể áp dụng tính năng này để leo trèo cũng như di chuyển trên các bề mặt thẳng đứng mà không bị ngã trong quá trình di chuyển.",
           "body_en": "Starting at 2nd level, when you take the Dash action, you can use a bonus action to perform a series of complex acrobatic maneuvers and dance moves. Until the end of your turn, opportunity attacks against you are made with disadvantage, and you can move through difficult terrain as if it were normal terrain.\nStarting at 11th level, you can also use this feature to climb and move across vertical surfaces without falling during the movement."
         },
         {
           "kind": "callout",
           "title": "Túc Thủ Phản Công",
-          "body": "Bắt đầu từ level 3, khi một sinh vật trong vòng 5 feet tính từ bạn tấn công, bạn có thể sử dụng reaction của mình để dex save với DC 8 + to hit mod của mục tiêu với đòn đánh đầu tiên. Khi thành công, đòn đánh đó được xem như đánh trượt vì bạn đã kịp thời né được, sau khi nhận sát thương của các đòn tiếp theo nếu có, bạn có thể di chuyển lùi 10 feet so với kẻ tấn công mà không bị OA. Bắt đầu từ level 9, bạn có thể chọn thực hiện một đòn tấn công chống lại sinh vật khiến bạn đang phải lùi lại. Tính năng này không có tác dụng với các đòn tấn công chí mạng (crit to hit).",
           "title_en": "Evasive Counterstrike",
+          "body": "Bắt đầu từ level 3, khi một sinh vật trong vòng 5 feet tính từ bạn tấn công, bạn có thể sử dụng reaction của mình để dex save với DC 8 + to hit mod của mục tiêu với đòn đánh đầu tiên. Khi thành công, đòn đánh đó được xem như đánh trượt vì bạn đã kịp thời né được, sau khi nhận sát thương của các đòn tiếp theo nếu có, bạn có thể di chuyển lùi 10 feet so với kẻ tấn công mà không bị OA. Bắt đầu từ level 9, bạn có thể chọn thực hiện một đòn tấn công chống lại sinh vật khiến bạn đang phải lùi lại. Tính năng này không có tác dụng với các đòn tấn công chí mạng (crit to hit).",
           "body_en": "Starting at 3rd level, when a creature within 5 feet of you makes an attack against you, you can use your reaction to make a Dexterity saving throw against a DC equal to 8 + the target’s attack modifier for its first attack. On a successful save, the attack misses as you deftly dodge out of the way. After resolving the damage from any subsequent attacks, if any, you can move 10 feet away from the attacker without provoking opportunity attacks.\nStarting at 9th level, you can choose to make an attack against the creature that forced you to retreat.\nThis feature has no effect against critical hits."
         },
         {
           "kind": "callout",
           "title": "Ứng Biến Linh Hoạt",
-          "body": "Bắt đầu từ level 5, khi một sinh vật sử dụng đòn tấn công tầm xa chống lại bạn, bạn có thể sử dụng reaction của mình để dex save với DC 8 + to hit mod của mục tiêu với đòn đánh đầu tiên. Khi thành công, đòn đánh được xem như đánh trượt vì bạn đã kịp thời né được, sau khi nhận sát thương của các đòn tiếp theo nếu có, bạn có thể di chuyển 10 feet sang một bên theo bất kỳ hướng nào. Bắt đầu từ level 11, khi sử dụng khả năng này, bạn có thể cùng lúc cố gắng bắt một thứ phi phép thuật tấn công bạn bằng một cái dex save với DC 12 + dex mod của đối thủ và ném trả bằng một đòn tấn công tầm xa (ranged attack) về phía chúng, với tầm tấn công là khoảng cách giữa bạn và kẻ đã ra đòn. Bất kỳ thứ gì được sử dụng theo cách này đều được tính là vũ khí của Dancer.",
           "title_en": "Graceful Response",
+          "body": "Bắt đầu từ level 5, khi một sinh vật sử dụng đòn tấn công tầm xa chống lại bạn, bạn có thể sử dụng reaction của mình để dex save với DC 8 + to hit mod của mục tiêu với đòn đánh đầu tiên. Khi thành công, đòn đánh được xem như đánh trượt vì bạn đã kịp thời né được, sau khi nhận sát thương của các đòn tiếp theo nếu có, bạn có thể di chuyển 10 feet sang một bên theo bất kỳ hướng nào. Bắt đầu từ level 11, khi sử dụng khả năng này, bạn có thể cùng lúc cố gắng bắt một thứ phi phép thuật tấn công bạn bằng một cái dex save với DC 12 + dex mod của đối thủ và ném trả bằng một đòn tấn công tầm xa (ranged attack) về phía chúng, với tầm tấn công là khoảng cách giữa bạn và kẻ đã ra đòn. Bất kỳ thứ gì được sử dụng theo cách này đều được tính là vũ khí của Dancer.",
           "body_en": "Starting at 5th level, when a creature makes a ranged attack against you, you can use your reaction to make a Dexterity saving throw against a DC equal to 8 + the target’s attack modifier for its first attack. On a successful save, the attack misses as you deftly dodge out of the way. After resolving the damage from any subsequent attacks, if any, you can move 10 feet in any direction.\nStarting at 11th level, when using this ability, you can also attempt to catch a nonmagical object used to attack you by making a Dexterity saving throw against a DC equal to 12 + the attacker’s Dexterity modifier. On a success, you catch the object and throw it back at the attacker as a ranged attack, with a range equal to the distance between you and the attacker. Any object used in this manner counts as a Dancer weapon."
         },
         {
           "kind": "callout",
-          "title": " Nắm Bắt Cơ Hội",
-          "body": "Bắt đầu từ level 9, như một reaction, đối với một đồng minh trong vòng 30 feet bị nhắm mục tiêu bởi một cuộc tấn công cận chiến, bạn có thể di chuyển một nửa speed của mình về phía kẻ đang tấn công họ. Nếu bạn dừng lại trong phạm vi cận chiến của kẻ tấn công, bạn sẽ có adv trong tất cả các cuộc tấn công cận chiến ở turn tiếp theo của mình chống lại sinh vật đó. Bắt đầu từ cấp 11, khi thực hiện khả năng này, bạn có adv trong tất cả các attack (bằng vũ khí hoặc/và phép thuật) chống lại kẻ tấn công cho đến cuối lượt tiếp theo ngay cả khi bạn không dừng lại trong phạm vi cận chiến của kẻ đó.",
+          "title": "Nắm Bắt Cơ Hội",
           "title_en": "Seize the Opportunity",
+          "body": "Bắt đầu từ level 9, như một reaction, đối với một đồng minh trong vòng 30 feet bị nhắm mục tiêu bởi một cuộc tấn công cận chiến, bạn có thể di chuyển một nửa speed của mình về phía kẻ đang tấn công họ. Nếu bạn dừng lại trong phạm vi cận chiến của kẻ tấn công, bạn sẽ có adv trong tất cả các cuộc tấn công cận chiến ở turn tiếp theo của mình chống lại sinh vật đó. Bắt đầu từ cấp 11, khi thực hiện khả năng này, bạn có adv trong tất cả các attack (bằng vũ khí hoặc/và phép thuật) chống lại kẻ tấn công cho đến cuối lượt tiếp theo ngay cả khi bạn không dừng lại trong phạm vi cận chiến của kẻ đó.",
           "body_en": "Starting at 9th level, when an ally within 30 feet of you is targeted by a melee attack, you can use your reaction to move up to half your speed toward the attacker. If you end this movement within the attacker’s melee reach, you have advantage on all melee attacks against that creature during your next turn.\nStarting at 11th level, when you use this ability, you have advantage on all attacks against the attacker, whether made with weapons or spells, until the end of your next turn, even if you do not end your movement within the attacker’s melee reach."
         }
       ]
@@ -398,8 +398,8 @@
         {
           "kind": "callout",
           "title": "Spell knows ở level 1 trở lên",
-          "body": "Bạn biết 3 spell level 1 mà bạn chọn từ spell list của Dancer.\nCột Spell đã biết của bảng Dancer hiển thị khi bạn học thêm các phép thuật Dancer mà bạn chọn. Mỗi phép thuật trong số này phải ở level mà bạn có các spell slots, như được hiển thị trên bảng. Chẳng hạn, khi bạn đạt level 5 trong lưu phái này, bạn có thể học một spell mới ở level 1 hoặc level 2.\nNgoài ra, mỗi khi lên một level Dancer, bạn có thể chọn một trong những spell của Dancer mà bạn biết và thay thế nó bằng một spell khác từ spell list của Dancer, spell này cũng phải ở level mà bạn có spell slots.",
           "title_en": "Spells Known of 1st Level and Higher",
+          "body": "Bạn biết 3 spell level 1 mà bạn chọn từ spell list của Dancer.\nCột Spell đã biết của bảng Dancer hiển thị khi bạn học thêm các phép thuật Dancer mà bạn chọn. Mỗi phép thuật trong số này phải ở level mà bạn có các spell slots, như được hiển thị trên bảng. Chẳng hạn, khi bạn đạt level 5 trong lưu phái này, bạn có thể học một spell mới ở level 1 hoặc level 2.\nNgoài ra, mỗi khi lên một level Dancer, bạn có thể chọn một trong những spell của Dancer mà bạn biết và thay thế nó bằng một spell khác từ spell list của Dancer, spell này cũng phải ở level mà bạn có spell slots.",
           "body_en": "You know three 1st-level spells of your choice from the Dancer spell list.\nThe Spells Known column of the Dancer table shows when you learn additional Dancer spells of your choice. Each of these spells must be of a level for which you have spell slots, as shown on the table. For example, when you reach 5th level in this class, you can learn one new spell of 1st or 2nd level.\nAdditionally, whenever you gain a Dancer level, you can choose one of the Dancer spells you know and replace it with another spell from the Dancer spell list. The new spell must also be of a level for which you have spell slots."
         },
         {
@@ -429,26 +429,26 @@
         {
           "kind": "callout",
           "title": "Dòng Mỵ Vũ",
-          "body": "",
-          "title_en": "Stream of Enchantment"
+          "title_en": "Stream of Enchantment",
+          "body": ""
         },
         {
           "kind": "callout",
           "title": "Dòng Hội Huy",
-          "body": "",
-          "title_en": "Stream of Emblem"
+          "title_en": "Stream of Emblem",
+          "body": ""
         },
         {
           "kind": "callout",
           "title": "Dòng Kiếm Vũ",
-          "body": "",
-          "title_en": "Stream of Blade"
+          "title_en": "Stream of Blade",
+          "body": ""
         },
         {
           "kind": "callout",
           "title": "Dòng Thần Tượng",
-          "body": "",
-          "title_en": "Stream of Idol"
+          "title_en": "Stream of Idol",
+          "body": ""
         }
       ]
     },
