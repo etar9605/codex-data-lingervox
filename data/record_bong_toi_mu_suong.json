@@ -8,7 +8,7 @@
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
@@ -18,7 +18,7 @@
         {
           "kind": "image",
           "text": "Bóng tối mù sương",
-          "url": "bong_toi_mu_suong"
+          "url": "bong-toi-mu-suong"
         },
         {
           "kind": "paragraph",
