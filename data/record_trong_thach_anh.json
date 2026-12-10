@@ -4,11 +4,11 @@
   "subtitle": "Vật Phẩm Ma Thuật",
   "category": "items",
   "categoryName": "Vật Phẩm",
-  "typeLabel": "OFFICIAL RECORD · ITEM",
+  "typeLabel": "RECORD · ITEM",
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -18,7 +18,7 @@
         {
           "kind": "image",
           "text": "Trọng Thạch Anh",
-          "url": "trong_thach_anh"
+          "url": "thach_anh_tim"
         },
         {
           "kind": "paragraph",
