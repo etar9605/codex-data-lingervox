@@ -7,13 +7,13 @@
   "category": "subclasses",
   "categoryName": "Vũ Kỹ",
   "categoryName_en": "Dance Technique",
-  "typeLabel": "OFFICIAL RECORD · SUBCLASS",
+  "typeLabel": "RECORD · SUBCLASS",
   "aliases": [
     "Dòng Hội Huy"
   ],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -51,7 +51,6 @@
         },
         {
           "kind": "table",
-          "title": "",
           "headers": [
             "Level",
             "Spells"
