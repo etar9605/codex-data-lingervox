@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.44_1796897827546",
-  "toVersion": "2.1.44",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.44",
+  "packageId": "wu_github_v2.1.45_1796897870122",
+  "toVersion": "2.1.45",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.45",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:17:07.546Z",
+  "createdAt": "2026-12-10T10:17:50.121Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -301,7 +301,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
@@ -311,7 +311,7 @@
             {
               "kind": "image",
               "text": "Bóng tối mù sương",
-              "url": "bong_toi_mu_suong"
+              "url": "bong-toi-mu-suong"
             },
             {
               "kind": "paragraph",
