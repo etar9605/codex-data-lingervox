@@ -4,11 +4,11 @@
   "subtitle": "Vật Phẩm Ma Thuật",
   "category": "items",
   "categoryName": "Vật Phẩm",
-  "typeLabel": "OFFICIAL RECORD · ITEM",
+  "typeLabel": "RECORD · ITEM",
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -18,7 +18,7 @@
         {
           "kind": "image",
           "text": "Tiểu thuyết 6,66",
-          "url": "tieu_thuyet_666"
+          "url": "tieu_thuyet_6_66"
         },
         {
           "kind": "paragraph",
