@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.27_1796896857442",
-  "toVersion": "2.1.27",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.27",
+  "packageId": "wu_github_v2.1.28_1796896891051",
+  "toVersion": "2.1.28",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.28",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:00:57.442Z",
+  "createdAt": "2026-12-10T10:01:31.051Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3196,11 +3196,11 @@
       "subtitle": "Vũ Khí Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3227,11 +3227,11 @@
       "subtitle": "Vũ Khí Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3258,13 +3258,13 @@
       "subtitle": "Tri thức thế giới",
       "category": "lore",
       "categoryName": "Tri Thức",
-      "typeLabel": "OFFICIAL RECORD · LORE",
+      "typeLabel": "RECORD · LORE",
       "aliases": [
         "Văn Hải"
       ],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "themes": {
         "secondary": [
@@ -3348,8 +3348,6 @@
           "blocks": [
             {
               "kind": "table",
-              "title": "",
-              "caption": "",
               "headers": [
                 "Tên cổ",
                 "Thần Chức"
