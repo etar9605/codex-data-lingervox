@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.40_1796897621891",
-  "toVersion": "2.1.40",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.40",
+  "packageId": "wu_github_v2.1.41_1796897640635",
+  "toVersion": "2.1.41",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.41",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:13:41.891Z",
+  "createdAt": "2026-12-10T10:14:00.635Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -16,11 +16,11 @@
       "subtitle_en": "Magical Item",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -31,7 +31,7 @@
               "kind": "image",
               "text": "Áo Choàng Ẩn Náu",
               "text_en": "Cloak of Concealment",
-              "url": "ao-choang-an-nau"
+              "url": "ao choang an nau"
             },
             {
               "kind": "paragraph",
