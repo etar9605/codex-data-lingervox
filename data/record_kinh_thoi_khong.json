@@ -3,13 +3,15 @@
   "title": "Kính Thời Không",
   "subtitle": "Pháp Bảo Ngưng Đọng Dòng Thời Gian",
   "category": "items",
-  "typeLabel": "OFFICIAL RECORD · ARTIFACT",
+  "typeLabel": "RECORD · ARTIFACT",
   "aliases": [
     "Chronos Mirror",
     "Gương Vỡ Thời Gian"
   ],
   "lead": "Mảnh vỡ từ chiếc gương nguyên thủy có khả năng ngưng đọng khoảnh khắc hiện tại hoặc làm chậm nhịp đập của vạn vật xung quanh.",
-  "revision": 2,
+  "summary": "",
+  "revision": 3,
+  "relationships": [],
   "sections": [
     {
       "id": "usage",
