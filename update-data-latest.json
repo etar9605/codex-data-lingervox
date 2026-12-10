@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.16_1796895667370",
-  "toVersion": "2.1.16",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.16",
+  "packageId": "wu_github_v2.1.17_1796895686835",
+  "toVersion": "2.1.17",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.17",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T09:41:07.370Z",
+  "createdAt": "2026-12-10T09:41:26.835Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3681,7 +3681,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -3691,13 +3691,13 @@
             {
               "kind": "image",
               "text": "Winter Rabbit",
-              "url": "https://etarbox.onrender.com/static/1h-rabit.png"
+              "url": "winter_rabbit"
             },
             {
               "kind": "stats",
               "stats": {
                 "STR": "7 (-2)",
-                "DEX": "10 (+0)\t",
+                "DEX": "10 (+0)",
                 "CON": "9 (-1)",
                 "INT": "15 (+2)",
                 "WIS": "18 (+4)",
