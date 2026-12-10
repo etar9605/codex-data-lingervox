@@ -4,7 +4,7 @@
   "subtitle": "Hiền Triết Ảo Ảnh · Á Thần",
   "category": "characters",
   "categoryName": "Nhân Vật",
-  "typeLabel": "OFFICIAL RECORD · DEITY",
+  "typeLabel": "RECORD · DEITY",
   "aliases": [
     "Ngải Nhân",
     "Ngải Nhân Vire",
@@ -16,7 +16,7 @@
   ],
   "lead": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
   "summary": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
-  "revision": 1.001,
+  "revision": 2.001,
   "relationships": [
     {
       "targetId": "record_illiasviel",
