@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.32_1796897100488",
-  "toVersion": "2.1.32",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.32",
+  "packageId": "wu_github_v2.1.33_1796897195018",
+  "toVersion": "2.1.33",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.33",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:05:00.488Z",
+  "createdAt": "2026-12-10T10:06:35.018Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -2132,13 +2132,13 @@
       "subtitle": "Vũ Khí",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [
         "Silk Ribbon"
       ],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2169,11 +2169,11 @@
       "subtitle": "Medium Moon Elf, Neutral",
       "category": "monsters",
       "categoryName": "Ma Vật",
-      "typeLabel": "OFFICIAL RECORD · MONSTER",
+      "typeLabel": "RECORD · MONSTER",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
