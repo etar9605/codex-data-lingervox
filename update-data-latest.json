@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.24_1796896370933",
-  "toVersion": "2.1.24",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.24",
+  "packageId": "wu_github_v2.1.25_1796896795619",
+  "toVersion": "2.1.25",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.25",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T09:52:50.932Z",
+  "createdAt": "2026-12-10T09:59:55.619Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3917,13 +3917,13 @@
       "subtitle": "",
       "category": "places",
       "categoryName": "Quốc Gia",
-      "typeLabel": "OFFICIAL RECORD · Country",
+      "typeLabel": "RECORD · Country",
       "aliases": [
         "Toái Mộng Linh Uyên"
       ],
       "lead": "Một đất nước nhỏ dựa vào phong thổ tươi đẹp cùng tôn giáo phát triển mà tự xưng Vương quốc thánh Zerbrechens.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
