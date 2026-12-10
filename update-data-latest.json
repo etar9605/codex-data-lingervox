@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.30_1796897014838",
-  "toVersion": "2.1.30",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.30",
+  "packageId": "wu_github_v2.1.31_1796897042586",
+  "toVersion": "2.1.31",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.31",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-10T10:03:34.838Z",
+  "createdAt": "2026-12-10T10:04:02.586Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -2838,11 +2838,11 @@
       "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "categoryName": "Vật Phẩm",
-      "typeLabel": "OFFICIAL RECORD · ITEM",
+      "typeLabel": "RECORD · ITEM",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2873,11 +2873,11 @@
       "subtitle": "Medium Plant, Any Neutral Alignment",
       "category": "monsters",
       "categoryName": "Ma Vật",
-      "typeLabel": "OFFICIAL RECORD · MONSTER",
+      "typeLabel": "RECORD · MONSTER",
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
@@ -2887,7 +2887,7 @@
             {
               "kind": "image",
               "text": "Sú Spores",
-              "url": "sus_spores"
+              "url": "su_spores"
             },
             {
               "kind": "stats",
