@@ -6,11 +6,12 @@
   "typeLabel": "RECORD · DEITY",
   "aliases": [
     "Vị Thần Hai Mặt",
-    "Chúa Tể Đêm Đen"
+    "Chúa Tể Đêm Đen",
+    "Yi Ling"
   ],
   "lead": "Cổ thần quyền năng đứng giữa ranh giới của chân lý và dối lừa, kẻ chi phối những giao ước bí mật nơi đáy vực thẳm.",
-  "summary": "",
-  "revision": 3,
+  "summary": "Vị thần của dối trá và sự thật. Cai quản giả kim thuật và ảo ảnh. Bảo hộ cho những \"outlander\".",
+  "revision": 4,
   "relationships": [
     {
       "targetId": "record_ayinviel",
