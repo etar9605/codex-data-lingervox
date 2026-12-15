@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_loan_tu_khao",
+  "title": "Loạn Tự Khảo",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124844_3tofzy",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level divination. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S\n**Duration:** Concentration, up to 10 min\n**Description:** Quyền thuật này cho phép bạn phát hiện ra hào quang của các chaotic creatures, clerics of chaotic deities, chaotic spells, và chaotic magic items. Bạn dễ bị ảnh hưởng bởi hào quang hỗn loạn áp đảo nếu bạn là một sinh vật Law.\n\nNgược lại, bạn cũng có thể phát hiện ra các sinh vật, phép thuật, vật phẩm ma thuật thuộc Law và dễ bị ảnh hưởng bởi hào quang nguyên tắc áp đảo nếu bạn là sinh vật chaotic.\n\nPhạm vi hình nón bán kính 30ft tính từ bạn.\n\nQuyền thuật có thể xuyên qua hầu hết các rào cản, nhưng nó bị chặn bởi 1 foot đá, 1 inch kim loại thông thường, một tấm chì mỏng hoặc 3 foot gỗ hoặc đất."
+        }
+      ]
+    }
+  ]
+}

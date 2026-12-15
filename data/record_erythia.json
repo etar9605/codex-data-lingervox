@@ -1,0 +1,97 @@
+{
+  "operation": "update",
+  "recordId": "record_erythia",
+  "title": "Erythia",
+  "subtitle": "Kẻ Kế Thừa Ác Ma",
+  "category": "factions",
+  "typeLabel": "RECORD · GODDESS",
+  "aliases": [],
+  "lead": "Nữ thần Erythia - Kẻ kế thừa ác ma - là con gái của thần tình yêu Illiadvier, được biết đến như vị tân thần không có người thờ phụng.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124886_br3n45",
+      "title": "Mô tả",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Trong lời kể của tín đồ, Erythia từng xuất hiện dưới hình dạng một cô gái có mái tóc màu bạch kim dài chấm đất và làn da nhợt nhạt, trên mặt có một vài miếng vảy bạc như da rắn, thân hình quyến rũ, chân có móng sắc, cưỡi trên lưng một con rắn khổng lồ màu trắng với đôi mắt màu hổ phách. Trong một vài lời truyền miệng khác, Erythia lại mang hình dáng to lớn với đôi cánh ác ma màu xám bạc, nửa trên là người và nửa thân dưới là rắn."
+        }
+      ]
+    },
+    {
+      "id": "sec_1797361124893_tal2dl",
+      "title": "Cõi thiêng liêng",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Chưa một ai từng nghe nói về bất cứ nơi nào được coi như cõi thiêng liêng của Erythia, ngay cả vị tín đồ thân cận nhất của cô - một á thần vì yêu mà can tâm tình nguyện trở thành tín đồ vô điều kiện ngay từ khi cô chưa có bất cứ tín đồ nào cũng không biết điều này."
+        }
+      ]
+    },
+    {
+      "id": "sec_1797361124900_ztbk8x",
+      "title": "Các mối quan hệ",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "**Á thần rừng tuyết Ilad**"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kẻ được thế nhân gọi là Odnoliub, tín đồ đầu tiên của Erythia, vốn là một eladrin mùa đông sinh sống trong rừng tuyết của dãy Helerius có tuổi thọ đến vài trăm năm. Mạnh mẽ và lạnh lùng, sức mạnh của anh đã tiệm cận một vị thần nhưng vì cơ duyên với Erythia mà từ bỏ ngưỡng cửa để bước vào Biển Sao phía cuối con đường luân hồi."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Chúa tể dối trá**"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Vị thần nhắm đến khả năng thao túng linh hồn bẩm sinh của Erythia khiến cô bị cha - Thần tình yêu Illiadvier - giấu trong một hầm ngục vô danh tại Vainheim ngay từ khi sinh ra. Đây chính là lý do lớn nhất khiến Erythia là một vị thần không được biết đến và thờ phụng."
+        }
+      ]
+    },
+    {
+      "id": "sec_1797361124907_r4ou89",
+      "title": "Thần lực",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Erythia cai quản một nhánh của hành lang luân hồi, dẫn dắt những linh hồn lưu lạc trở về đúng với dòng chảy luân hồi trong phạm vi mà mình cai quản."
+        }
+      ]
+    },
+    {
+      "id": "sec_1797361124914_e7d02p",
+      "title": "Thiên tính",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Erythia là một vị thần trung lập. Phần lớn lý do là vì cô chưa từng được trưởng thành như một vị thần bình thường và chưa từng tiếp xúc với thế giới bên ngoài."
+        }
+      ]
+    },
+    {
+      "id": "sec_1797361124921_9d0ktr",
+      "title": "Không còn là \"Vị thần không được thờ phụng\"",
+      "blocks": []
+    },
+    {
+      "id": "sec_1797361124928_o1tvds",
+      "title": "Không còn là vị thần vô danh trong hầm ngục",
+      "blocks": []
+    },
+    {
+      "id": "sec_1797361124928_credit",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Tạo bởi: Ai đó từng có biệt danh discord là Catt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_hoat_tac",
+  "title": "Hoạt Tác",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124837_ri60kw",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 90ft\n**Components:** V, S\n**Duration:** 1 min\n**Description:** Bạn có thể tạo hiệu ứng động cho một đối tượng giống như dây thừng và không có sự sống. Kích cỡ giả định một sợi dây có đường kính 1 inch.\n\nGiảm 50% chiều dài tối đa cho mỗi inch độ dày bổ sung và tăng 50% cho mỗi lần giảm một nửa đường kính của dây.\n\nCác lệnh có thể là “cuộn” (tạo thành một chồng cuộn gọn gàng), “cuộn và thắt nút”, “vòng”, “vòng và thắt nút”, “buộc và thắt nút” và các lệnh đối lập của tất cả các lệnh trên (ví dụ như “tháo cuộn\"). Bạn có thể đưa ra một mệnh lệnh mỗi round dưới dạng move, như thể chỉ đạo một phép thuật đang hoạt động.\n\nSợi dây chỉ có thể quấn quanh một sinh vật hoặc một vật thể trong phạm vi 1 foot so với nó vì vậy nó phải được ném gần mục tiêu đã định. Làm như vậy yêu cầu một tấn công tầm xa thành công (phạm vi tăng thêm 10 feet). Một sợi dây có đường kính 1 inch điển hình có AC 10 và yêu cầu STR check DC 23 để làm đứt nó. Sợi dây không gây sát thương, nhưng nó có thể được sử dụng làm dây nhảy hoặc khiến một đối thủ đơn lẻ không thể DEX save khi trúng phép thuật.\n\nBản thân sợi dây và bất kỳ nút thắt nào buộc trong đó không phải là phép thuật.\n\nQuyền thuật này +2 cho bất kỳ lần check nào để sử dụng dây sau khi đã chuyển đổi.\n\nQuyền thuật này không thể làm động các đồ vật được mang hoặc đeo bởi một sinh vật."
+        }
+      ]
+    }
+  ]
+}

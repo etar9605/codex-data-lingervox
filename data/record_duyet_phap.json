@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_duyet_phap",
+  "title": "Duyệt Pháp",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124704_ytahyo",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Cantrip divination. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Self\n**Components:** V, S, M (Một lăng kính hoặc tinh thể trong suốt)\n**Duration:** 10 min\n**Description:** Bằng Duyệt Pháp, bạn có thể giải mã những dòng chữ ma thuật trên các đồ vật mà nếu đọc bình thường sẽ không thể hiểu được. Việc giải mã này thường không gọi ra các phép thuật trong văn bản đó trừ trường hợp cuộn giấy hoặc vật thể đó bị nguyền rủa.\n\nSau khi dùng Duyệt Pháp và bạn đã đọc được dòng chữ ma thuật thì sau đó bạn có thể đọc lại dòng chữ mà không cần dùng Duyệt Pháp một lần nữa.\n\nBạn có thể đọc với tốc độ 250 từ mỗi phút. Quyền thuật này cho phép bạn giám định một Glyph of warding với INT check DC 13, một Greater glyph of warding với DC 16 hoặc bất kỳ phép thuật thuộc loại tạo ra biểu tượng nào yêu cầu INT check với DC 10 + spell level.\n\nDuyệt Pháp có thể có tác dụng vĩnh viễn với một phép thuật vĩnh viễn."
+        }
+      ]
+    }
+  ]
+}

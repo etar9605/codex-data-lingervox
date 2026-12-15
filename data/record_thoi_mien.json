@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_thoi_mien",
+  "title": "Thôi Miên",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124858_avuz87",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*2nd level enchantment. (Vô Nhân, Vũ Công)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S\n**Duration:** 1 min\n**Description:** Cử chỉ và thần chú của bạn mê hoặc những sinh vật xung quanh, khiến chúng phải WIS save hoặc dừng lại và ngây người nhìn bạn. Bạn có thể sử dụng sự ngây ngẩn của chúng để làm cho các đề xuất và yêu cầu của bạn nghe có vẻ hợp lý hơn. Roll 4d10 để xem tổng số HP của các sinh vật mà bạn tác động. Sinh vật có ít HP hơn bị ảnh hưởng trước sinh vật có nhiều HP hơn. Chỉ những sinh vật có thể nhìn hoặc nghe thấy bạn mới bị ảnh hưởng, nhưng chúng không cần phải hiểu bạn mới bị thôi miên.\n\nNếu bạn sử dụng quyền thuật này trong combat, mỗi mục tiêu sẽ được thêm 1d4 khi save. Nếu quyền thuật chỉ ảnh hưởng đến một sinh vật duy nhất không tham chiến vào thời điểm đó, thì save của nó trừ 1d4.\n\nTrong khi đối tượng bị mê hoặc bởi quyền thuật này, nó phản ứng như thể nó có thái độ thân thiện hơn với bạn. Điều này cho phép bạn thực hiện một yêu cầu duy nhất đối với sinh vật bị ảnh hưởng (miễn là bạn có thể giao tiếp với nó). Yêu cầu phải ngắn gọn và hợp lý. Ngay cả sau khi quyền thuật kết thúc, sinh vật vẫn giữ thái độ mới đối với bạn, nhưng chỉ áp dụng với yêu cầu cụ thể đó.\n\nMột sinh vật fail save sẽ không nhớ rằng bạn đã cố gắng thôi miên nó."
+        }
+      ]
+    }
+  ]
+}

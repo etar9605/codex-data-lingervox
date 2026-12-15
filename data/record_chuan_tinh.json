@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_chuan_tinh",
+  "title": "Chuẩn Tính",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124809_3g3xek",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Mực viết)\n**Duration:** 10 min\n**Description:** Quyền thuật này cho phép bạn vẽ ký tự thần bí của riêng bạn lên mỗi vũ khí mà bạn muốn cường hóa. Vũ khí được cường hóa bằng cách này có phạm vi hiệu ứng hoặc tầm đánh tăng gấp đôi."
+        }
+      ]
+    }
+  ]
+}

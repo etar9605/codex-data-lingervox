@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_thach_vu",
+  "title": "Thạch Vũ",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124760_mmvumb",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level evocation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 round\n**Range:** 120ft\n**Components:** V, S, M (Một miếng ngọc trị giá ít nhất 5 gp)\n**Duration:** Instantaneous\n**Description:** Bạn tạo ra một cơn mưa đá gây sát thương cho sinh vật và đồ vật trong phạm vi hình trụ bán kính 5ft, cao 40ft.\n\nSinh vật trong phạm vi ảnh hưởng của phép thuật phải Dex save chịu 2d8 bludgeoning damage, fail save nhận một nửa sát thương.\n\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d8 bludgeoning damage và thêm 5ft bán kính cho mỗi cấp."
+        }
+      ]
+    }
+  ]
+}

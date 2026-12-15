@@ -8,7 +8,7 @@
   "aliases": [
     "Văn Hải"
   ],
-  "lead": "",
+  "lead": "Xứ sở đào tạo ra thần linh lại trở thành vùng đất ngay cả thần linh cũng không thể bảo hộ được.",
   "summary": "",
   "revision": 2,
   "relationships": [],
@@ -22,6 +22,11 @@
       "id": "sec_1791816565675_mlsmj3",
       "title": "",
       "blocks": [
+        {
+          "kind": "image",
+          "text": "Vainheim",
+          "url": "vainheim"
+        },
         {
           "kind": "paragraph",
           "text": "Một thế giới được kiến thiết bởi Đấng Sáng Tạo Toru. Lấy học viện Vainheim làm trung tâm, ở đây không có quốc gia, không có quận huyện, không có quân chủ. Dưới sự quản lý trực tiếp của Toru Lord, thế giới Vainheim từ một hạt giống sao nhỏ bé chậm rãi trở thành miền đất hứa mà mọi thần linh đều muốn ghé thăm một lần."

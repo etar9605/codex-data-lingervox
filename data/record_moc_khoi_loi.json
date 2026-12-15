@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_moc_khoi_loi",
+  "title": "Mộc Khôi Lỗi",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124795_tmqa6w",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Hỗn hợp bột chu sa và hạt đào xay)\n**Duration:** Concentration, up to 1 min\n**Description:** Quyền thuật này làm cho một vật thể bằng gỗ có kích thước small hoặc smaller khả năng di chuyển và trông như có sự sống, sau đó khiến nó ngay lập tức tấn công bất kỳ ai hoặc bất cứ thứ gì bạn chỉ định ban đầu. Các đồ vật bằng gỗ trở thành con rối bằng quyền thuật này sử dụng thuộc tính của Arrowplant. Câu thần chú không thể làm động các đồ vật được mang hoặc đeo bởi một sinh vật."
+        }
+      ]
+    }
+  ]
+}

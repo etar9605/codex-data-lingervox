@@ -1,0 +1,14 @@
+{
+  "operation": "update",
+  "recordId": "record_tet_enchan",
+  "title": "Tet-enchan",
+  "subtitle": "",
+  "category": "factions",
+  "typeLabel": "RECORD · DEITY",
+  "aliases": [],
+  "lead": "Vị thần của trò chơi và trẻ em. Cai quản dòng chảy phép thuật. Bảo hộ cho Cổng Tinh Linh.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": []
+}

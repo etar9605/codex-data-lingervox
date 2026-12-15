@@ -1,0 +1,17 @@
+{
+  "operation": "update",
+  "recordId": "record_seedweaver",
+  "title": "Người gieo hạt",
+  "title_en": "Seedweaver",
+  "subtitle": "Seedweaver",
+  "category": "classes",
+  "typeLabel": "RECORD · CLASS",
+  "aliases": [
+    "Seedweaver"
+  ],
+  "lead": "Khi một Seedweaver bước vào chiến trường, đất đai bắt đầu tơi xốp, cây cối sẽ sinh sôi. Dây leo siết chặt kẻ địch, nấm độc lan ra khắp nơi, và những cây ăn thịt khổng lồ trồi lên từ lòng đất. Đồng minh được chữa lành bởi cây thuốc trong khi kẻ thù bị nuốt chửng bởi những chiếc gai nhọn chết chóc.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": []
+}

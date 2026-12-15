@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_mat_hieu",
+  "title": "Mật Hiệu",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124865_v4ixia",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level enchantment. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** S\n**Duration:** 1 min\n**Description:** Sử dụng các phương tiện phi ngôn ngữ, bạn có thể truyền đạt một thông điệp đơn giản tới một sinh vật có trí thông minh khác trong phạm vi. Chỉ cần vẫy tay, đặt một cuộn giấy lên bàn, nhướng mày hoặc làm bất kỳ dấu hiệu nào khác, quyền thuật cho phép đối tượng mục tiêu hiểu được bất kỳ ý nghĩ hoàn chỉnh nào gồm 25 từ trở xuống, miễn là bạn và mục tiêu có thể giao tiếp với nhau.\n\nBạn không thể gửi tin nhắn bằng lời nói nếu bạn không nói được ngôn ngữ của mục tiêu nhưng có thể truyền tải một cảm xúc đơn giản (chẳng hạn như “giúp đỡ” hoặc “nguy hiểm”).\n\nBạn có thể sử dụng câu thần chú này ngay cả khi bạn bị trói và bịt miệng, miễn là sự tập trung vào người của bạn."
+        }
+      ]
+    }
+  ]
+}

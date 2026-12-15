@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_vu_the",
+  "title": "Vụ Thê",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124753_pmh5m1",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 round\n**Range:** Touch\n**Components:** V, S, M (Một đám cháy từ gỗ màu xanh)\n**Duration:** 1 min\n**Description:** Bạn tạo ra một chiếc thang dài tới 40ft và rộng 10ft được tạo hình từ khói tỏa ra từ ngọn lửa khi bạn niệm chú.\n\nThang khói hầu như không có trọng lượng và có thể dễ dàng thay đổi độ dài. Luôn ổn định và cứng nhắc, thang không cần điểm tựa hay vật gì để dựa vào mà chỉ cần đặt vào vị trí mong muốn và leo lên.\n\nBằng cách thi triển lại phép thuật này, thang khói hiện có trước đó sẽ biến mất và tạo ra một chiếc thang mới."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_yeu_thu",
+  "title": "Yêu Thứ",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124802_l0zsbn",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level necromancy. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S, M (Một con dao găm)\n**Duration:** 1 round\n**Description:** Bạn sử dụng câu thần chú này lên bất kỳ vũ khí hai tay có cán bằng gỗ nào (chẳng hạn như rìu lớn) hoặc bất kỳ vũ khí có cán bằng gỗ nào (chẳng hạn như giáo dài hoặc đao). Lần tiếp theo vũ khí đó được sử dụng để thực hiện một cuộc tấn công cận chiến, vũ khí sẽ tấn công người sử dụng bằng attack của chính người đó.\n\nNgười tấn công không nhận được cảnh báo hoặc biết về tác dụng của pháp thuật đối với vũ khí của mình và sát thương tự gây ra không thể giảm một cách có ý thức hoặc chuyển thành sát thương không gây chết người (non-lethal). Khi vũ khí tấn công người sử dụng nó (dù thành công hay không) thì pháp thuật cũng sẽ hết hiệu lực ngay sau đó.\n\nQuyền thuật có thể áp dụng vào một loại vũ khí có kích thước bất kỳ miễn là người chủ thường sử dụng nó.\n\nVũ khí ma thuật (magic weapon) bị nhắm mục tiêu bởi quyền thuật này sẽ được Wis save. Vũ khí sử dụng Wis save của chính nó hoặc của người sử dụng nó, chọn cái cao hơn."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_bi_an",
+  "title": "Bí Ấn",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124697_d32hn9",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Cantrip divination. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S\n**Duration:** Permanent\n**Description:** Quyền thuật này cho phép bạn ghi không quá sáu từ Li Ngữ (Liyu) hoặc kí tự cá nhân lên bất kỳ chất liệu nào mà không tổn hại đến đến chất liệu đó. Văn bản có thể được nhìn thấy hoặc tàng hình. Detect Magic sẽ làm những ký tự tàng hình này phát sáng và có thể nhìn thấy được mặc dù không nhất thiết sẽ hiểu được. See invisibility, true seeing, một gem of seeing, hoặc a robe of eyes cũng cho phép nhìn thấy những ký tự vô hình này.\n\nQuyền thuật Duyệt Pháp sẽ đọc được các chữ, nếu có. Bí Ấn không thể bị dispelled nhưng có thể bị xóa bỏ bởi chủ nhân Bí Ấn hoặc một phép thuật xóa bỏ.\n\nNếu Bí Ấn được viết trên một sinh vật sống, sự mài mòn của môi trường bình thường sẽ làm nó mờ dần trong vòng một tháng. Bí Ấn này phải được thi triển trước khi thi triển những phép thuật loại triệu hồi lập tức trên cùng một đối tượng."
+        }
+      ]
+    }
+  ]
+}

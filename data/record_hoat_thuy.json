@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_hoat_thuy",
+  "title": "Hoạt Thủy",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124774_dmvdg1",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Một lọ nước suối tinh khiết pha với dầu chu sa)\n**Duration:** Concentration, up to 1 min\n**Description:** Quyền thuật này cho phép bạn tạo hoạt cảnh cho nước, khối nước này có HP gấp đôi một vật thể có cùng kích thước và độ cứng bằng 0."
+        }
+      ]
+    }
+  ]
+}

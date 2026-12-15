@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_nga_quy_quang",
+  "title": "Ngạ Quỷ Quang",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124830_b8z4cu",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level necromancy. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 100ft\n**Components:** V, S, M (Một ít photpho)\n**Duration:** Concentration, up to 1 min\n**Description:** Bạn tạo ra một vầng hào quang màu xanh lục ma quái ở một điểm mà bạn chọn trong phạm vi. Ánh sáng khiến các sinh vật trong hình cầu bán kính 30 feet bị sợ hãi trừ khi chúng thành công WIS save. Ánh sáng có thể được định hình thành bất kỳ dạng nào có kích thước trung bình hoặc nhỏ và có thể di chuyển với tốc độ 30 feet miễn là bạn duy trì sự tập trung.\n\nHình dạng của ánh sáng ma có thể thay đổi bất cứ lúc nào trong thời gian của quyền thuật như một free action."
+        }
+      ]
+    }
+  ]
+}

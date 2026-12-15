@@ -23,6 +23,11 @@
       "title": "Ngoại hình",
       "blocks": [
         {
+          "kind": "image",
+          "text": "Yali-yasi",
+          "url": "yali_yasi"
+        },
+        {
           "kind": "paragraph",
           "text": "Đa số các Yali-yasi đều có chiều cao vượt trội người bình thường, làn da ngăm xám và rất nhiều hình xăm trên cơ thể. Đôi tai nhọn của họ thường khiến người khác tưởng rằng họ là Elf, nhưng không giống như Elf các Yali-yasi thường đeo nhiều trang sức trên tai và ngón tay của mình. Trang sức có ý nghĩa quan trọng trong văn hóa chủng tộc nói chung và mang tính biểu tượng bộ tộc nói riêng.\n\nNgười Yali-yasi sinh ra đã có hình vẽ trên cơ thể, những hình này chỉ chiếm một phần diện tích rất nhỏ và thường khác nhau ở mỗi cá nhân. Thông thường sau khi trải qua lễ trưởng thành, các Yali-yasi sẽ tự xăm thêm các hình mà mình mong muốn."
         }

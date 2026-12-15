@@ -1,0 +1,106 @@
+{
+  "operation": "update",
+  "recordId": "record_ban_thao_du_ngu",
+  "title": "Bản thảo Du Ngữ",
+  "title_en": "Lingervox Scripts",
+  "subtitle": "Lingervox Scripts",
+  "category": "lore",
+  "categoryName": "Tri Thức",
+  "typeLabel": "RECORD · LORE",
+  "aliases": [],
+  "lead": "Tập giấy này là ghi chép viết tay cổ xưa - những lời nói không còn chiếc lưỡi nào nhớ nổi, thế nhưng chính thế giới vẫn còn tuân theo.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124942_4rfd08",
+      "title": "Lời tựa",
+      "blocks": [
+        {
+          "kind": "image",
+          "text": "Bản thảo Du Ngữ",
+          "url": "ban_thao_du_ngu"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Bản thảo Du Ngữ hay bản thảo của những ngôn từ phiêu đãng. Tập giấy này là ghi chép viết tay cổ xưa - những lời nói không còn chiếc lưỡi nào nhớ nổi, thế nhưng chính thế giới vẫn còn tuân theo."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lingervox Scripts or the Chronicle of Wandering Words. This folio is a record of ancient hand-written lore — words no living tongue remembers, yet which the world itself still obeys."
+        }
+      ]
+    },
+    {
+      "id": "sec_1797361124949_wbmxu4",
+      "title": "No.6 - Inky Arbiter",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Inky Arbiter không phải một kẻ địch có thể hạ gục bằng sức mạnh thuần túy. Trận chiến với Inky Arbiter là bài kiểm tra về nhịp độ, vị trí và sự phối hợp của cả đội."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Lõi mực được bảo vệ**"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Inky Arbiter được bao bọc trong một bình mực sống gần như không thể xuyên thủng bằng những đòn đánh thông thường. Trong phần lớn thời gian, các đòn tấn công sẽ không chạm được vào bản thể thật, trừ khi đội hình tìm ra cách phá vỡ lớp bảo vệ này."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đừng vội dồn sát thương. Quan sát cách cơ chế phòng thủ của nó phản ứng với các đòn đánh."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Mưa mực ăn mòn**"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Theo chu kỳ, Inky Arbiter sẽ gọi xuống một cơn mưa mực quy mô lớn, trừng phạt bất kỳ ai đứng sai vị trí. Sát thương của hiện tượng này không cố định và sẽ trở nên nguy hiểm hơn nếu cả đội tụ tập hoặc xử lý kém."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tách đội hợp lý và chuẩn bị đường rút là chìa khóa sống còn."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Ấn ký phá khiên**"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trước mỗi đợt mưa mực, những ấn ký phát sáng sẽ xuất hiện rải rác trên chiến trường. Chúng không chỉ là nơi trú ẩn an toàn, mà còn là cơ hội duy nhất để làm suy yếu lớp bảo vệ của Inky Arbiter."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đứng đúng chỗ, đúng lúc – cả đội phải phối hợp. Một người đứng sai có thể khiến cả nhóm trả giá."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Áp lực thời gian**"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Trận đấu không cho phép kéo dài vô hạn. Nếu đội hình do dự quá lâu, Inky Arbiter sẽ mất kiên nhẫn và giải phóng toàn bộ năng lượng tích tụ trong một đòn trừng phạt hủy diệt."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Chần chừ đồng nghĩa với tự sát. Đây là cuộc đua với thời gian."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Khi mực sôi sục**"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nếu đội hình sống sót sau cao trào, Inky Arbiter sẽ biến đổi. Thứ xuất hiện sau đó không còn là thực thể mực tĩnh lặng ban đầu nữa."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đừng coi đây là phần thưởng cho chiến thắng – đó là giai đoạn sinh tồn cuối cùng."
+        }
+      ]
+    }
+  ]
+}

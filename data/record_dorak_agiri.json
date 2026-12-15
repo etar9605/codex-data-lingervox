@@ -1,0 +1,14 @@
+{
+  "operation": "update",
+  "recordId": "record_dorak_agiri",
+  "title": "Dorak Agiri",
+  "subtitle": "",
+  "category": "factions",
+  "typeLabel": "RECORD · DEITY",
+  "aliases": [],
+  "lead": "Vị thần của những lò rèn và mỏ kim loại. Cai quản kỹ thuật luyện kim, sự ồn ào và nóng nảy. Bảo hộ cho các dwarf và halfling.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": []
+}

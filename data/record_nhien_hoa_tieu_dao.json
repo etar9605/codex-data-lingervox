@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_nhien_hoa_tieu_dao",
+  "title": "Nhiên Hỏa Tiêu Đao",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124816_j0x2b3",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*2nd level evocation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 20/60ft\n**Components:** V, S, M (Shuriken phủ nhựa thông và lưu huỳnh)\n**Duration:** Instantaneous\n**Description:** Quyền thuật này tạo ra shuriken được bọc trong lửa ma thuật. Bạn có thể ném nó như một đòn tấn công tầm xa thông thường vào bất kỳ mục tiêu nào trong tầm đánh và gây thêm 1d8 fire damage.\nBất kỳ damage nào do shuriken lửa gây ra (bao gồm cả STR mod và sneak attack bonuses) cũng là fire damage. Lửa trên shuriken không thể đốt cháy vật liệu dễ cháy hoặc đồ vật nào.\n\n**At Higher Levels:** Quyền thuật này tạo ra thêm 1 chiếc magic shuriken cho mỗi level spell slot. Bạn có thể nhắm vào 1 mục tiêu hoặc vào các mục tiêu khác nhau và tung to hit cho mỗi shuriken một attack riêng."
+        }
+      ]
+    }
+  ]
+}

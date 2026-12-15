@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_khai_be",
+  "title": "Khai / Bế",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124718_wz8vvq",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Cantrip transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S, M (Một chiếc chìa khóa bằng đồng)\n**Duration:** Instantaneous\n**Description:** Bạn có thể mở hoặc đóng (bạn chọn) một cánh cửa, rương, hộp, cửa sổ, túi, balo, chai lọ, thùng hoặc bất kì vật chứa nào khác. Nếu vật thể chống lại hành động này (ví dụ ổ khóa trên chiếc rương hoặc thanh cài cửa sổ) thì quyền thuật sẽ thất bại. Ngoài ra, quyền thuật chỉ có thể đóng hoặc mở những thứ nặng từ 30 pound trở xuống, do đó cửa ra vào, rương và các đồ vật tương tự có kích thước khổng lồ có thể không bị ảnh hưởng bởi quyền thuật này."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_han_dung",
+  "title": "Hàn Dung",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124746_qkbt31",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level evocation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S, M (Một vài tinh thể muối hoặc một nhúm bồ hóng)\n**Duration:** Instantaneous\n**Description:** Quyền thuật này cho phép bạn làm tan băng và tuyết, hoặc gây sát thương cho những sinh vật hệ Hàn.\n\nBăng và tuyết tan bằng cách này sẽ tạo ra lượng nước có thể tích bằng 1/5 thể tích băng hoặc tuyết ban đầu. Tùy vào nhiệt độ môi trường, nước có thể đóng băng lại sau khi chảy.\n\nGây sát thương 1d10 fire damage cho những sinh vật resistant cold damage. **At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d10 fire damage."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "operation": "update",
+  "recordId": "record_thien_tieu",
+  "title": "Thiên Tiêu",
+  "subtitle": "",
+  "category": "factions",
+  "typeLabel": "RECORD · DEITY",
+  "aliases": [],
+  "lead": "Vị thần của âm nhạc và thơ ca. Cai quản nghệ thuật và thẩm mỹ. Bảo hộ cho các nghệ nhân, sự vui vẻ và tiệc tùng.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": []
+}

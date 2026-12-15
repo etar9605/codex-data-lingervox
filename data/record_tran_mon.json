@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_tran_mon",
+  "title": "Trấn Môn",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124851_gil2ab",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level abjuration. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 90ft\n**Components:** V\n**Duration:** 1 min\n**Description:** Câu thần chú này giúp đóng cửa, cổng, cửa sổ hoặc cửa chớp bằng gỗ, kim loại hoặc đá. Phép thuật ảnh hưởng đến cổng như thể nó được đóng an toàn và khóa bình thường. Một knock spell hoặc Dispel magic thành công có thể vô hiệu hóa Trấn Môn.\n\nMột cổng bị ảnh hưởng bởi Trấn Môn tăng 5 vào DC để buộc mở cổng."
+        }
+      ]
+    }
+  ]
+}

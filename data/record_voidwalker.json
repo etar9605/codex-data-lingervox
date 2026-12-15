@@ -1,0 +1,17 @@
+{
+  "operation": "update",
+  "recordId": "record_voidwalker",
+  "title": "Vô Nhân",
+  "title_en": "Voidwalker",
+  "subtitle": "Voidwalker",
+  "category": "classes",
+  "typeLabel": "RECORD · CLASS",
+  "aliases": [
+    "Voidwalker"
+  ],
+  "lead": "Thân nhập hư vô, tâm quy đại đạo, vạn kiếp vô nhiễm, nhất niệm đoạn trần duyên.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": []
+}

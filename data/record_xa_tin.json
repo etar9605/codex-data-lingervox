@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_xa_tin",
+  "title": "Xà Tín",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124781_tyc694",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 10ft\n**Components:** V, S, M (Răng nanh của rắn hổ mang)\n**Duration:** Instantaneous\n**Description:** Sử dụng quyền thuật này khiến nước bọt của bạn biến thành một chất độc cực mạnh mà sau đó bạn phun ra theo hình nón bán kính 10 foot. Các sinh vật bên trong hình nón phải Con save hoặc nhận 2d8 poison damage. Chất độc không ảnh hưởng đến bạn cũng như không tạo ra bất kỳ tác dụng phụ nào hoặc vẫn còn tác dụng sau khi phun.\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d8 bludgeoning damage cho mỗi cấp."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "operation": "update",
+  "recordId": "record_su_bao_ho_cua_toru",
+  "title": "Sự bảo hộ của Toru",
+  "subtitle": "Đá quý, Thần thoại",
+  "category": "items",
+  "categoryName": "Vật Phẩm",
+  "typeLabel": "RECORD · ITEM",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124956_tz8atz",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "image",
+          "text": "Sự bảo hộ của Toru",
+          "url": "su_bao_ho_cua_toru"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cho một nhân vật có thể đi từ thế giới (arc) này sang thế giới khác mà không cần phải hoàn thành nhiệm vụ ở thế giới trước đó, cũng không tổn hao bất cứ vật phẩm hay sức mạnh nào.\n\nChỉ dùng được một lần."
+        }
+      ]
+    }
+  ]
+}

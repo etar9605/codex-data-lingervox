@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_tich_lan",
+  "title": "Tích Lân",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124872_8vw79t",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Self\n**Components:** V, S, M (Một hình xăm con thằn lằn trên da của bạn)\n**Duration:** 1 min\n**Description:** Khi bạn sử dụng quyền thuật này, làn da của bạn cứng lại và lấp lánh như thể được bao phủ bởi một lớp vảy. Bạn được +2 AC cho đến khi hết hiệu ứng.\n\nAC cường hóa do Tích Lân được cộng dồn với lớp giáp tự nhiên của bạn (nếu có), nhưng không cộng dồn với các cường hóa khác cho giáp tự nhiên. Một sinh vật không có nature armor có AC tự nhiên +0, giống như một nhân vật chỉ mặc quần áo bình thường có AC +0."
+        }
+      ]
+    }
+  ]
+}

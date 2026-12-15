@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_dieu_quang",
+  "title": "Diêu Quang",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124690_d2mxzt",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Cantrip enchantment. (Vô nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S, M (Một nhúm len hoặc chất tương tự)\n**Duration:** Instantaneous\n**Description:** Mê Thuật che mờ tâm trí của một sinh vật hình người (humanoid) có kích thước Medium hoặc Small, những sinh vật có kích thước Large trở lên không bị ảnh hưởng. Nó phải pass Con save hoặc không thể thực hiện action cho đến turn tiếp theo của bạn.\n\nSinh vật bị Mê Thuật ảnh hưởng không thể bị Stun vì vậy tấn công nó không có adv từ Stun. Sau khi sinh vật bị Mê Thuật ảnh hưởng nó sẽ miễn dịch với hiệu ứng này trong 1 phút."
+        }
+      ]
+    }
+  ]
+}

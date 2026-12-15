@@ -1,0 +1,14 @@
+{
+  "operation": "update",
+  "recordId": "record_aril",
+  "title": "Aril",
+  "subtitle": "",
+  "category": "factions",
+  "typeLabel": "RECORD · DEITY",
+  "aliases": [],
+  "lead": "Vị thần của luật lệ và công lý. Cai quản các phiên xét xử và sự ngay thẳng. Bảo hộ cho những \"lawful\".",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": []
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_nguyen_nhan",
+  "title": "Nguyên Nhẫn",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124732_v23w7q",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level abjuration. (Vô Nhân, Vũ Công, Dòng Hội Huy)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S\n**Duration:** 24 hours\n**Description:** Một sinh vật được bảo vệ bởi Nguyên Nhẫn không bị tổn hại khi ở trong môi trường nóng hoặc lạnh. Nó có thể tồn tại thoải mái trong điều kiện từ –50 đến 140 độ F mà không cần phải Con save. Bao gồm cả trang bị của sinh vật cũng được bảo vệ.\n\nNguyên Nhẫn không thể bảo vệ sinh vật khỏi các môi trường nguy cơ khác như khói độc, thiếu không khí, v.v. Nhưng nó giúp sinh vật kháng (resistant) cold damage và fire damage."
+        }
+      ]
+    }
+  ]
+}

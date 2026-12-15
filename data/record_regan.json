@@ -23,6 +23,11 @@
       "title": "Ý nghĩa",
       "blocks": [
         {
+          "kind": "image",
+          "text": "Regan",
+          "url": "regan"
+        },
+        {
           "kind": "paragraph",
           "text": "Người địa phương gọi là Li Căn, có nghĩa là nguồn gốc, căn nguyên, nơi khởi nguồn, nơi khai sinh của của Li. Li hay Long, là loài vật trong nhiều truyền thuyết của người dân bản xứ nơi đây, tượng trưng cho quyền lực chí cao vô thượng và sức mạnh tuyệt đối."
         }

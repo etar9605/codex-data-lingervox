@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_linh_tu",
+  "title": "Linh Tự",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124823_4itxfi",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*5th level necromancy. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Một tín vật cầu nguyện nhỏ)\n**Duration:** 1 min\n**Description:** Bạn có thể gửi linh hồn của mình ra bên ngoài cơ thể ở dạng vô hình trong khi vẫn duy trì một số chức năng của sự sống bên trong cơ thể vật chất. Linh hồn của bạn được coi như một sinh vật có thực thể để xác định chuyển động, ưu điểm và nhược điểm của nó, đồng thời có tốc độ 80 feet nhưng không thể di chuyển xa cơ thể bạn hơn 200 feet.\n\nỞ dạng linh hồn, một spell caster sử dụng Commune with lesser spirit hoặc Commune with greater spirit có thể liên lạc với bạn và bạn có thể sử dụng các phép thuật chỉ có yêu cầu dùng lời nói. Bạn không thể gây ra các tấn công vật lý hoặc tạo ảnh hưởng đến thế giới vật chất, và bạn có thể đưa linh hồn trở lại cơ thể trong lượt của mình bằng một action.\n\nTrong khi bạn hoạt động ở dạng linh hồn, cơ thể của bạn ở trạng thái nửa tỉnh nửa mê, nó chỉ có thể move với speed bình thường mỗi turn, mất phần thưởng Dexterity bonus vào AC (nếu có) và cho kẻ thù +1 vào to hit tấn công nó. Trong phạm vi 5 feet tính từ cơ thể bạn, bạn có thể ra lệnh cho nó thực hiện các hành động đơn giản như đi bộ, nói chuyện (theo kiểu chậm chạp, lắp bắp) hoặc ăn uống.\n\nSát thương linh hồn và cơ thể bạn phải chịu sẽ trừ vào tổng HP của bạn. Nếu bạn bị giảm xuống 0 HP hoặc phải chịu sát thương nhiều hơn max HP, bạn sẽ chết. Tương tự như vậy, bạn sẽ chết nếu cơ thể của bạn di chuyển cách xa linh hồn bạn hơn 200 feet và bạn không thể đi theo (ví dụ như khi đang chịu tác dụng của Spirit Needle), hoặc nếu bạn bị ngăn cản trở lại cơ thể của mình khi quyền thuật kết thúc."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "operation": "update",
+  "recordId": "record_ech_cong_sinh",
+  "title": "Ếch cộng sinh",
+  "subtitle": "Medium Beast, Unaligned",
+  "category": "monsters",
+  "categoryName": "Ma Vật",
+  "typeLabel": "RECORD · MONSTER",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124963_hjwza8",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "stats",
+          "stats": {
+            "STR": "17 (+3)",
+            "DEX": "16 (+3)",
+            "CON": "17 (+3)",
+            "INT": "8 (-1)",
+            "WIS": "8 (-1)",
+            "CHA": "10 (+0)"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Armor Class.** 16 (natural armor)\n**Hit Points.** 76 (8d12 + 24)\n**Speed.** 30 ft. 40 ft. swim\n**Saving Throws.** Dex +6, Con +6\n**Skills.** Acrobatics +6, Stealth +6\n**Damage Vulnerabilities.** fire\n**Damage Resistances.** cold\n**Damage Immunities.** poison, acid\n**Condition Immunities.** blinded, charmed, exhaustion\n**Senses.** Darkvision 60ft, passive Perception 9\n**Languages.** Common\n**Challenge.** 4 (1,100 XP)\n**Proficiency Bonus.** +3"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Amphibious.** The frog can breathe air and water.\n\n**Symbiotic Spores.** The frog is covered in a layer of symbiotic spores that provide it with resistance to poison and acid damage. In addition, the spores can be released as a defensive mechanism. As an action, the frog can release a cloud of spores in a 10-foot radius around it. Each creature in that area must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. While poisoned in this way, a target takes 7 (2d6) poison damage at the start of each of its turns. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\n**Brave.** Ếch cộng sinh has advantage on saving throws against being frightened.\n\n**Blood Frenzy.** Ếch cộng sinh has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+        }
+      ]
+    },
+    {
+      "id": "sec_1797361124970_oa6vyr",
+      "title": "Actions",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "**Multiattack.** Ếch cộng sinh makes two Claw attacks or two Rotting attacks.\n\n**Poison G.** *Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) poison damage. Dex check hoặc bị graple. DC 13. Str check để thoát.\n\n**Poison P.** *Ranged Weapon Attack:* +6 to hit, range 20/60 ft., one target. Hit: 2d8 poison damage."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_vu_toa",
+  "title": "Vụ Tỏa",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124788_b5en4x",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level conjuration. (Vô Nhân, Vũ công)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 20ft\n**Components:** V, S\n**Duration:** 1 min\n**Description:** Một làn hơi sương mù phát sinh xung quanh bạn theo hình cầu bán kinh 20ft. Nó đứng yên khi được tạo ra. Hơi nước che khuất mọi tầm nhìn, kể cả darkvision ngoài 5 feet.\n\nGió vừa phải (hơn 11 dặm/giờ), sẽ phân tán sương mù trong 4 round. Gió mạnh (hơn 21 dặm/giờ) sẽ phân tán sương mù trong 1 round.\n\nQuyền thuật này không hoạt động dưới nước."
+        }
+      ]
+    }
+  ]
+}

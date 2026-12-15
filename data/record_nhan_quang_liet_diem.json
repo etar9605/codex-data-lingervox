@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_nhan_quang_liet_diem",
+  "title": "Nhãn Quang Liệt Diệm",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124739_7ql9jz",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level evocation. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S\n**Duration:** 1 minute\n**Description:** Quyền thuật này khiến đôi mắt của bạn tỏa ra ánh lửa (màu đỏ hoặc vàng do bạn chọn), chiếu sáng và đốt cháy các vật liệu dễ cháy trong một hình lập phương cạnh 5ft bằng cách cố định tầm nhìn của bạn vào một điểm trong vòng 60 feet như một hành động.\n\nKhông thể đốt sinh vật sống với hiệu ứng này nhưng các sinh vật mang hoặc đeo các vật phẩm mà bạn đốt cháy sẽ nhận 1d6 fire damage nếu fail Dex save."
+        }
+      ]
+    }
+  ]
+}

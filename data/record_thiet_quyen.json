@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_thiet_quyen",
+  "title": "Thiết Quyên",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124767_9mpuuz",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level transmutation. (Vô Nhân, Vũ Công)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S, M (Một dải lụa)\n**Duration:** Instantaneous\n**Description:** Sử dụng quyền thuật này khiên dải lụa trong tay bạn trở nên cứng rắn như sắt thép nếu bạn tấn công một sinh vật mà bạn nhìn thấy trong tầm đánh, khi trúng gây 1d10 magic slashing damage.\n\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d10 magic slashing damage cho mỗi cấp."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_bao_tac_nguyen_to",
+  "title": "Bạo Tạc Nguyên Tố",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124725_zpdwkt",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*1st level evocation. (Vô nhân, Vũ công)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 100ft\n**Components:** V, S\n**Duration:** Instantaneous\n**Description:** Khi bạn sử dụng quyền thuật này, hãy chọn một trong số các nguyên tố của Vô Nhân. Sau đó một vụ nổ nguyên tố hình cầu bán kinh 10ft sẽ nổ ra với tâm là điểm mà bạn chỉ định trong tầm đánh. Một sinh vật trong phạm vi vụ nổ có thể Dex save hoặc nhận 2d8 sát thương, pass save nhận một nửa sát thương.\n\n**Mộc, Kim hoặc Thổ:** Các mảnh vật liệu sắc nhọn gây magic slashing hoặc magic piercing damage.\n\n**Hỏa:** Những tia lửa phát sáng nổ ra gây magic fire damage.\n\n**Thủy:** Một làn sóng dữ dội đánh bật các sinh vật trong khu vực khiến chúng bị prone trừ khi thành công Str save. Không chịu damage do nguyên tố này.\n\nQuyền thuật này không ảnh hưởng đáng kể đến cấu trúc hoặc hình thức của mục tiêu.\n\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d8 damage cho mỗi cấp."
+        }
+      ]
+    }
+  ]
+}

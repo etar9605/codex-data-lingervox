@@ -1,0 +1,30 @@
+{
+  "operation": "update",
+  "recordId": "record_nga_quy_khieu",
+  "title": "Ngạ Quỷ Khiếu",
+  "subtitle": "Etar's Manuscript",
+  "category": "spells",
+  "categoryName": "Ma Thuật",
+  "typeLabel": "RECORD · SPELL",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1797361124711_z6o27n",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Cantrip illusion. (Vô Nhân)*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Casting time:** 1 action\n**Range:** 120ft\n**Components:** V, S, M (Một mẩu len hoặc một cục sáp nhỏ)\n**Duration:** 1 round\n**Description:** Ngạ Quỷ Khiếu cho phép bạn tạo ra, duy trì hoặc tăng, giảm âm thanh ở một vùng không gian hình lập phương cạnh 20ft. Hãy chọn loại âm thanh được tạo ra, sau đó bạn sẽ không thể thay đổi đặc tính của âm thanh nữa.\n\nÂm thanh được tạo ra có thể là tiếng nói chuyện, ca hát, la hét, đi bộ, diễu hành hoặc chạy... Ngạ Quỷ Khiếu có thể tạo ra bất kỳ âm thanh nào trong giới hạn âm lượng mà người bình thường có thể nghe thấy. Một bầy chuột vừa chạy vừa kêu có âm lượng tương đương tám người vừa chạy vừa la hét. Tiếng sư tử rống tương tương với mười sáu người, trong khi tiếng hổ gầm tương đương âm thanh của hai mươi người.\n\nÂm lượng của âm thanh phụ thuộc vào trình độ của bạn. Bạn có thể tạo ra tiếng ồn như bốn người bình thường ở mỗi level, tối đa 20 người.\n\n- Ngạ Quỷ Khiếu có thể cường hóa hiệu quả của Silent image.\n\n- Ngạ Quỷ Khiếu có thể tạo ra âm thanh vĩnh viễn bằng một phép thuật vĩnh viễn."
+        }
+      ]
+    }
+  ]
+}
