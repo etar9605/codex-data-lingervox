@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.50_1797362201665",
-  "toVersion": "2.1.50",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.50",
+  "packageId": "wu_github_v2.1.51_1797363209299",
+  "toVersion": "2.1.51",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.51",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-15T19:16:41.665Z",
+  "createdAt": "2026-12-15T19:33:29.299Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -782,8 +782,33 @@
       "lead": "Các dancer đã tồn tại từ những buổi bình minh đầu tiên trên dòng thời gian, từ khi có âm nhạc. Một số người chỉ đơn thuần là biểu diễn, một số khác lại là những đấu sĩ điêu luyện và một số khác nữa lại có năng khiếu về những ma thuật cầu kỳ. Dancer nào cũng nhanh nhẹn, uyển chuyển và vô dùng duyên dáng.",
       "lead_en": "Dancers have existed since the very dawn of time, ever since music first came into being. Some are simply performers, others are skilled warriors, and still others possess a talent for intricate magic. Every dancer is agile, graceful, and incredibly charming.",
       "summary": "",
-      "revision": 2,
-      "relationships": [],
+      "revision": 3,
+      "relationships": [
+        {
+          "targetId": "record_stream_of_blade",
+          "name": "Stream of Blade (Dòng Kiếm Vũ)",
+          "relation": "Subclass",
+          "detail": ""
+        },
+        {
+          "targetId": "record_stream_of_emblem",
+          "name": "Stream of Emblem (Dòng Hội Huy)",
+          "relation": "Subclass",
+          "detail": ""
+        },
+        {
+          "targetId": "record_stream_of_enchantment",
+          "name": "Stream of Enchantment (Dòng Mỵ Vũ)",
+          "relation": "Subclass",
+          "detail": ""
+        },
+        {
+          "targetId": "record_stream_of_idol",
+          "name": "Stream of Idol (Dòng Thần Tượng)",
+          "relation": "Subclass",
+          "detail": ""
+        }
+      ],
       "sections": [
         {
           "id": "sec_1791806432687_xqoyww",
@@ -3355,8 +3380,15 @@
       "lead": "Các vũ công dòng kiếm tự hào về khả năng chiến đấu của họ hơn hầu hết các vũ công khác, xoay người lao tới bằng cơ thể cũng như lưỡi kiếm và đem đến một vũ điệu chết chóc.",
       "lead_en": "Sword-style dancers take greater pride in their combat skills than most other dancers; they spin and charge forward using both their bodies and their swords, performing a deadly dance.",
       "summary": "",
-      "revision": 2,
-      "relationships": [],
+      "revision": 3,
+      "relationships": [
+        {
+          "targetId": "record_dancer",
+          "name": "Dancer (Vũ Công)",
+          "relation": "Class gốc",
+          "detail": ""
+        }
+      ],
       "sections": [
         {
           "id": "sec_1791637602772_mk1qam",
@@ -3457,8 +3489,15 @@
       ],
       "lead": "",
       "summary": "",
-      "revision": 2,
-      "relationships": [],
+      "revision": 3,
+      "relationships": [
+        {
+          "targetId": "record_dancer",
+          "name": "Dancer (Vũ Công)",
+          "relation": "Class gốc",
+          "detail": ""
+        }
+      ],
       "sections": [
         {
           "id": "sec_1791637025138_mu6fki",
@@ -3602,8 +3641,15 @@
       "lead": "Không ai biết được những Enchanter mong đợi điều gì. Họ có vô số phép thuật và khả năng. Nghệ thuật khiêu vũ rất phức tạp và tinh tế vì vậy khi đối mặt với một Enchanter, những gì bạn thấy chưa chắc đã là cái bạn nhận được.",
       "lead_en": "No one knows what to expect from an Enchanter. They possess countless spells and abilities. The art of dance is intricate and subtle, so when facing an Enchanter, what you see may not be what you get.",
       "summary": "",
-      "revision": 2,
-      "relationships": [],
+      "revision": 3,
+      "relationships": [
+        {
+          "targetId": "record_dancer",
+          "name": "Dancer (Vũ Công)",
+          "relation": "Class gốc",
+          "detail": ""
+        }
+      ],
       "sections": [
         {
           "id": "sec_1791636862451_dz6r3g",
@@ -3703,8 +3749,15 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 2,
-      "relationships": [],
+      "revision": 3,
+      "relationships": [
+        {
+          "targetId": "record_dancer",
+          "name": "Dancer (Vũ Công)",
+          "relation": "Class gốc",
+          "detail": ""
+        }
+      ],
       "sections": [
         {
           "id": "sec_1791638041905_b73txw",
