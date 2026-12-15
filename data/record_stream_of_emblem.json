@@ -13,8 +13,15 @@
   ],
   "lead": "",
   "summary": "",
-  "revision": 2,
-  "relationships": [],
+  "revision": 3,
+  "relationships": [
+    {
+      "targetId": "record_dancer",
+      "name": "Dancer (Vũ Công)",
+      "relation": "Class gốc",
+      "detail": ""
+    }
+  ],
   "sections": [
     {
       "id": "sec_1791637025138_mu6fki",

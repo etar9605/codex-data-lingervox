@@ -12,8 +12,15 @@
   "lead": "Không ai biết được những Enchanter mong đợi điều gì. Họ có vô số phép thuật và khả năng. Nghệ thuật khiêu vũ rất phức tạp và tinh tế vì vậy khi đối mặt với một Enchanter, những gì bạn thấy chưa chắc đã là cái bạn nhận được.",
   "lead_en": "No one knows what to expect from an Enchanter. They possess countless spells and abilities. The art of dance is intricate and subtle, so when facing an Enchanter, what you see may not be what you get.",
   "summary": "",
-  "revision": 2,
-  "relationships": [],
+  "revision": 3,
+  "relationships": [
+    {
+      "targetId": "record_dancer",
+      "name": "Dancer (Vũ Công)",
+      "relation": "Class gốc",
+      "detail": ""
+    }
+  ],
   "sections": [
     {
       "id": "sec_1791636862451_dz6r3g",
