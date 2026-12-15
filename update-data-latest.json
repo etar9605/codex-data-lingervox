@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.47_1796971444240",
-  "toVersion": "2.1.47",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.47",
+  "packageId": "wu_github_v2.1.48_1797361512581",
+  "toVersion": "2.1.48",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.48",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-11T06:44:04.240Z",
+  "createdAt": "2026-12-15T19:05:12.581Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -73,6 +73,34 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_apepclion",
+      "title": "Apepclion",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần của sa mạc và tuyết trắng. Cai quản những vùng đất cằn cỗi, sự im lặng và điêu linh. Bảo hộ cho bán long nhân.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
+      "operation": "update",
+      "recordId": "record_aril",
+      "title": "Aril",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần của luật lệ và công lý. Cai quản các phiên xét xử và sự ngay thẳng. Bảo hộ cho những \"lawful\".",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_ayinviel",
@@ -226,6 +254,112 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_ban_thao_du_ngu",
+      "title": "Bản thảo Du Ngữ",
+      "title_en": "Lingervox Scripts",
+      "subtitle": "Lingervox Scripts",
+      "category": "lore",
+      "categoryName": "Tri Thức",
+      "typeLabel": "RECORD · LORE",
+      "aliases": [],
+      "lead": "Tập giấy này là ghi chép viết tay cổ xưa - những lời nói không còn chiếc lưỡi nào nhớ nổi, thế nhưng chính thế giới vẫn còn tuân theo.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124942_4rfd08",
+          "title": "Lời tựa",
+          "blocks": [
+            {
+              "kind": "image",
+              "text": "Bản thảo Du Ngữ",
+              "url": "ban_thao_du_ngu"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Bản thảo Du Ngữ hay bản thảo của những ngôn từ phiêu đãng. Tập giấy này là ghi chép viết tay cổ xưa - những lời nói không còn chiếc lưỡi nào nhớ nổi, thế nhưng chính thế giới vẫn còn tuân theo."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Lingervox Scripts or the Chronicle of Wandering Words. This folio is a record of ancient hand-written lore — words no living tongue remembers, yet which the world itself still obeys."
+            }
+          ]
+        },
+        {
+          "id": "sec_1797361124949_wbmxu4",
+          "title": "No.6 - Inky Arbiter",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Inky Arbiter không phải một kẻ địch có thể hạ gục bằng sức mạnh thuần túy. Trận chiến với Inky Arbiter là bài kiểm tra về nhịp độ, vị trí và sự phối hợp của cả đội."
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Lõi mực được bảo vệ**"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Inky Arbiter được bao bọc trong một bình mực sống gần như không thể xuyên thủng bằng những đòn đánh thông thường. Trong phần lớn thời gian, các đòn tấn công sẽ không chạm được vào bản thể thật, trừ khi đội hình tìm ra cách phá vỡ lớp bảo vệ này."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Đừng vội dồn sát thương. Quan sát cách cơ chế phòng thủ của nó phản ứng với các đòn đánh."
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Mưa mực ăn mòn**"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Theo chu kỳ, Inky Arbiter sẽ gọi xuống một cơn mưa mực quy mô lớn, trừng phạt bất kỳ ai đứng sai vị trí. Sát thương của hiện tượng này không cố định và sẽ trở nên nguy hiểm hơn nếu cả đội tụ tập hoặc xử lý kém."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Tách đội hợp lý và chuẩn bị đường rút là chìa khóa sống còn."
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Ấn ký phá khiên**"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Trước mỗi đợt mưa mực, những ấn ký phát sáng sẽ xuất hiện rải rác trên chiến trường. Chúng không chỉ là nơi trú ẩn an toàn, mà còn là cơ hội duy nhất để làm suy yếu lớp bảo vệ của Inky Arbiter."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Đứng đúng chỗ, đúng lúc – cả đội phải phối hợp. Một người đứng sai có thể khiến cả nhóm trả giá."
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Áp lực thời gian**"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Trận đấu không cho phép kéo dài vô hạn. Nếu đội hình do dự quá lâu, Inky Arbiter sẽ mất kiên nhẫn và giải phóng toàn bộ năng lượng tích tụ trong một đòn trừng phạt hủy diệt."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Chần chừ đồng nghĩa với tự sát. Đây là cuộc đua với thời gian."
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Khi mực sôi sục**"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Nếu đội hình sống sót sau cao trào, Inky Arbiter sẽ biến đổi. Thứ xuất hiện sau đó không còn là thực thể mực tĩnh lặng ban đầu nữa."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Đừng coi đây là phần thưởng cho chiến thắng – đó là giai đoạn sinh tồn cuối cùng."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_ban_thao_du_phong",
       "title": "Bản Thảo Dự Phòng",
       "subtitle": "Vật Phẩm Ma Thuật",
@@ -292,6 +426,66 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_bao_tac_nguyen_to",
+      "title": "Bạo Tạc Nguyên Tố",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124725_zpdwkt",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level evocation. (Vô nhân, Vũ công)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 100ft\n**Components:** V, S\n**Duration:** Instantaneous\n**Description:** Khi bạn sử dụng quyền thuật này, hãy chọn một trong số các nguyên tố của Vô Nhân. Sau đó một vụ nổ nguyên tố hình cầu bán kinh 10ft sẽ nổ ra với tâm là điểm mà bạn chỉ định trong tầm đánh. Một sinh vật trong phạm vi vụ nổ có thể Dex save hoặc nhận 2d8 sát thương, pass save nhận một nửa sát thương.\n\n**Mộc, Kim hoặc Thổ:** Các mảnh vật liệu sắc nhọn gây magic slashing hoặc magic piercing damage.\n\n**Hỏa:** Những tia lửa phát sáng nổ ra gây magic fire damage.\n\n**Thủy:** Một làn sóng dữ dội đánh bật các sinh vật trong khu vực khiến chúng bị prone trừ khi thành công Str save. Không chịu damage do nguyên tố này.\n\nQuyền thuật này không ảnh hưởng đáng kể đến cấu trúc hoặc hình thức của mục tiêu.\n\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d8 damage cho mỗi cấp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_bi_an",
+      "title": "Bí Ấn",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124697_d32hn9",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*Cantrip divination. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S\n**Duration:** Permanent\n**Description:** Quyền thuật này cho phép bạn ghi không quá sáu từ Li Ngữ (Liyu) hoặc kí tự cá nhân lên bất kỳ chất liệu nào mà không tổn hại đến đến chất liệu đó. Văn bản có thể được nhìn thấy hoặc tàng hình. Detect Magic sẽ làm những ký tự tàng hình này phát sáng và có thể nhìn thấy được mặc dù không nhất thiết sẽ hiểu được. See invisibility, true seeing, một gem of seeing, hoặc a robe of eyes cũng cho phép nhìn thấy những ký tự vô hình này.\n\nQuyền thuật Duyệt Pháp sẽ đọc được các chữ, nếu có. Bí Ấn không thể bị dispelled nhưng có thể bị xóa bỏ bởi chủ nhân Bí Ấn hoặc một phép thuật xóa bỏ.\n\nNếu Bí Ấn được viết trên một sinh vật sống, sự mài mòn của môi trường bình thường sẽ làm nó mờ dần trong vòng một tháng. Bí Ấn này phải được thi triển trước khi thi triển những phép thuật loại triệu hồi lập tức trên cùng một đối tượng."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_bong_toi_mu_suong",
       "title": "Bóng tối mù sương",
       "subtitle": "Vật Phẩm Ma Thuật",
@@ -325,6 +519,20 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_ca_biet_thu_13",
+      "title": "Cá biệt thứ 13",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần bí ẩn có thể chỉnh sửa cả vị trí của một vị diện trong Biển Sao.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_chiet_phien",
@@ -362,6 +570,36 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_chuan_tinh",
+      "title": "Chuẩn Tính",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124809_3g3xek",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Mực viết)\n**Duration:** 10 min\n**Description:** Quyền thuật này cho phép bạn vẽ ký tự thần bí của riêng bạn lên mỗi vũ khí mà bạn muốn cường hóa. Vũ khí được cường hóa bằng cách này có phạm vi hiệu ứng hoặc tầm đánh tăng gấp đôi."
+            }
+          ]
+        }
+      ]
     },
     {
       "recordId": "record_chuy_thuy_huyen_thiet",
@@ -551,6 +789,11 @@
           "id": "sec_1791806432687_xqoyww",
           "title": "",
           "blocks": [
+            {
+              "kind": "image",
+              "text": "Vũ Công",
+              "url": "dancer"
+            },
             {
               "kind": "paragraph",
               "text": "Các dancer thích sự nhanh nhẹn uyển chuyển hơn là thể hiện sức mạnh võ phu. Một số dancer ủng hộ việc thuyết phục đối phương hơn là chiến đấu. Trong khi đối phương mải mê với sự diêm dúa mỹ lệ của họ thì họ đã uyển chuyển né tránh các cuộc tấn công đồng thời cũng phản công lại một cách mạnh mẽ. Dựa vào việc truyền bí thuật vào các điệu nhảy, họ có thể gây ra hàng loạt hiệu ứng có thể lật ngược tình thế và khiến đối thủ bất ngờ. Mọi dancer đều biết cách thể hiện sao cho được một màn trình diễn cuốn hút, dù cho đó là một màn khiêu vũ hay một hành động lừa đảo. Rất nhiều dancer sống một cuộc đời mưu mô và đầy rẫy những nguy hiểm chính trị, biểu diễn cho hoàng gia và thu thập tình báo.\n\nCũng như không phải người nào hát cũng là \"ca sĩ\", không phải người nào nhảy múa cũng là \"vũ công\". Một số dancer (vũ công) chỉ đơn giản là những người biểu diễn, không được huấn luyện chiến đấu hoặc các kĩ năng khác. Còn những dancer thực thụ lại là những bậc thầy về thao túng và cũng là những chiến binh đầy tao nhã. Chỉ những dancer thực thụ mới có thể theo đuổi những bí mật phức tạp, những kho báu ẩn giấu rây mơ rễ má sâu sắc với chính trị. Một số dancer bị vướng vào mạng lưới rắc rối của âm mưu và sát nhân, thậm chí có những người lại mạnh lên nhờ lối sống đó, say sưa thưởng thức sự thông thạo tuyệt vời của mình với những người giàu có và quyền lực.",
@@ -1069,6 +1312,36 @@
     },
     {
       "operation": "update",
+      "recordId": "record_dieu_quang",
+      "title": "Diêu Quang",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124690_d2mxzt",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*Cantrip enchantment. (Vô nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S, M (Một nhúm len hoặc chất tương tự)\n**Duration:** Instantaneous\n**Description:** Mê Thuật che mờ tâm trí của một sinh vật hình người (humanoid) có kích thước Medium hoặc Small, những sinh vật có kích thước Large trở lên không bị ảnh hưởng. Nó phải pass Con save hoặc không thể thực hiện action cho đến turn tiếp theo của bạn.\n\nSinh vật bị Mê Thuật ảnh hưởng không thể bị Stun vì vậy tấn công nó không có adv từ Stun. Sau khi sinh vật bị Mê Thuật ảnh hưởng nó sẽ miễn dịch với hiệu ứng này trong 1 phút."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
       "recordId": "record_dong_tam_khien",
       "title": "Đồng Tâm Khiên",
       "title_en": "Shield of Solidarity",
@@ -1095,6 +1368,288 @@
               "kind": "paragraph",
               "text": "**Casting time:** 1 reaction (khi creature trong 30 feet bị trúng đòn)\n**Range:** 30 ft\n**Components:** V\n**Duration:** Instantaneous\n**Description:** Khi một creature trong 30 feet bị trúng đòn tấn công, bạn dùng reaction để chuyển hướng một phần sát thương. Creature đó nhận nửa damage, phần còn lại bạn nhận thay.\n- Nếu creature đó đang dưới 50% HP, bạn chỉ chịu 1/3 của damage ban đầu.\n- Nếu creature đó đang dưới 25% HP, bạn phải chịu 1/2 của damage ban đầu đồng thời hồi lại cho creature đó số HP bằng Charisma modifier của bạn.",
               "text_en": "**Casting time:** 1 reaction (when a creature within 30 feet is hit by an attack)\n**Range:** 30 ft\n**Components:** V\n**Duration:** Instantaneous\n**Description:** When a creature within 30 feet is hit by an attack, you use your reaction to redirect some of the damage. The creature takes half the damage, and you take the remaining damage in its place.\n- If the creature is below 50% of its maximum HP, you take only one-third of the original damage.\n- If the creature is below 25% of its maximum HP, you take half of the original damage and restore HP to that creature equal to your Charisma modifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_dorak_agiri",
+      "title": "Dorak Agiri",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần của những lò rèn và mỏ kim loại. Cai quản kỹ thuật luyện kim, sự ồn ào và nóng nảy. Bảo hộ cho các dwarf và halfling.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
+      "operation": "update",
+      "recordId": "record_duyet_phap",
+      "title": "Duyệt Pháp",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124704_ytahyo",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*Cantrip divination. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Self\n**Components:** V, S, M (Một lăng kính hoặc tinh thể trong suốt)\n**Duration:** 10 min\n**Description:** Bằng Duyệt Pháp, bạn có thể giải mã những dòng chữ ma thuật trên các đồ vật mà nếu đọc bình thường sẽ không thể hiểu được. Việc giải mã này thường không gọi ra các phép thuật trong văn bản đó trừ trường hợp cuộn giấy hoặc vật thể đó bị nguyền rủa.\n\nSau khi dùng Duyệt Pháp và bạn đã đọc được dòng chữ ma thuật thì sau đó bạn có thể đọc lại dòng chữ mà không cần dùng Duyệt Pháp một lần nữa.\n\nBạn có thể đọc với tốc độ 250 từ mỗi phút. Quyền thuật này cho phép bạn giám định một Glyph of warding với INT check DC 13, một Greater glyph of warding với DC 16 hoặc bất kỳ phép thuật thuộc loại tạo ra biểu tượng nào yêu cầu INT check với DC 10 + spell level.\n\nDuyệt Pháp có thể có tác dụng vĩnh viễn với một phép thuật vĩnh viễn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_ech_cong_sinh",
+      "title": "Ếch cộng sinh",
+      "subtitle": "Medium Beast, Unaligned",
+      "category": "monsters",
+      "categoryName": "Ma Vật",
+      "typeLabel": "RECORD · MONSTER",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124963_hjwza8",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "stats",
+              "stats": {
+                "STR": "17 (+3)",
+                "DEX": "16 (+3)",
+                "CON": "17 (+3)",
+                "INT": "8 (-1)",
+                "WIS": "8 (-1)",
+                "CHA": "10 (+0)"
+              }
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Armor Class.** 16 (natural armor)\n**Hit Points.** 76 (8d12 + 24)\n**Speed.** 30 ft. 40 ft. swim\n**Saving Throws.** Dex +6, Con +6\n**Skills.** Acrobatics +6, Stealth +6\n**Damage Vulnerabilities.** fire\n**Damage Resistances.** cold\n**Damage Immunities.** poison, acid\n**Condition Immunities.** blinded, charmed, exhaustion\n**Senses.** Darkvision 60ft, passive Perception 9\n**Languages.** Common\n**Challenge.** 4 (1,100 XP)\n**Proficiency Bonus.** +3"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Amphibious.** The frog can breathe air and water.\n\n**Symbiotic Spores.** The frog is covered in a layer of symbiotic spores that provide it with resistance to poison and acid damage. In addition, the spores can be released as a defensive mechanism. As an action, the frog can release a cloud of spores in a 10-foot radius around it. Each creature in that area must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. While poisoned in this way, a target takes 7 (2d6) poison damage at the start of each of its turns. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\n**Brave.** Ếch cộng sinh has advantage on saving throws against being frightened.\n\n**Blood Frenzy.** Ếch cộng sinh has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+            }
+          ]
+        },
+        {
+          "id": "sec_1797361124970_oa6vyr",
+          "title": "Actions",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "**Multiattack.** Ếch cộng sinh makes two Claw attacks or two Rotting attacks.\n\n**Poison G.** *Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) poison damage. Dex check hoặc bị graple. DC 13. Str check để thoát.\n\n**Poison P.** *Ranged Weapon Attack:* +6 to hit, range 20/60 ft., one target. Hit: 2d8 poison damage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_erythia",
+      "title": "Erythia",
+      "subtitle": "Kẻ Kế Thừa Ác Ma",
+      "category": "factions",
+      "typeLabel": "RECORD · GODDESS",
+      "aliases": [],
+      "lead": "Nữ thần Erythia - Kẻ kế thừa ác ma - là con gái của thần tình yêu Illiadvier, được biết đến như vị tân thần không có người thờ phụng.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124886_br3n45",
+          "title": "Mô tả",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Trong lời kể của tín đồ, Erythia từng xuất hiện dưới hình dạng một cô gái có mái tóc màu bạch kim dài chấm đất và làn da nhợt nhạt, trên mặt có một vài miếng vảy bạc như da rắn, thân hình quyến rũ, chân có móng sắc, cưỡi trên lưng một con rắn khổng lồ màu trắng với đôi mắt màu hổ phách. Trong một vài lời truyền miệng khác, Erythia lại mang hình dáng to lớn với đôi cánh ác ma màu xám bạc, nửa trên là người và nửa thân dưới là rắn."
+            }
+          ]
+        },
+        {
+          "id": "sec_1797361124893_tal2dl",
+          "title": "Cõi thiêng liêng",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Chưa một ai từng nghe nói về bất cứ nơi nào được coi như cõi thiêng liêng của Erythia, ngay cả vị tín đồ thân cận nhất của cô - một á thần vì yêu mà can tâm tình nguyện trở thành tín đồ vô điều kiện ngay từ khi cô chưa có bất cứ tín đồ nào cũng không biết điều này."
+            }
+          ]
+        },
+        {
+          "id": "sec_1797361124900_ztbk8x",
+          "title": "Các mối quan hệ",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "**Á thần rừng tuyết Ilad**"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Kẻ được thế nhân gọi là Odnoliub, tín đồ đầu tiên của Erythia, vốn là một eladrin mùa đông sinh sống trong rừng tuyết của dãy Helerius có tuổi thọ đến vài trăm năm. Mạnh mẽ và lạnh lùng, sức mạnh của anh đã tiệm cận một vị thần nhưng vì cơ duyên với Erythia mà từ bỏ ngưỡng cửa để bước vào Biển Sao phía cuối con đường luân hồi."
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Chúa tể dối trá**"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Vị thần nhắm đến khả năng thao túng linh hồn bẩm sinh của Erythia khiến cô bị cha - Thần tình yêu Illiadvier - giấu trong một hầm ngục vô danh tại Vainheim ngay từ khi sinh ra. Đây chính là lý do lớn nhất khiến Erythia là một vị thần không được biết đến và thờ phụng."
+            }
+          ]
+        },
+        {
+          "id": "sec_1797361124907_r4ou89",
+          "title": "Thần lực",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Erythia cai quản một nhánh của hành lang luân hồi, dẫn dắt những linh hồn lưu lạc trở về đúng với dòng chảy luân hồi trong phạm vi mà mình cai quản."
+            }
+          ]
+        },
+        {
+          "id": "sec_1797361124914_e7d02p",
+          "title": "Thiên tính",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Erythia là một vị thần trung lập. Phần lớn lý do là vì cô chưa từng được trưởng thành như một vị thần bình thường và chưa từng tiếp xúc với thế giới bên ngoài."
+            }
+          ]
+        },
+        {
+          "id": "sec_1797361124921_9d0ktr",
+          "title": "Không còn là \"Vị thần không được thờ phụng\"",
+          "blocks": []
+        },
+        {
+          "id": "sec_1797361124928_o1tvds",
+          "title": "Không còn là vị thần vô danh trong hầm ngục",
+          "blocks": []
+        },
+        {
+          "id": "sec_1797361124928_credit",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Tạo bởi: Ai đó từng có biệt danh discord là Catt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_han_dung",
+      "title": "Hàn Dung",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124746_qkbt31",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level evocation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S, M (Một vài tinh thể muối hoặc một nhúm bồ hóng)\n**Duration:** Instantaneous\n**Description:** Quyền thuật này cho phép bạn làm tan băng và tuyết, hoặc gây sát thương cho những sinh vật hệ Hàn.\n\nBăng và tuyết tan bằng cách này sẽ tạo ra lượng nước có thể tích bằng 1/5 thể tích băng hoặc tuyết ban đầu. Tùy vào nhiệt độ môi trường, nước có thể đóng băng lại sau khi chảy.\n\nGây sát thương 1d10 fire damage cho những sinh vật resistant cold damage. **At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d10 fire damage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_hoat_tac",
+      "title": "Hoạt Tác",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124837_ri60kw",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 90ft\n**Components:** V, S\n**Duration:** 1 min\n**Description:** Bạn có thể tạo hiệu ứng động cho một đối tượng giống như dây thừng và không có sự sống. Kích cỡ giả định một sợi dây có đường kính 1 inch.\n\nGiảm 50% chiều dài tối đa cho mỗi inch độ dày bổ sung và tăng 50% cho mỗi lần giảm một nửa đường kính của dây.\n\nCác lệnh có thể là “cuộn” (tạo thành một chồng cuộn gọn gàng), “cuộn và thắt nút”, “vòng”, “vòng và thắt nút”, “buộc và thắt nút” và các lệnh đối lập của tất cả các lệnh trên (ví dụ như “tháo cuộn\"). Bạn có thể đưa ra một mệnh lệnh mỗi round dưới dạng move, như thể chỉ đạo một phép thuật đang hoạt động.\n\nSợi dây chỉ có thể quấn quanh một sinh vật hoặc một vật thể trong phạm vi 1 foot so với nó vì vậy nó phải được ném gần mục tiêu đã định. Làm như vậy yêu cầu một tấn công tầm xa thành công (phạm vi tăng thêm 10 feet). Một sợi dây có đường kính 1 inch điển hình có AC 10 và yêu cầu STR check DC 23 để làm đứt nó. Sợi dây không gây sát thương, nhưng nó có thể được sử dụng làm dây nhảy hoặc khiến một đối thủ đơn lẻ không thể DEX save khi trúng phép thuật.\n\nBản thân sợi dây và bất kỳ nút thắt nào buộc trong đó không phải là phép thuật.\n\nQuyền thuật này +2 cho bất kỳ lần check nào để sử dụng dây sau khi đã chuyển đổi.\n\nQuyền thuật này không thể làm động các đồ vật được mang hoặc đeo bởi một sinh vật."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_hoat_thuy",
+      "title": "Hoạt Thủy",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124774_dmvdg1",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Một lọ nước suối tinh khiết pha với dầu chu sa)\n**Duration:** Concentration, up to 1 min\n**Description:** Quyền thuật này cho phép bạn tạo hoạt cảnh cho nước, khối nước này có HP gấp đôi một vật thể có cùng kích thước và độ cứng bằng 0."
             }
           ]
         }
@@ -1155,6 +1710,20 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_illiadvier",
+      "title": "Illiadvier",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần của cung tiễn và tình yêu. Cai quản những tầng mây, đồng cỏ và mùa màng. Bảo hộ cho các elf và half elf.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_illiasviel",
@@ -1292,6 +1861,36 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_khai_be",
+      "title": "Khai / Bế",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124718_wz8vvq",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*Cantrip transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S, M (Một chiếc chìa khóa bằng đồng)\n**Duration:** Instantaneous\n**Description:** Bạn có thể mở hoặc đóng (bạn chọn) một cánh cửa, rương, hộp, cửa sổ, túi, balo, chai lọ, thùng hoặc bất kì vật chứa nào khác. Nếu vật thể chống lại hành động này (ví dụ ổ khóa trên chiếc rương hoặc thanh cài cửa sổ) thì quyền thuật sẽ thất bại. Ngoài ra, quyền thuật chỉ có thể đóng hoặc mở những thứ nặng từ 30 pound trở xuống, do đó cửa ra vào, rương và các đồ vật tương tự có kích thước khổng lồ có thể không bị ảnh hưởng bởi quyền thuật này."
+            }
+          ]
+        }
+      ]
     },
     {
       "recordId": "record_khe_uoc_doi_tra",
@@ -1474,6 +2073,20 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_kim_nhat_tu",
+      "title": "Kim Nhật Tử",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · GODDESS",
+      "aliases": [],
+      "lead": "Nữ thần trí tuệ và thư viện. Cai quản tri thức và sự thông thái. Bảo hộ cho các hiền giả.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
       "recordId": "record_kinh_thoi_khong",
       "title": "Kính Thời Không",
       "subtitle": "Pháp Bảo Ngưng Đọng Dòng Thời Gian",
@@ -1500,6 +2113,66 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_linh_tu",
+      "title": "Linh Tự",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124823_4itxfi",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*5th level necromancy. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Một tín vật cầu nguyện nhỏ)\n**Duration:** 1 min\n**Description:** Bạn có thể gửi linh hồn của mình ra bên ngoài cơ thể ở dạng vô hình trong khi vẫn duy trì một số chức năng của sự sống bên trong cơ thể vật chất. Linh hồn của bạn được coi như một sinh vật có thực thể để xác định chuyển động, ưu điểm và nhược điểm của nó, đồng thời có tốc độ 80 feet nhưng không thể di chuyển xa cơ thể bạn hơn 200 feet.\n\nỞ dạng linh hồn, một spell caster sử dụng Commune with lesser spirit hoặc Commune with greater spirit có thể liên lạc với bạn và bạn có thể sử dụng các phép thuật chỉ có yêu cầu dùng lời nói. Bạn không thể gây ra các tấn công vật lý hoặc tạo ảnh hưởng đến thế giới vật chất, và bạn có thể đưa linh hồn trở lại cơ thể trong lượt của mình bằng một action.\n\nTrong khi bạn hoạt động ở dạng linh hồn, cơ thể của bạn ở trạng thái nửa tỉnh nửa mê, nó chỉ có thể move với speed bình thường mỗi turn, mất phần thưởng Dexterity bonus vào AC (nếu có) và cho kẻ thù +1 vào to hit tấn công nó. Trong phạm vi 5 feet tính từ cơ thể bạn, bạn có thể ra lệnh cho nó thực hiện các hành động đơn giản như đi bộ, nói chuyện (theo kiểu chậm chạp, lắp bắp) hoặc ăn uống.\n\nSát thương linh hồn và cơ thể bạn phải chịu sẽ trừ vào tổng HP của bạn. Nếu bạn bị giảm xuống 0 HP hoặc phải chịu sát thương nhiều hơn max HP, bạn sẽ chết. Tương tự như vậy, bạn sẽ chết nếu cơ thể của bạn di chuyển cách xa linh hồn bạn hơn 200 feet và bạn không thể đi theo (ví dụ như khi đang chịu tác dụng của Spirit Needle), hoặc nếu bạn bị ngăn cản trở lại cơ thể của mình khi quyền thuật kết thúc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_loan_tu_khao",
+      "title": "Loạn Tự Khảo",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124844_3tofzy",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level divination. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S\n**Duration:** Concentration, up to 10 min\n**Description:** Quyền thuật này cho phép bạn phát hiện ra hào quang của các chaotic creatures, clerics of chaotic deities, chaotic spells, và chaotic magic items. Bạn dễ bị ảnh hưởng bởi hào quang hỗn loạn áp đảo nếu bạn là một sinh vật Law.\n\nNgược lại, bạn cũng có thể phát hiện ra các sinh vật, phép thuật, vật phẩm ma thuật thuộc Law và dễ bị ảnh hưởng bởi hào quang nguyên tắc áp đảo nếu bạn là sinh vật chaotic.\n\nPhạm vi hình nón bán kính 30ft tính từ bạn.\n\nQuyền thuật có thể xuyên qua hầu hết các rào cản, nhưng nó bị chặn bởi 1 foot đá, 1 inch kim loại thông thường, một tấm chì mỏng hoặc 3 foot gỗ hoặc đất."
+            }
+          ]
+        }
+      ]
     },
     {
       "recordId": "record_loi_nguoi_giu_den",
@@ -1619,6 +2292,50 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_lynx_ru",
+      "title": "Lynx-ru",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · GODDESS",
+      "aliases": [],
+      "lead": "Nữ thần của nước và những dòng sông. Cai quản sức khỏe và bệnh tật. Bảo hộ cho những y dược sư.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
+      "operation": "update",
+      "recordId": "record_mat_hieu",
+      "title": "Mật Hiệu",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124865_v4ixia",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level enchantment. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** S\n**Duration:** 1 min\n**Description:** Sử dụng các phương tiện phi ngôn ngữ, bạn có thể truyền đạt một thông điệp đơn giản tới một sinh vật có trí thông minh khác trong phạm vi. Chỉ cần vẫy tay, đặt một cuộn giấy lên bàn, nhướng mày hoặc làm bất kỳ dấu hiệu nào khác, quyền thuật cho phép đối tượng mục tiêu hiểu được bất kỳ ý nghĩ hoàn chỉnh nào gồm 25 từ trở xuống, miễn là bạn và mục tiêu có thể giao tiếp với nhau.\n\nBạn không thể gửi tin nhắn bằng lời nói nếu bạn không nói được ngôn ngữ của mục tiêu nhưng có thể truyền tải một cảm xúc đơn giản (chẳng hạn như “giúp đỡ” hoặc “nguy hiểm”).\n\nBạn có thể sử dụng câu thần chú này ngay cả khi bạn bị trói và bịt miệng, miễn là sự tập trung vào người của bạn."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_mizuumi",
       "title": "Mizuumi",
       "subtitle": "Huge Elemental, Unaligned",
@@ -1695,6 +2412,36 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_moc_khoi_loi",
+      "title": "Mộc Khôi Lỗi",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124795_tmqa6w",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S, M (Hỗn hợp bột chu sa và hạt đào xay)\n**Duration:** Concentration, up to 1 min\n**Description:** Quyền thuật này làm cho một vật thể bằng gỗ có kích thước small hoặc smaller khả năng di chuyển và trông như có sự sống, sau đó khiến nó ngay lập tức tấn công bất kỳ ai hoặc bất cứ thứ gì bạn chỉ định ban đầu. Các đồ vật bằng gỗ trở thành con rối bằng quyền thuật này sử dụng thuộc tính của Arrowplant. Câu thần chú không thể làm động các đồ vật được mang hoặc đeo bởi một sinh vật."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_moc_tan",
       "title": "Mộc Tán",
       "subtitle": "Vũ Khí",
@@ -1732,6 +2479,66 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_nga_quy_khieu",
+      "title": "Ngạ Quỷ Khiếu",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124711_z6o27n",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*Cantrip illusion. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 120ft\n**Components:** V, S, M (Một mẩu len hoặc một cục sáp nhỏ)\n**Duration:** 1 round\n**Description:** Ngạ Quỷ Khiếu cho phép bạn tạo ra, duy trì hoặc tăng, giảm âm thanh ở một vùng không gian hình lập phương cạnh 20ft. Hãy chọn loại âm thanh được tạo ra, sau đó bạn sẽ không thể thay đổi đặc tính của âm thanh nữa.\n\nÂm thanh được tạo ra có thể là tiếng nói chuyện, ca hát, la hét, đi bộ, diễu hành hoặc chạy... Ngạ Quỷ Khiếu có thể tạo ra bất kỳ âm thanh nào trong giới hạn âm lượng mà người bình thường có thể nghe thấy. Một bầy chuột vừa chạy vừa kêu có âm lượng tương đương tám người vừa chạy vừa la hét. Tiếng sư tử rống tương tương với mười sáu người, trong khi tiếng hổ gầm tương đương âm thanh của hai mươi người.\n\nÂm lượng của âm thanh phụ thuộc vào trình độ của bạn. Bạn có thể tạo ra tiếng ồn như bốn người bình thường ở mỗi level, tối đa 20 người.\n\n- Ngạ Quỷ Khiếu có thể cường hóa hiệu quả của Silent image.\n\n- Ngạ Quỷ Khiếu có thể tạo ra âm thanh vĩnh viễn bằng một phép thuật vĩnh viễn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_nga_quy_quang",
+      "title": "Ngạ Quỷ Quang",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124830_b8z4cu",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level necromancy. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 100ft\n**Components:** V, S, M (Một ít photpho)\n**Duration:** Concentration, up to 1 min\n**Description:** Bạn tạo ra một vầng hào quang màu xanh lục ma quái ở một điểm mà bạn chọn trong phạm vi. Ánh sáng khiến các sinh vật trong hình cầu bán kính 30 feet bị sợ hãi trừ khi chúng thành công WIS save. Ánh sáng có thể được định hình thành bất kỳ dạng nào có kích thước trung bình hoặc nhỏ và có thể di chuyển với tốc độ 30 feet miễn là bạn duy trì sự tập trung.\n\nHình dạng của ánh sáng ma có thể thay đổi bất cứ lúc nào trong thời gian của quyền thuật như một free action."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_ngon_nen_tin_hieu",
       "title": "Ngọn nến tín hiệu",
       "subtitle": "Vật Phẩm Ma Thuật",
@@ -1765,6 +2572,51 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_nguyen_nhan",
+      "title": "Nguyên Nhẫn",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124732_v23w7q",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level abjuration. (Vô Nhân, Vũ Công, Dòng Hội Huy)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Touch\n**Components:** V, S\n**Duration:** 24 hours\n**Description:** Một sinh vật được bảo vệ bởi Nguyên Nhẫn không bị tổn hại khi ở trong môi trường nóng hoặc lạnh. Nó có thể tồn tại thoải mái trong điều kiện từ –50 đến 140 độ F mà không cần phải Con save. Bao gồm cả trang bị của sinh vật cũng được bảo vệ.\n\nNguyên Nhẫn không thể bảo vệ sinh vật khỏi các môi trường nguy cơ khác như khói độc, thiếu không khí, v.v. Nhưng nó giúp sinh vật kháng (resistant) cold damage và fire damage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_nguyet_dao",
+      "title": "Nguyệt Đảo",
+      "subtitle": "",
+      "category": "places",
+      "categoryName": "Địa Điểm",
+      "typeLabel": "RECORD · LOCATION",
+      "aliases": [],
+      "lead": "Một vùng thế ngoại đào nguyên ẩn sau sương mù, thách thức những kẻ tham lam với vàng bạc và kho báu.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_nguyet_tu_bi_ngan",
@@ -1847,6 +2699,66 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_nhan_quang_liet_diem",
+      "title": "Nhãn Quang Liệt Diệm",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124739_7ql9jz",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level evocation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S\n**Duration:** 1 minute\n**Description:** Quyền thuật này khiến đôi mắt của bạn tỏa ra ánh lửa (màu đỏ hoặc vàng do bạn chọn), chiếu sáng và đốt cháy các vật liệu dễ cháy trong một hình lập phương cạnh 5ft bằng cách cố định tầm nhìn của bạn vào một điểm trong vòng 60 feet như một hành động.\n\nKhông thể đốt sinh vật sống với hiệu ứng này nhưng các sinh vật mang hoặc đeo các vật phẩm mà bạn đốt cháy sẽ nhận 1d6 fire damage nếu fail Dex save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_nhien_hoa_tieu_dao",
+      "title": "Nhiên Hỏa Tiêu Đao",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124816_j0x2b3",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*2nd level evocation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 20/60ft\n**Components:** V, S, M (Shuriken phủ nhựa thông và lưu huỳnh)\n**Duration:** Instantaneous\n**Description:** Quyền thuật này tạo ra shuriken được bọc trong lửa ma thuật. Bạn có thể ném nó như một đòn tấn công tầm xa thông thường vào bất kỳ mục tiêu nào trong tầm đánh và gây thêm 1d8 fire damage.\nBất kỳ damage nào do shuriken lửa gây ra (bao gồm cả STR mod và sneak attack bonuses) cũng là fire damage. Lửa trên shuriken không thể đốt cháy vật liệu dễ cháy hoặc đồ vật nào.\n\n**At Higher Levels:** Quyền thuật này tạo ra thêm 1 chiếc magic shuriken cho mỗi level spell slot. Bạn có thể nhắm vào 1 mục tiêu hoặc vào các mục tiêu khác nhau và tung to hit cho mỗi shuriken một attack riêng."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_nuoc_mat_than_mua",
       "title": "Nước Mắt Thần Mưa",
       "subtitle": "Vũ Khí",
@@ -1913,6 +2825,20 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_rate",
+      "title": "Rate",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · GODDESS",
+      "aliases": [],
+      "lead": "Nữ thần chiến tranh được biết đến rằng đã xuất hiện từ thời kì thế giới sơ khai cùng với các vị đại thần khác. Nổi tiếng với việc không mặc giáp nặng khi chiến đấu và sử dụng cùng lúc hai thanh kiếm dài cùng một thanh trọng kiếm.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
       "recordId": "record_red_ash_lantern",
       "title": "Red Ash Lantern",
       "subtitle": "Vật Phẩm Ma Thuật",
@@ -1971,6 +2897,11 @@
           "id": "sec_1791817050836_yx9h56",
           "title": "Ý nghĩa",
           "blocks": [
+            {
+              "kind": "image",
+              "text": "Regan",
+              "url": "regan"
+            },
             {
               "kind": "paragraph",
               "text": "Người địa phương gọi là Li Căn, có nghĩa là nguồn gốc, căn nguyên, nơi khởi nguồn, nơi khai sinh của của Li. Li hay Long, là loài vật trong nhiều truyền thuyết của người dân bản xứ nơi đây, tượng trưng cho quyền lực chí cao vô thượng và sức mạnh tuyệt đối."
@@ -2161,6 +3092,23 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_seedweaver",
+      "title": "Người gieo hạt",
+      "title_en": "Seedweaver",
+      "subtitle": "Seedweaver",
+      "category": "classes",
+      "typeLabel": "RECORD · CLASS",
+      "aliases": [
+        "Seedweaver"
+      ],
+      "lead": "Khi một Seedweaver bước vào chiến trường, đất đai bắt đầu tơi xốp, cây cối sẽ sinh sôi. Dây leo siết chặt kẻ địch, nấm độc lan ra khắp nơi, và những cây ăn thịt khổng lồ trồi lên từ lòng đất. Đồng minh được chữa lành bởi cây thuốc trong khi kẻ thù bị nuốt chửng bởi những chiếc gai nhọn chết chóc.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_shadow_stalker",
@@ -2831,6 +3779,37 @@
       ]
     },
     {
+      "operation": "update",
+      "recordId": "record_su_bao_ho_cua_toru",
+      "title": "Sự bảo hộ của Toru",
+      "subtitle": "Đá quý, Thần thoại",
+      "category": "items",
+      "categoryName": "Vật Phẩm",
+      "typeLabel": "RECORD · ITEM",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124956_tz8atz",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "image",
+              "text": "Sự bảo hộ của Toru",
+              "url": "su_bao_ho_cua_toru"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Cho một nhân vật có thể đi từ thế giới (arc) này sang thế giới khác mà không cần phải hoàn thành nhiệm vụ ở thế giới trước đó, cũng không tổn hao bất cứ vật phẩm hay sức mạnh nào.\n\nChỉ dùng được một lần."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_su_bao_ve_cua_erythia",
       "title": "Sự bảo vệ của Erythia",
       "subtitle": "Vật Phẩm Ma Thuật",
@@ -2968,6 +3947,65 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_tet_enchan",
+      "title": "Tet-enchan",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần của trò chơi và trẻ em. Cai quản dòng chảy phép thuật. Bảo hộ cho Cổng Tinh Linh.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
+      "operation": "update",
+      "recordId": "record_thach_vu",
+      "title": "Thạch Vũ",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124760_mmvumb",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level evocation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 round\n**Range:** 120ft\n**Components:** V, S, M (Một miếng ngọc trị giá ít nhất 5 gp)\n**Duration:** Instantaneous\n**Description:** Bạn tạo ra một cơn mưa đá gây sát thương cho sinh vật và đồ vật trong phạm vi hình trụ bán kính 5ft, cao 40ft.\n\nSinh vật trong phạm vi ảnh hưởng của phép thuật phải Dex save chịu 2d8 bludgeoning damage, fail save nhận một nửa sát thương.\n\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d8 bludgeoning damage và thêm 5ft bán kính cho mỗi cấp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_thanh_kiem_rung_mua",
+      "title": "Thanh kiếm rừng mưa",
+      "subtitle": "",
+      "category": "lore",
+      "categoryName": "Tri Thức",
+      "typeLabel": "RECORD · LORE",
+      "aliases": [],
+      "lead": "Truyền thuyết dân gian xứ Tikva về một nữ dũng giả và thanh kiếm của cô ấy, một thanh kiếm luôn tìm mọi cách để trở về rừng mưa nơi cô ấy đã ngã xuống.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
       "recordId": "record_thap_tro_do",
       "title": "Tháp Tro Đỏ",
       "subtitle": "Bí Ẩn Vùng Hoang Mạc Cực Bắc",
@@ -3024,6 +4062,80 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_thien_tieu",
+      "title": "Thiên Tiêu",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần của âm nhạc và thơ ca. Cai quản nghệ thuật và thẩm mỹ. Bảo hộ cho các nghệ nhân, sự vui vẻ và tiệc tùng.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
+      "operation": "update",
+      "recordId": "record_thiet_quyen",
+      "title": "Thiết Quyên",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124767_9mpuuz",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân, Vũ Công)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 60ft\n**Components:** V, S, M (Một dải lụa)\n**Duration:** Instantaneous\n**Description:** Sử dụng quyền thuật này khiên dải lụa trong tay bạn trở nên cứng rắn như sắt thép nếu bạn tấn công một sinh vật mà bạn nhìn thấy trong tầm đánh, khi trúng gây 1d10 magic slashing damage.\n\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d10 magic slashing damage cho mỗi cấp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_thoi_mien",
+      "title": "Thôi Miên",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124858_avuz87",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*2nd level enchantment. (Vô Nhân, Vũ Công)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S\n**Duration:** 1 min\n**Description:** Cử chỉ và thần chú của bạn mê hoặc những sinh vật xung quanh, khiến chúng phải WIS save hoặc dừng lại và ngây người nhìn bạn. Bạn có thể sử dụng sự ngây ngẩn của chúng để làm cho các đề xuất và yêu cầu của bạn nghe có vẻ hợp lý hơn. Roll 4d10 để xem tổng số HP của các sinh vật mà bạn tác động. Sinh vật có ít HP hơn bị ảnh hưởng trước sinh vật có nhiều HP hơn. Chỉ những sinh vật có thể nhìn hoặc nghe thấy bạn mới bị ảnh hưởng, nhưng chúng không cần phải hiểu bạn mới bị thôi miên.\n\nNếu bạn sử dụng quyền thuật này trong combat, mỗi mục tiêu sẽ được thêm 1d4 khi save. Nếu quyền thuật chỉ ảnh hưởng đến một sinh vật duy nhất không tham chiến vào thời điểm đó, thì save của nó trừ 1d4.\n\nTrong khi đối tượng bị mê hoặc bởi quyền thuật này, nó phản ứng như thể nó có thái độ thân thiện hơn với bạn. Điều này cho phép bạn thực hiện một yêu cầu duy nhất đối với sinh vật bị ảnh hưởng (miễn là bạn có thể giao tiếp với nó). Yêu cầu phải ngắn gọn và hợp lý. Ngay cả sau khi quyền thuật kết thúc, sinh vật vẫn giữ thái độ mới đối với bạn, nhưng chỉ áp dụng với yêu cầu cụ thể đó.\n\nMột sinh vật fail save sẽ không nhớ rằng bạn đã cố gắng thôi miên nó."
+            }
+          ]
+        }
+      ]
     },
     {
       "recordId": "record_thoi_quang_thuat",
@@ -3089,6 +4201,36 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_tich_lan",
+      "title": "Tích Lân",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124872_8vw79t",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** Self\n**Components:** V, S, M (Một hình xăm con thằn lằn trên da của bạn)\n**Duration:** 1 min\n**Description:** Khi bạn sử dụng quyền thuật này, làn da của bạn cứng lại và lấp lánh như thể được bao phủ bởi một lớp vảy. Bạn được +2 AC cho đến khi hết hiệu ứng.\n\nAC cường hóa do Tích Lân được cộng dồn với lớp giáp tự nhiên của bạn (nếu có), nhưng không cộng dồn với các cường hóa khác cho giáp tự nhiên. Một sinh vật không có nature armor có AC tự nhiên +0, giống như một nhân vật chỉ mặc quần áo bình thường có AC +0."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_tieu_thuyet_666",
       "title": "Tiểu thuyết 6,66",
       "subtitle": "Vật Phẩm Ma Thuật",
@@ -3143,7 +4285,7 @@
             {
               "kind": "image",
               "text": "Tờ nháp của Ayin",
-              "url": "https://etarbox.onrender.com/static/kraf.png"
+              "url": "kraf"
             },
             {
               "kind": "paragraph",
@@ -3157,6 +4299,36 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_tran_mon",
+      "title": "Trấn Môn",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124851_gil2ab",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level abjuration. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 90ft\n**Components:** V\n**Duration:** 1 min\n**Description:** Câu thần chú này giúp đóng cửa, cổng, cửa sổ hoặc cửa chớp bằng gỗ, kim loại hoặc đá. Phép thuật ảnh hưởng đến cổng như thể nó được đóng an toàn và khóa bình thường. Một knock spell hoặc Dispel magic thành công có thể vô hiệu hóa Trấn Môn.\n\nMột cổng bị ảnh hưởng bởi Trấn Môn tăng 5 vào DC để buộc mở cổng."
+            }
+          ]
+        }
+      ]
     },
     {
       "recordId": "record_trong_thach_anh",
@@ -3265,7 +4437,7 @@
       "aliases": [
         "Văn Hải"
       ],
-      "lead": "",
+      "lead": "Xứ sở đào tạo ra thần linh lại trở thành vùng đất ngay cả thần linh cũng không thể bảo hộ được.",
       "summary": "",
       "revision": 2,
       "relationships": [],
@@ -3279,6 +4451,11 @@
           "id": "sec_1791816565675_mlsmj3",
           "title": "",
           "blocks": [
+            {
+              "kind": "image",
+              "text": "Vainheim",
+              "url": "vainheim"
+            },
             {
               "kind": "paragraph",
               "text": "Một thế giới được kiến thiết bởi Đấng Sáng Tạo Toru. Lấy học viện Vainheim làm trung tâm, ở đây không có quốc gia, không có quận huyện, không có quân chủ. Dưới sự quản lý trực tiếp của Toru Lord, thế giới Vainheim từ một hạt giống sao nhỏ bé chậm rãi trở thành miền đất hứa mà mọi thần linh đều muốn ghé thăm một lần."
@@ -3631,7 +4808,7 @@
             {
               "kind": "image",
               "text": "Vân Tự Cát Ngữ",
-              "url": "https://etarbox.onrender.com/static/etherila_tatoo.png"
+              "url": "etherila_tatoo"
             },
             {
               "kind": "paragraph",
@@ -3645,6 +4822,23 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_voidwalker",
+      "title": "Vô Nhân",
+      "title_en": "Voidwalker",
+      "subtitle": "Voidwalker",
+      "category": "classes",
+      "typeLabel": "RECORD · CLASS",
+      "aliases": [
+        "Voidwalker"
+      ],
+      "lead": "Thân nhập hư vô, tâm quy đại đạo, vạn kiếp vô nhiễm, nhất niệm đoạn trần duyên.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_vu_nguyet_thanh",
@@ -3673,6 +4867,95 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_vu_the",
+      "title": "Vụ Thê",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124753_pmh5m1",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 round\n**Range:** Touch\n**Components:** V, S, M (Một đám cháy từ gỗ màu xanh)\n**Duration:** 1 min\n**Description:** Bạn tạo ra một chiếc thang dài tới 40ft và rộng 10ft được tạo hình từ khói tỏa ra từ ngọn lửa khi bạn niệm chú.\n\nThang khói hầu như không có trọng lượng và có thể dễ dàng thay đổi độ dài. Luôn ổn định và cứng nhắc, thang không cần điểm tựa hay vật gì để dựa vào mà chỉ cần đặt vào vị trí mong muốn và leo lên.\n\nBằng cách thi triển lại phép thuật này, thang khói hiện có trước đó sẽ biến mất và tạo ra một chiếc thang mới."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_vu_toa",
+      "title": "Vụ Tỏa",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124788_b5en4x",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level conjuration. (Vô Nhân, Vũ công)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 20ft\n**Components:** V, S\n**Duration:** 1 min\n**Description:** Một làn hơi sương mù phát sinh xung quanh bạn theo hình cầu bán kinh 20ft. Nó đứng yên khi được tạo ra. Hơi nước che khuất mọi tầm nhìn, kể cả darkvision ngoài 5 feet.\n\nGió vừa phải (hơn 11 dặm/giờ), sẽ phân tán sương mù trong 4 round. Gió mạnh (hơn 21 dặm/giờ) sẽ phân tán sương mù trong 1 round.\n\nQuyền thuật này không hoạt động dưới nước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_vuc_tham_cuc_lanh",
+      "title": "Vực Thẳm Cực Lạnh",
+      "subtitle": "",
+      "category": "places",
+      "categoryName": "Địa Điểm",
+      "typeLabel": "RECORD · LOCATION",
+      "aliases": [],
+      "lead": "Vùng đất lạnh đến mức ngay cả côn trùng cũng không sống nổi. Trong truyền thuyết, cung điện Sa Hàn của thần Apepclion ngự lại nơi tận cùng của biển băng.",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
+    },
+    {
+      "operation": "update",
+      "recordId": "record_wind_tiania",
+      "title": "Wind Tiania",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · GODDESS",
+      "aliases": [],
+      "lead": "Nữ thần của rượu và những cơn gió. Cai quản sự tự do và dẫn lối cho những kẻ đi lạc ở \"nơi gió bay qua\".",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_winter_rabbit",
@@ -3731,6 +5014,36 @@
       "operation": "update"
     },
     {
+      "operation": "update",
+      "recordId": "record_xa_tin",
+      "title": "Xà Tín",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124781_tyc694",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level transmutation. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 10ft\n**Components:** V, S, M (Răng nanh của rắn hổ mang)\n**Duration:** Instantaneous\n**Description:** Sử dụng quyền thuật này khiến nước bọt của bạn biến thành một chất độc cực mạnh mà sau đó bạn phun ra theo hình nón bán kính 10 foot. Các sinh vật bên trong hình nón phải Con save hoặc nhận 2d8 poison damage. Chất độc không ảnh hưởng đến bạn cũng như không tạo ra bất kỳ tác dụng phụ nào hoặc vẫn còn tác dụng sau khi phun.\n**At Higher Levels:** Khi sử dụng spell slot cấp độ 2 trở lên, quyền thuật sẽ gây thêm 1d8 bludgeoning damage cho mỗi cấp."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "recordId": "record_yali_yasi",
       "title": "Yali-yasi",
       "subtitle": "Dòng Băng Tuyết",
@@ -3754,6 +5067,11 @@
           "id": "sec_1791808277412_q7ebxi",
           "title": "Ngoại hình",
           "blocks": [
+            {
+              "kind": "image",
+              "text": "Yali-yasi",
+              "url": "yali_yasi"
+            },
             {
               "kind": "paragraph",
               "text": "Đa số các Yali-yasi đều có chiều cao vượt trội người bình thường, làn da ngăm xám và rất nhiều hình xăm trên cơ thể. Đôi tai nhọn của họ thường khiến người khác tưởng rằng họ là Elf, nhưng không giống như Elf các Yali-yasi thường đeo nhiều trang sức trên tai và ngón tay của mình. Trang sức có ý nghĩa quan trọng trong văn hóa chủng tộc nói chung và mang tính biểu tượng bộ tộc nói riêng.\n\nNgười Yali-yasi sinh ra đã có hình vẽ trên cơ thể, những hình này chỉ chiếm một phần diện tích rất nhỏ và thường khác nhau ở mỗi cá nhân. Thông thường sau khi trải qua lễ trưởng thành, các Yali-yasi sẽ tự xăm thêm các hình mà mình mong muốn."
@@ -3913,6 +5231,50 @@
         }
       ],
       "operation": "update"
+    },
+    {
+      "operation": "update",
+      "recordId": "record_yeu_thu",
+      "title": "Yêu Thứ",
+      "subtitle": "Etar's Manuscript",
+      "category": "spells",
+      "categoryName": "Ma Thuật",
+      "typeLabel": "RECORD · SPELL",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "sec_1797361124802_l0zsbn",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*1st level necromancy. (Vô Nhân)*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "**Casting time:** 1 action\n**Range:** 30ft\n**Components:** V, S, M (Một con dao găm)\n**Duration:** 1 round\n**Description:** Bạn sử dụng câu thần chú này lên bất kỳ vũ khí hai tay có cán bằng gỗ nào (chẳng hạn như rìu lớn) hoặc bất kỳ vũ khí có cán bằng gỗ nào (chẳng hạn như giáo dài hoặc đao). Lần tiếp theo vũ khí đó được sử dụng để thực hiện một cuộc tấn công cận chiến, vũ khí sẽ tấn công người sử dụng bằng attack của chính người đó.\n\nNgười tấn công không nhận được cảnh báo hoặc biết về tác dụng của pháp thuật đối với vũ khí của mình và sát thương tự gây ra không thể giảm một cách có ý thức hoặc chuyển thành sát thương không gây chết người (non-lethal). Khi vũ khí tấn công người sử dụng nó (dù thành công hay không) thì pháp thuật cũng sẽ hết hiệu lực ngay sau đó.\n\nQuyền thuật có thể áp dụng vào một loại vũ khí có kích thước bất kỳ miễn là người chủ thường sử dụng nó.\n\nVũ khí ma thuật (magic weapon) bị nhắm mục tiêu bởi quyền thuật này sẽ được Wis save. Vũ khí sử dụng Wis save của chính nó hoặc của người sử dụng nó, chọn cái cao hơn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "update",
+      "recordId": "record_zal",
+      "title": "Zal",
+      "subtitle": "",
+      "category": "factions",
+      "typeLabel": "RECORD · DEITY",
+      "aliases": [],
+      "lead": "Vị thần của đất đai và nông nghiệp. Cai quản những cánh đồng và động vật. Bảo hộ cho những người \"không phải là quý tộc\".",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": []
     },
     {
       "recordId": "record_zerbrechens",
