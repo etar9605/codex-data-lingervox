@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.51_1797363209299",
-  "toVersion": "2.1.51",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.51",
+  "packageId": "wu_github_v2.1.52_1797365484725",
+  "toVersion": "2.1.52",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.52",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-15T19:33:29.299Z",
+  "createdAt": "2026-12-15T20:11:24.725Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -2911,7 +2911,7 @@
       ],
       "lead": "Mọi người đều biết đây là một nơi cực kỳ trù phú và giàu có, lưng dựa núi, mặt nhìn sông, còn có hồ Monika xinh đẹp và những vũ công uyển chuyển như nước.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "themes": {
         "secondary": [
@@ -2923,11 +2923,6 @@
           "id": "sec_1791817050836_yx9h56",
           "title": "Ý nghĩa",
           "blocks": [
-            {
-              "kind": "image",
-              "text": "Regan",
-              "url": "regan"
-            },
             {
               "kind": "paragraph",
               "text": "Người địa phương gọi là Li Căn, có nghĩa là nguồn gốc, căn nguyên, nơi khởi nguồn, nơi khai sinh của của Li. Li hay Long, là loài vật trong nhiều truyền thuyết của người dân bản xứ nơi đây, tượng trưng cho quyền lực chí cao vô thượng và sức mạnh tuyệt đối."
@@ -3073,6 +3068,11 @@
           "id": "sec_1791817332484_8096sg",
           "title": "Tô thị",
           "blocks": [
+            {
+              "kind": "image",
+              "text": "Tô thị",
+              "url": "regan"
+            },
             {
               "kind": "paragraph",
               "text": "Nữ tử họ Tô múa rất đẹp, nam tử họ Tô biết vũ đạo. Một nam một nữ Tô gia thường phụ trách ở trên tế đàn thực hiện vũ đạo của những nghi lễ trong đại điển lớn ở Li Căn. Nữ tử sẽ khiêu vũ dưới phi bạch, sử dụng thân ảnh uyển chuyển và phi bạch khiến họ có thể nhảy múa trong khi ở trên không trung. Nam tử nhảy trên mặt một chiếc trống lớn ở bên dưới, cùng nữ tử tạo nên hiệu ứng ma thuật cực kỳ thần thánh. Nhưng điệu múa này đã thất truyền. 50 năm đổ lại đây không còn ai trong Tô gia có thể nhảy lại nó nữa.\n\nTô gia ban đầu chỉ là một gia đình nhỏ có truyền thống vũ đạo, sau khi Tô Tịch Nhu, một nữ kỳ nhân của Tô gia thời bấy giờ dùng một điệu vũ trác tuyệt khuynh đảo chúng sinh, thậm chí còn mời được cả thần linh đến thưởng thức, Tô gia từ đó phất lên như diều gặp gió, thậm chí đặt chân được vào hàng ngũ Thập Đại Gia Tộc.\n\nTô gia ở Li Căn là một gia tộc xa hoa, họ suy tàn trở thành gia tộc trung lưu sau khi điệu nhảy tế thần bị thất truyền. Dân gian vẫn luôn bàn tán về lý do vì sao gia tộc đó vẫn lưu lại được trong thập đại gia tộc ở Li Căn dù cho giờ đã không còn như trước."
