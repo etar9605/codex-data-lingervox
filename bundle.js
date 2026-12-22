@@ -47,6 +47,20 @@ if (fs.existsSync(dataDir)) {
   });
 }
 
+// Quà tặng / thành tựu. Lỗi thì dừng hẳn, để không phát hành một gói thiếu quà.
+const achievements = JSON.parse(fs.readFileSync('achievements.json', 'utf8'));
+const seen = new Set();
+for (const ach of achievements) {
+  const code = String(ach.unlockCondition?.value || '').trim().toUpperCase();
+  const isGift = ach.unlockCondition?.type === 'redeem_code';
+  if (!ach.id || !ach.title) throw new Error(`achievements.json: thiếu id hoặc title: ${JSON.stringify(ach)}`);
+  if (isGift && !code) throw new Error(`achievements.json: "${ach.id}" chưa có mã`);
+  for (const key of [`id ${ach.id}`, ...(isGift ? [`mã ${code}`] : [])]) {
+    if (seen.has(key)) throw new Error(`achievements.json: trùng ${key}`);
+    seen.add(key);
+  }
+}
+
 const updatePackage = {
   format: 'lingervox-world-update',
   packageId: packageId,
@@ -57,6 +71,7 @@ const updatePackage = {
   signature: 'LVX-AUTO-GEN-SIG',
   checksum: 'auto',
   changes: allRecords,
+  achievements,
 };
 
 fs.writeFileSync('update-data-latest.json', JSON.stringify(updatePackage, null, 2));
