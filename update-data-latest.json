@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.52_1797365484725",
-  "toVersion": "2.1.52",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.52",
+  "packageId": "wu_github_v2.1.53_1797950836665",
+  "toVersion": "2.1.53",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.53",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-15T20:11:24.725Z",
+  "createdAt": "2026-12-22T14:47:16.665Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -5574,5 +5574,6 @@
       ],
       "operation": "update"
     }
-  ]
+  ],
+  "achievements": []
 }
