@@ -5,6 +5,7 @@ on:
     paths:
       - 'data/**'
       - 'image/**'
+      - 'achievements.json'
     branches:
       - main
   workflow_dispatch:

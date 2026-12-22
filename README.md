@@ -21,3 +21,31 @@ Ví dụ, hình vũ công của Regan minh họa cho mục Tô thị:
   ]
 }
 ```
+
+## Phát quà bằng mã
+
+Thêm quà vào `achievements.json` rồi đẩy lên `main`. Gói cập nhật tự đóng lại, người chơi tải gói là nhập được mã, không cần cài app mới.
+
+```json
+[
+  {
+    "id": "lu-khach-mua-dong",
+    "title": "Lữ Khách Mùa Đông",
+    "description": "Quà sự kiện mùa đông.",
+    "category": "codex",
+    "badgeLabel": "Sự Kiện",
+    "frameUrl": "khung-mua-dong",
+    "unlockCondition": {
+      "type": "redeem_code",
+      "value": "MUA-DONG-2026",
+      "hint": "Nhập mã tại mục Đổi mã."
+    }
+  }
+]
+```
+
+- `id`: đặt một lần rồi giữ nguyên, app nhớ quà đã nhận theo `id`.
+- `value`: mã người chơi nhập, không phân biệt chữ hoa hay thường.
+- `frameUrl`: tên file khung trong `image/`, không có `.webp`. Quà chỉ có thành tựu thì bỏ dòng này.
+- Ngừng một mã: đổi `value` sang mã khác. Đừng dùng `"operation": "delete"`: quà sẽ ẩn khỏi máy người đã nhận cho tới khi thêm lại đúng `id`.
+- Kho này công khai nên ai cũng đọc được mã.
