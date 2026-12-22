@@ -46,6 +46,6 @@ Thêm quà vào `achievements.json` rồi đẩy lên `main`. Gói cập nhật 
 
 - `id`: đặt một lần rồi giữ nguyên, app nhớ quà đã nhận theo `id`.
 - `value`: mã người chơi nhập, không phân biệt chữ hoa hay thường.
-- `frameUrl`: tên file khung trong `image/`, không có `.webp`. App `v0.47.0` trở về trước cần quà có khung; thiếu khung sẽ đeo nhầm một ảnh không tồn tại.
-- Ngừng một mã: đổi `value` sang mã khác. **Đừng xoá quà bằng `"operation": "delete"`**, người đã nhận sẽ mất quà.
+- `frameUrl`: tên file khung trong `image/`, không có `.webp`. Quà chỉ có thành tựu thì bỏ dòng này.
+- Ngừng một mã: đổi `value` sang mã khác. Đừng dùng `"operation": "delete"`: quà sẽ ẩn khỏi máy người đã nhận cho tới khi thêm lại đúng `id`.
 - Kho này công khai nên ai cũng đọc được mã.
