@@ -53,7 +53,7 @@ Thêm quà vào `achievements.json` rồi đẩy lên `main`. Gói cập nhật 
 
 ### Vẽ dấu sách
 
-- Hình dọc, nền trong suốt, lưu `.webp`. Nên dùng khổ 240 × 696 px; app hiện trong ô 44 × 128 px.
+- Hình dọc, nền trong suốt, lưu `.webp`. Nên dùng khổ 240 × 696 px; app hiện cao 128 px trên máy tính, 68 px trên điện thoại (rộng khoảng 23 px), nên họa tiết cần to và ít chi tiết.
 - Vẽ sát mép trên để trông như kẹp trong sách, đuôi dải chạm mép dưới.
-- Bình thường chỉ ló **gần nửa dưới** (khoảng 304 px cuối), nên đặt họa tiết chính ở đó. Dải thả dài hết khi vị trí đang đọc đã được lưu.
+- Bình thường chỉ ló **gần nửa dưới** (khoảng 304 px cuối), nên đặt họa tiết chính ở đó. Dải thả dài hết khi vị trí đang đọc đã được lưu. Trên điện thoại, dải mờ đi khi chỉ ló đuôi.
 - App có nền sáng và nền tối, nên tránh màu quá gần nền ở viền.
