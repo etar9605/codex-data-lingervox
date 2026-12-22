@@ -47,5 +47,13 @@ Thêm quà vào `achievements.json` rồi đẩy lên `main`. Gói cập nhật 
 - `id`: đặt một lần rồi giữ nguyên, app nhớ quà đã nhận theo `id`.
 - `value`: mã người chơi nhập, không phân biệt chữ hoa hay thường.
 - `frameUrl`: tên file khung trong `image/`, không có `.webp`. Quà chỉ có thành tựu thì bỏ dòng này.
+- `bookmarkUrl`: tên file dấu sách trong `image/`, không có `.webp`. Dùng riêng hoặc kèm khung đều được.
 - Ngừng một mã: đổi `value` sang mã khác. Đừng dùng `"operation": "delete"`: quà sẽ ẩn khỏi máy người đã nhận cho tới khi thêm lại đúng `id`.
 - Kho này công khai nên ai cũng đọc được mã.
+
+### Vẽ dấu sách
+
+- Hình dọc, nền trong suốt, lưu `.webp`. Nên dùng khổ 240 × 696 px; app hiện trong ô 44 × 128 px.
+- Vẽ sát mép trên để trông như kẹp trong sách, đuôi dải chạm mép dưới.
+- Bình thường chỉ ló **gần nửa dưới** (khoảng 304 px cuối), nên đặt họa tiết chính ở đó. Dải thả dài hết khi vị trí đang đọc đã được lưu.
+- App có nền sáng và nền tối, nên tránh màu quá gần nền ở viền.
