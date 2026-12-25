@@ -1,0 +1,65 @@
+{
+  "operation": "update",
+  "recordId": "record_caffeine_scourge",
+  "title": "Caffeine Scourge",
+  "subtitle": "Large Elemental, Chaotic Neutral",
+  "category": "monsters",
+  "categoryName": "Ma Vật",
+  "typeLabel": "RECORD · MONSTER",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "sec_1798195595353_sg9mmt",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "stats",
+          "stats": {
+            "STR": "14 (+2)",
+            "DEX": "18 (+4)",
+            "CON": "18 (+4)",
+            "INT": "10 (+0)",
+            "WIS": "8 (-1)",
+            "CHA": "11 (+0)"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Armor Class.** 15 (natural armor)\n**Hit Points.** 95 (10d10 + 40)\n**Speed.** 50 ft.\n**Saving Throws.** Dex +6, Con +6\n**Damage Immunities.** fire, poison\n**Condition Immunities.** poisoned, exhaustion, sleep (mọi loại)\n**Senses.** darkvision 60 ft., passive Perception 9\n**Languages.** —\n**Challenge.** 4 (1100 XP)\n**Proficiency Bonus.** +2",
+          "text_en": "**Armor Class.** 15 (natural armor)\n**Hit Points.** 95 (10d10 + 40)\n**Speed.** 50 ft.\n**Saving Throws.** Dex +6, Con +6\n**Damage Immunities.** fire, poison\n**Condition Immunities.** poisoned, exhaustion, sleep (any kind)\n**Senses.** darkvision 60 ft., passive Perception 9\n**Languages.** —\n**Challenge.** 4 (1100 XP)\n**Proficiency Bonus.** +2"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Cạn Năng Lượng.** Cuối lượt thứ 3 của mình kể từ khi xuất hiện, Caffeine Scourge kiệt sức và về 0 hit points.\n\n**Tỉnh Như Sáo.** Trong vòng 60 ft. quanh Caffeine Scourge, exhaustion do mực của Inky Arbiter gây ra tạm mất tác dụng, trừ hiệu ứng chết ở level 6. Khi Caffeine Scourge về 0 hit points, exhaustion có tác dụng trở lại.\n\n**Cà Phê Đá.** Khi Caffeine Scourge nhận cold damage, tốc độ của nó giảm một nửa và nó không thể dùng bonus action đến hết lượt kế tiếp của nó.\n\n**Bồn Chồn.** Di chuyển của Caffeine Scourge không kích hoạt opportunity attack.",
+          "text_en": "**Burnout.** At the end of its 3rd turn after appearing, the Caffeine Scourge burns out and drops to 0 hit points.\n\n**Wide Awake.** Within 60 ft. of the Caffeine Scourge, exhaustion caused by the Inky Arbiter’s ink is suppressed, except for death at level 6. When the Caffeine Scourge drops to 0 hit points, the exhaustion takes effect again.\n\n**Iced Coffee.** When the Caffeine Scourge takes cold damage, its speed is halved and it can’t use bonus actions until the end of its next turn.\n\n**Jittery.** The Caffeine Scourge’s movement doesn’t provoke opportunity attacks."
+        }
+      ]
+    },
+    {
+      "id": "sec_1798195596353_b1jjrh",
+      "title": "Actions",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "**Multiattack.** Caffeine Scourge thực hiện hai đòn Quất Nóng.\n\n**Quất Nóng.** *Melee Weapon Attack:* +6 to hit, reach 10 ft., một mục tiêu. *Hit:* 8 (1d8 + 4) bludgeoning damage cộng thêm 3 (1d6) fire damage.\n\n**Phun Sôi (Recharge 5–6).** Caffeine Scourge phun cà phê sôi theo hình nón 15 ft. Mỗi creature trong khu vực phải thực hiện Dexterity saving throw DC 14, nhận 14 (4d6) fire damage nếu thất bại, hoặc một nửa nếu thành công.",
+          "text_en": "**Multiattack.** The Caffeine Scourge makes two Scalding Lash attacks.\n\n**Scalding Lash.** *Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 8 (1d8 + 4) bludgeoning damage plus 3 (1d6) fire damage.\n\n**Boiling Spray (Recharge 5–6).** The Caffeine Scourge sprays boiling coffee in a 15-foot cone. Each creature in the area must make a DC 14 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much on a successful one."
+        }
+      ]
+    },
+    {
+      "id": "sec_1798195597353_z2r3wi",
+      "title": "Bonus Action",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "**Double Shot (1/Day).** Caffeine Scourge thực hiện thêm một đòn Quất Nóng.",
+          "text_en": "**Double Shot (1/Day).** The Caffeine Scourge makes one additional Scalding Lash attack."
+        }
+      ]
+    }
+  ]
+}
