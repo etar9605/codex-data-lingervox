@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.55_1798194863005",
-  "toVersion": "2.1.55",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.55",
+  "packageId": "wu_github_v2.1.56_1798194973071",
+  "toVersion": "2.1.56",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.56",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-25T10:34:23.005Z",
+  "createdAt": "2026-12-25T10:36:13.071Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -1811,7 +1811,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 4,
+      "revision": 5,
       "relationships": [],
       "sections": [
         {
@@ -1836,8 +1836,8 @@
             },
             {
               "kind": "paragraph",
-              "text": "**Armor Class.** 20 (natural shield)\n**Hit Points.** 210 (20d12 + 80)\n**Speed.** fly 60 ft.\n**Saving Throws.** Str +6, Con +7\n**Skills.** Stealth +7\n**Damage Resistances.** psychic\n**Damage Immunities.** fire, slashing\n**Condition Immunities.** poisoned, petrified, stunned, unconscious, exhaustion, charmed, incapacitated, paralyzed, sleep (mọi loại)\n**Senses.** truesight 10 ft., passive Perception 10\n**Languages.** —\n**Challenge.** 9 (5000 XP)\n**Proficiency Bonus.** +4",
-              "text_en": "**Armor Class.** 20 (natural shield)\n**Hit Points.** 210 (20d12 + 80)\n**Speed.** fly 60 ft.\n**Saving Throws.** Str +6, Con +7\n**Skills.** Stealth +7\n**Damage Resistances.** psychic\n**Damage Immunities.** fire, slashing\n**Condition Immunities.** poisoned, petrified, stunned, unconscious, exhaustion, charmed, incapacitated, paralyzed, sleep (any kind)\n**Senses.** truesight 10 ft., passive Perception 10\n**Languages.** —\n**Challenge.** 9 (5000 XP)\n**Proficiency Bonus.** +4"
+              "text": "**Armor Class.** 20 (natural shield)\n**Hit Points.** 210 (20d12 + 80)\n**Speed.** fly 60 ft.\n**Saving Throws.** Str +7, Con +8\n**Skills.** Stealth +8\n**Damage Resistances.** psychic\n**Damage Immunities.** fire, slashing\n**Condition Immunities.** poisoned, petrified, stunned, unconscious, exhaustion, charmed, incapacitated, paralyzed, sleep (mọi loại)\n**Senses.** truesight 10 ft., passive Perception 10\n**Languages.** —\n**Challenge.** 9 (5000 XP)\n**Proficiency Bonus.** +4",
+              "text_en": "**Armor Class.** 20 (natural shield)\n**Hit Points.** 210 (20d12 + 80)\n**Speed.** fly 60 ft.\n**Saving Throws.** Str +7, Con +8\n**Skills.** Stealth +8\n**Damage Resistances.** psychic\n**Damage Immunities.** fire, slashing\n**Condition Immunities.** poisoned, petrified, stunned, unconscious, exhaustion, charmed, incapacitated, paralyzed, sleep (any kind)\n**Senses.** truesight 10 ft., passive Perception 10\n**Languages.** —\n**Challenge.** 9 (5000 XP)\n**Proficiency Bonus.** +4"
             },
             {
               "kind": "paragraph",
@@ -1852,8 +1852,8 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "**Multiattack.** Inky Arbiter thực hiện hai đòn Tạt Mực.\n\n**Tạt Mực.** *Melee or Ranged Weapon Attack:* +7 to hit, reach 10 ft. hoặc range 50/120 ft., một mục tiêu. *Hit:* 18 (4d6 + 4) bludgeoning damage khi đánh cận chiến, hoặc 20 (3d10 + 4) piercing damage khi đánh tầm xa, cộng thêm 11 (2d10) poison damage.\n\n**Tạt Mực Hắc Ám.** *Melee or Ranged Weapon Attack:* +7 to hit, reach 5 ft. hoặc range 50/120 ft., một mục tiêu. *Hit:* 11 (2d6 + 4) bludgeoning damage khi đánh cận chiến, hoặc 8 (1d8 + 4) piercing damage khi đánh tầm xa.",
-              "text_en": "**Multiattack.** The Ink makes two Ink Splash attacks.\n\n**Ink Splash.** *Melee or Ranged Weapon Attack:* +7 to hit, reach 10 ft. or range 50/120 ft., one target. *Hit:* 18 (4d6 + 4) bludgeoning damage in melee, or 20 (3d10 + 4) piercing damage at range, plus 11 (2d10) poison damage.\n\n**Blackout Splash.** Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 50/120 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage in melee, or 8 (1d8 + 4) piercing damage at range."
+              "text": "**Multiattack.** Inky Arbiter thực hiện hai đòn Tạt Mực.\n\n**Tạt Mực.** *Melee or Ranged Weapon Attack:* +8 to hit, reach 10 ft. hoặc range 50/120 ft., một mục tiêu. *Hit:* 18 (4d6 + 4) bludgeoning damage khi đánh cận chiến, hoặc 20 (3d10 + 4) piercing damage khi đánh tầm xa, cộng thêm 11 (2d10) poison damage.\n\n**Tạt Mực Hắc Ám.** *Melee or Ranged Weapon Attack:* +8 to hit, reach 5 ft. hoặc range 50/120 ft., một mục tiêu. *Hit:* 11 (2d6 + 4) bludgeoning damage khi đánh cận chiến, hoặc 8 (1d8 + 4) piercing damage khi đánh tầm xa.",
+              "text_en": "**Multiattack.** The Ink makes two Ink Splash attacks.\n\n**Ink Splash.** *Melee or Ranged Weapon Attack:* +8 to hit, reach 10 ft. or range 50/120 ft., one target. *Hit:* 18 (4d6 + 4) bludgeoning damage in melee, or 20 (3d10 + 4) piercing damage at range, plus 11 (2d10) poison damage.\n\n**Blackout Splash.** Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft. or range 50/120 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage in melee, or 8 (1d8 + 4) piercing damage at range."
             }
           ]
         },
