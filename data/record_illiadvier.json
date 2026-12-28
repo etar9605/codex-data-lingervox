@@ -7,17 +7,20 @@
   "typeLabel": "RECORD · DEITY",
   "aliases": [],
   "lead": "Vị thần của cung tiễn và tình yêu. Cai quản những tầng mây, đồng cỏ và mùa màng. Bảo hộ cho các elf và half elf.",
+  "lead_en": "God of archery and love. Rules over the clouds, the grasslands and the harvest. Protector of elves and half-elves.",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }

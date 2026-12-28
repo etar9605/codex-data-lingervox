@@ -2,13 +2,15 @@
   "operation": "update",
   "recordId": "record_ca_biet_thu_13",
   "title": "Cá biệt thứ 13",
+  "title_en": "The Thirteenth Anomaly",
   "subtitle": "",
   "category": "factions",
   "typeLabel": "RECORD · DEITY",
   "aliases": [],
   "lead": "Vị thần bí ẩn có thể chỉnh sửa cả vị trí của một vị diện trong Biển Sao.",
+  "lead_en": "A mysterious god able to alter even the position of a plane within the Sea of Stars.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": []
 }

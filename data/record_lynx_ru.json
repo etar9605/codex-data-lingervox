@@ -7,17 +7,20 @@
   "typeLabel": "RECORD · GODDESS",
   "aliases": [],
   "lead": "Nữ thần của nước và những dòng sông. Cai quản sức khỏe và bệnh tật. Bảo hộ cho những y dược sư.",
+  "lead_en": "Goddess of water and rivers. Rules over health and sickness. Protector of healers and apothecaries.",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }

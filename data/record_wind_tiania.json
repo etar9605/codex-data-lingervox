@@ -7,17 +7,20 @@
   "typeLabel": "RECORD · GODDESS",
   "aliases": [],
   "lead": "Nữ thần của rượu và những cơn gió. Cai quản sự tự do và dẫn lối cho những kẻ đi lạc ở \"nơi gió bay qua\".",
+  "lead_en": "Goddess of wine and the winds. Rules over freedom and guides those who have lost their way in \"the place where the wind passes\".",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }

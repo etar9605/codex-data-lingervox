@@ -1,7 +1,9 @@
 {
   "recordId": "record_lord_of_lies",
   "title": "Chúa Tể Dối Trá",
+  "title_en": "Lord of Lies",
   "subtitle": "Vị Thần Của Sự Thật & Gian Dối",
+  "subtitle_en": "God of Truth & Deceit",
   "category": "factions",
   "typeLabel": "RECORD · DEITY",
   "aliases": [
@@ -10,8 +12,10 @@
     "Yi Ling"
   ],
   "lead": "Cổ thần quyền năng đứng giữa ranh giới của chân lý và dối lừa, kẻ chi phối những giao ước bí mật nơi đáy vực thẳm.",
+  "lead_en": "A powerful elder god who stands on the border between truth and deception, the one who governs secret pacts at the bottom of the abyss.",
   "summary": "Vị thần của dối trá và sự thật. Cai quản giả kim thuật và ảo ảnh. Bảo hộ cho những \"outlander\".",
-  "revision": 5,
+  "summary_en": "God of lies and truth. Rules over alchemy and illusion. Protector of the \"outlanders\".",
+  "revision": 6,
   "relationships": [
     {
       "targetId": "record_ayinviel",
@@ -39,20 +43,24 @@
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     },
     {
       "id": "cult",
       "title": "Giáo phái",
+      "title_en": "Cult",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Không phải bất kỳ ai cũng có thể diện kiến ngài. Không có đền thờ công khai dành cho ngài; ngài chỉ hiện diện trong những lời thề ngầm và những khát vọng không thể thốt nên lời."
+          "text": "Không phải bất kỳ ai cũng có thể diện kiến ngài. Không có đền thờ công khai dành cho ngài; ngài chỉ hiện diện trong những lời thề ngầm và những khát vọng không thể thốt nên lời.",
+          "text_en": "Not just anyone may come face to face with this god. No public temple stands in the Lord of Lies' honor; the god is present only in unspoken oaths and in desires that can never be put into words."
         }
       ]
     }
