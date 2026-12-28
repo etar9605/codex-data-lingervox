@@ -8,7 +8,18 @@
   "aliases": [],
   "lead": "Vị thần của đất đai và nông nghiệp. Cai quản những cánh đồng và động vật. Bảo hộ cho những người \"không phải là quý tộc\".",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Eldvareth · Kẻ Sơ Khai"
+        }
+      ]
+    }
+  ]
 }

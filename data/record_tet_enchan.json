@@ -8,7 +8,18 @@
   "aliases": [],
   "lead": "Vị thần của trò chơi và trẻ em. Cai quản dòng chảy phép thuật. Bảo hộ cho Cổng Tinh Linh.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Eldvareth · Kẻ Sơ Khai"
+        }
+      ]
+    }
+  ]
 }

@@ -11,7 +11,7 @@
   ],
   "lead": "Cổ thần quyền năng đứng giữa ranh giới của chân lý và dối lừa, kẻ chi phối những giao ước bí mật nơi đáy vực thẳm.",
   "summary": "Vị thần của dối trá và sự thật. Cai quản giả kim thuật và ảo ảnh. Bảo hộ cho những \"outlander\".",
-  "revision": 4,
+  "revision": 5,
   "relationships": [
     {
       "targetId": "record_ayinviel",
@@ -36,6 +36,16 @@
     }
   ],
   "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Eldvareth · Kẻ Sơ Khai"
+        }
+      ]
+    },
     {
       "id": "cult",
       "title": "Giáo phái",
