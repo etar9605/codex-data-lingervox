@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.63_1798464657110",
-  "toVersion": "2.1.63",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.63",
+  "packageId": "wu_github_v2.1.64_1798464688272",
+  "toVersion": "2.1.64",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.64",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-28T13:30:57.110Z",
+  "createdAt": "2026-12-28T13:31:28.272Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -83,17 +83,20 @@
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần của sa mạc và tuyết trắng. Cai quản những vùng đất cằn cỗi, sự im lặng và điêu linh. Bảo hộ cho bán long nhân.",
+      "lead_en": "God of deserts and white snow. Rules over barren lands, silence and desolation. Protector of the half-dragons.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -108,17 +111,20 @@
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần của luật lệ và công lý. Cai quản các phiên xét xử và sự ngay thẳng. Bảo hộ cho những \"lawful\".",
+      "lead_en": "God of law and justice. Presides over trials and integrity. Protector of the \"lawful\".",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -128,8 +134,10 @@
       "recordId": "record_ayinviel",
       "title": "Ayinviel",
       "subtitle": "Hiền Triết Ảo Ảnh · Á Thần",
+      "subtitle_en": "Sage of Illusions · Hemvareth",
       "category": "characters",
       "categoryName": "Nhân Vật",
+      "categoryName_en": "Characters",
       "typeLabel": "RECORD · DEITY",
       "aliases": [
         "Ngải Nhân",
@@ -141,8 +149,10 @@
         "Bạo Tạc Vương"
       ],
       "lead": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
+      "lead_en": "Known as the servant who dared to betray the Lord of Lies, Ayinviel is a time wizard renowned for the knowledge of one of the foremost sages of the age and for a fighting style as brutal as it is dazzling.",
       "summary": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
-      "revision": 3,
+      "summary_en": "Known as the servant who dared to betray the Lord of Lies, Ayinviel is a time wizard renowned for the knowledge of one of the foremost sages of the age and for a fighting style as brutal as it is dazzling.",
+      "revision": 4,
       "relationships": [
         {
           "targetId": "record_illiasviel",
@@ -177,98 +187,122 @@
             {
               "kind": "image",
               "text": "Ngải nhân Vire",
-              "url": "ayinviel"
+              "url": "ayinviel",
+              "caption_en": "Ngải Nhân Vire"
             }
           ]
         },
         {
           "id": "sec_1791620112854_mn830k",
           "title": "Tên khác",
+          "title_en": "Other Names",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Ayin, Ngải Nhân, Ngải Nhân Vire, Thuật Sĩ Ma Quỷ, Kẻ Phản Bội, Hiền Triết Ảo Ảnh, Kẻ Dị Giáo, Bạo Tạc Vương."
+              "text": "Ayin, Ngải Nhân, Ngải Nhân Vire, Thuật Sĩ Ma Quỷ, Kẻ Phản Bội, Hiền Triết Ảo Ảnh, Kẻ Dị Giáo, Bạo Tạc Vương.",
+              "text_en": "Ayin, Ngải Nhân, Ngải Nhân Vire, the Demon Wizard, the Traitor, the Sage of Illusions, the Heretic, the Blast King."
             }
           ]
         },
         {
           "id": "sec_1791620170805_qag8f6",
           "title": "Thông tin",
+          "title_en": "Information",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Tư liệu về Ayinviel không nhiều, hầu hết là thông tin truyền miệng. Trong văn chương và thơ ca, Ayinviel thường là nguyên mẫu cho hình tượng phản diện âm ngoan tàn bạo điển hình."
+              "text": "Tư liệu về Ayinviel không nhiều, hầu hết là thông tin truyền miệng. Trong văn chương và thơ ca, Ayinviel thường là nguyên mẫu cho hình tượng phản diện âm ngoan tàn bạo điển hình.",
+              "text_en": "Records of Ayinviel are scarce, and most of what is known has been passed down by word of mouth. In literature and poetry, Ayinviel is often the model for the archetypal sinister and brutal villain."
             },
             {
               "kind": "callout",
               "title": "Những thông tin phổ biến nhưng chưa được chứng thực:",
-              "body": "Chủng tộc: Half-Tiefling\nGiới tính: Nam\nTuổi: 400+\nLưu phái: Wizard\nCấp bậc: Á Thần, Kẻ Lãng Du"
+              "title_en": "Widespread but unverified information:",
+              "body": "Chủng tộc: Half-Tiefling\nGiới tính: Nam\nTuổi: 400+\nLưu phái: Wizard\nCấp bậc: Á Thần, Kẻ Lãng Du",
+              "body_en": "Race: Half-Tiefling\nGender: Male\nAge: 400+\nClass: Wizard\nRank: Hemvareth"
             }
           ]
         },
         {
           "id": "sec_1791620229461_5znkgm",
           "title": "Ngoại hình",
+          "title_en": "Appearance",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Thường xuất hiện dưới dạng một nam nhân tóc đen, tròng mắt đỏ như máu, có thể có hoặc không có sừng, trang phục chỉnh tề. Trong tất cả những miêu tả đều nói Ayinviel là một người có ngoại hình đẹp và cuốn hút. Đôi khi là một thiếu niên, đôi khi là một người trưởng thành. Giọng nói trầm thấp và êm ái."
+              "text": "Thường xuất hiện dưới dạng một nam nhân tóc đen, tròng mắt đỏ như máu, có thể có hoặc không có sừng, trang phục chỉnh tề. Trong tất cả những miêu tả đều nói Ayinviel là một người có ngoại hình đẹp và cuốn hút. Đôi khi là một thiếu niên, đôi khi là một người trưởng thành. Giọng nói trầm thấp và êm ái.",
+              "text_en": "He usually appears as a black-haired man with blood-red irises, with or without horns, impeccably dressed. Every description says that Ayinviel is handsome and captivating. Sometimes he is a youth, sometimes a grown man. His voice is low and smooth."
             }
           ]
         },
         {
           "id": "sec_1791620245916_bg51zm",
           "title": "Tính cách",
+          "title_en": "Personality",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Ayinviel hay cười, nụ cười rất đẹp nhưng ý cười không đến mắt. Hầu hết đều khiến người ta cảm thấy đang âm mưu gì đó không tốt lành. Là một người nổi tiếng với sự ngang ngược không nói lý nhưng cũng không phải là không thể giao tiếp được.\n\nTính tình cổ quái và tùy tiện, Ayinviel sẽ làm việc gì mà hắn cảm thấy thú vị, về cơ bản không quan tâm đó là việc tốt hay việc xấu."
+              "text": "Ayinviel hay cười, nụ cười rất đẹp nhưng ý cười không đến mắt. Hầu hết đều khiến người ta cảm thấy đang âm mưu gì đó không tốt lành. Là một người nổi tiếng với sự ngang ngược không nói lý nhưng cũng không phải là không thể giao tiếp được.\n\nTính tình cổ quái và tùy tiện, Ayinviel sẽ làm việc gì mà hắn cảm thấy thú vị, về cơ bản không quan tâm đó là việc tốt hay việc xấu.",
+              "text_en": "Ayinviel smiles often. His smile is beautiful, but it never reaches his eyes, and it usually gives people the feeling that he is plotting something sinister. He is notorious for being overbearing and unreasonable, though not impossible to talk to.\n\nEccentric and capricious, Ayinviel does whatever he finds interesting and basically does not care whether it is good or bad."
             }
           ]
         },
         {
           "id": "sec_vquh5",
           "title": "Các mối quan hệ",
+          "title_en": "Relationships",
           "blocks": [
             {
               "kind": "callout",
               "title": "Illiasviel",
-              "body": "Cô gái mà Ayinviel yêu sâu đậm. Là một trong 12 hiệp sĩ Vụ Nguyệt, danh hiệp sĩ Isode, cô ấy đã bỏ mạng trên chiến trường. Cái chết của Illiasviel là nguyên nhân khiến Ayin đầu quân dưới trướng Chúa Tể Dối Trá trong hàng trăm năm, hy vọng tìm được cách hồi sinh Illiasviel."
+              "title_en": "Illiasviel",
+              "body": "Cô gái mà Ayinviel yêu sâu đậm. Là một trong 12 hiệp sĩ Vụ Nguyệt, danh hiệp sĩ Isode, cô ấy đã bỏ mạng trên chiến trường. Cái chết của Illiasviel là nguyên nhân khiến Ayin đầu quân dưới trướng Chúa Tể Dối Trá trong hàng trăm năm, hy vọng tìm được cách hồi sinh Illiasviel.",
+              "body_en": "The girl Ayinviel loved deeply. One of the 12 Mistmoon Knights, bearing the knightly title Isode, she lost her life on the battlefield. Illiasviel's death is the reason Ayin served under the Lord of Lies for hundreds of years, hoping to find a way to bring her back to life."
             },
             {
               "kind": "callout",
               "title": "Tel-charvia",
-              "body": "Phù Thủy Tro Đỏ Tel-charvia đã cưu mang Ayin khi hắn vừa phản bội Chúa Tể Dối Trá và chạy trốn khỏi cung điện Dối Trá. Một trong số cực kỳ ít những người có thể ảnh hưởng đến hành động của Ayinviel."
+              "title_en": "Tel-charvia",
+              "body": "Phù Thủy Tro Đỏ Tel-charvia đã cưu mang Ayin khi hắn vừa phản bội Chúa Tể Dối Trá và chạy trốn khỏi cung điện Dối Trá. Một trong số cực kỳ ít những người có thể ảnh hưởng đến hành động của Ayinviel.",
+              "body_en": "Tel-charvia, the Red Ash Witch, took Ayin in when he had just betrayed the Lord of Lies and fled the Palace of Lies. She is one of the very few people who can influence Ayinviel's actions."
             },
             {
               "kind": "callout",
               "title": "Chúa Tể Dối Trá",
-              "body": "Thời điểm Ayinviel ôm thi thể của Illiasviel rơi vào tuyệt vọng, vị thần của Sự Thật và Dối Trá đã xuất hiện và rằng nếu Ayin thề trở thành thuộc hạ trung thành với mình thì sẽ giúp hắn hồi sinh Illiasviel."
+              "title_en": "Lord of Lies",
+              "body": "Thời điểm Ayinviel ôm thi thể của Illiasviel rơi vào tuyệt vọng, vị thần của Sự Thật và Dối Trá đã xuất hiện và rằng nếu Ayin thề trở thành thuộc hạ trung thành với mình thì sẽ giúp hắn hồi sinh Illiasviel.",
+              "body_en": "When Ayinviel held Illiasviel's body and sank into despair, the god of Truth and Lies appeared and told Ayin that if he swore to become a loyal servant, the god would help him bring Illiasviel back to life."
             },
             {
               "kind": "callout",
               "title": "12 hiệp sĩ Vụ Nguyệt",
-              "body": "Từ khi hiệp sĩ Isode chết, ghế hiệp sĩ Vụ Nguyệt số 12 bị bỏ trống. Kẻ nào dám cuồng ngôn bình phẩm ác ý về Isode hoặc dám ngồi vào vị trí hiệp sĩ Vụ Nguyệt số 12 này, Ayinviel sẽ giết sạch cả nhà kẻ đó khiến cho trong suốt 135 năm trị vì của vua Amon Đệ Nhị - Amon Zerbrec, danh tiếng Thuật Sĩ Ma Quỷ của Ayinviel là nỗi sợ của rất nhiều người trong và ngoài Zerbrechens."
+              "title_en": "The 12 Mistmoon Knights",
+              "body": "Từ khi hiệp sĩ Isode chết, ghế hiệp sĩ Vụ Nguyệt số 12 bị bỏ trống. Kẻ nào dám cuồng ngôn bình phẩm ác ý về Isode hoặc dám ngồi vào vị trí hiệp sĩ Vụ Nguyệt số 12 này, Ayinviel sẽ giết sạch cả nhà kẻ đó khiến cho trong suốt 135 năm trị vì của vua Amon Đệ Nhị - Amon Zerbrec, danh tiếng Thuật Sĩ Ma Quỷ của Ayinviel là nỗi sợ của rất nhiều người trong và ngoài Zerbrechens.",
+              "body_en": "Since the death of the knight Isode, the 12th seat of the Mistmoon Knights has stood empty. Should anyone dare to speak ill of Isode or to take the 12th seat, Ayinviel would slaughter their entire household. Throughout the 135-year reign of King Amon the Second - Amon Zerbrec - Ayinviel's name as the Demon Wizard was the terror of many people in and beyond Zerbrechens."
             }
           ]
         },
         {
           "id": "sec_1791620365922_zk92ut",
           "title": "Phong cách chiến đấu",
+          "title_en": "Fighting Style",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Ưu nhã tựa như một quý tộc, đặc trưng của một ma pháp sư tầm xa và các phép thuật diện rộng. Việc chạy trốn khỏi Chúa Tể Dối Trá khiến Ayin hình thành thói quen duy trì ít nhất một ảnh phân thân để giao tiếp với người khác.\n\nThông thạo rất nhiều phép thuật của thuật sĩ, thậm chí là cả những phép thuật của lưu phái khác. Là một trong những hiền triết thông thái bậc nhất trong những hiền triết cùng thời đại, Ayinviel thậm chí có thể sáng tạo phép thuật mới bằng những lý thuyết phép thuật phức tạp. Những trận đánh có sự tham gia của Ayinviel thường vô cùng tráng lệ, tất nhiên sức tàn phá cũng cực kỳ khủng bố."
+              "text": "Ưu nhã tựa như một quý tộc, đặc trưng của một ma pháp sư tầm xa và các phép thuật diện rộng. Việc chạy trốn khỏi Chúa Tể Dối Trá khiến Ayin hình thành thói quen duy trì ít nhất một ảnh phân thân để giao tiếp với người khác.\n\nThông thạo rất nhiều phép thuật của thuật sĩ, thậm chí là cả những phép thuật của lưu phái khác. Là một trong những hiền triết thông thái bậc nhất trong những hiền triết cùng thời đại, Ayinviel thậm chí có thể sáng tạo phép thuật mới bằng những lý thuyết phép thuật phức tạp. Những trận đánh có sự tham gia của Ayinviel thường vô cùng tráng lệ, tất nhiên sức tàn phá cũng cực kỳ khủng bố.",
+              "text_en": "As elegant as a nobleman, with the hallmarks of a long-range mage and wide-area spells. Fleeing from the Lord of Lies left Ayin with the habit of maintaining at least one illusory double through which to deal with others.\n\nHe has mastered a great many wizard spells, and even spells belonging to other classes. As one of the wisest sages of his era, Ayinviel can even create new spells from complex magical theory. The battles he takes part in are usually magnificent, and of course their destructive power is terrifying as well."
             }
           ]
         },
         {
           "id": "sec_1791620376763_4p0bmk",
           "title": "Truyền thuyết dân gian",
+          "title_en": "Folk Legend",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Ayinviel là một bán tiefling, có mẹ là con người. Xuất thân này khiến hắn bị người người đuổi đánh khi còn nhỏ yếu. Cha Ayin bị mạo hiểm giả do dân làng thuê giết còn mẹ bị dân làng hỏa thiêu vì tội lỗi sinh hạ đứa con của quỷ. Hắn chật vật sống đến 5 tuổi thì được cưu mang bởi Illiasviel khi đó cũng chỉ là một đứa trẻ mồ côi 10 tuổi.\n\nSau này Illiasviel vì để có thể bảo vệ và nuôi sống Ayin nên khi vừa đủ 18 tuổi liền đầu nhập vào quân đội.\n\nAyin là đứa bé ngoan ngoãn hiền lành, dù bị người dân đuổi đánh cũng không oán hận, vì để Illiasviel không phiền lòng, hết lần này đến lần khác cố gắng chung sống hòa thuận với họ. Nếu không cần thiết liền sẽ không ra ngoài chọc phiền toái. Ayin biết vì hắn mà Illiasviel phải chịu không ít bất công trong quân ngũ, vốn là một cô gái, có thể làm quân nhân đã không dễ dàng, cho nên khi những binh lính khác đến tìm hắn đánh đập nhục mạ hoặc sai bảo hắn, hắn đều không phản kháng, chỉ cầu xin bọn họ che chở cho Isode.\n\nKhi Illiasviel thăng cấp, trở nên có tiếng nói hơn một chút trong quân đội liền gửi Ayin đến một thư viện chạy việc vặt, cô biết trường học bình thường kì thị chủng tộc của Ayin, còn Học Viện Hoàng Gia thì quá đắt đỏ, hơn nữa đám con cháu quý tộc ở đó còn khắc nghiệt hơn, Ayin khó mà đi học đàng hoàng. Cô biết Ayin có thiên phú đọc sách, cũng đặc biệt nhanh nhạy với phép thuật, nếu cứ để cậu vùi mặt vào làm mấy việc linh tinh của dân làng sẽ mất đi tương lai.\n\nAyinviel vừa được tiếp xúc với sách vở và phép thuật liền bộc lộ tài năng kinh người, rất nhanh đã trở thành một thuật sĩ được thủ thư ở thư viện coi trọng.\n\nChiến tranh xảy ra, Illiasviel lúc này đã trở thành Isode, hiệp sĩ Vụ Nguyệt thứ 12 cực kỳ có danh vọng, tất nhiên phải ra chiến trường. Còn Ayinviel là một thanh niên 24 tuổi đẹp trai tao nhã, đưa tay nhấc chân đều tỏa ra khí chất hiền giả khiến người khác nể trọng, dù vậy cũng chỉ là một thuật sĩ cấp 5 mà pháp sư hoàng gia thấp nhất cũng là cấp 7, không thể xin đi cùng Isode.\n\nHai năm sau đó, tin báo Isode chết trận gửi về, Ayinviel sụp đổ, Thuật Sĩ Ma Quỷ - Bạo Tạc Vương ra đời.\n\n[...]"
+              "text": "Ayinviel là một bán tiefling, có mẹ là con người. Xuất thân này khiến hắn bị người người đuổi đánh khi còn nhỏ yếu. Cha Ayin bị mạo hiểm giả do dân làng thuê giết còn mẹ bị dân làng hỏa thiêu vì tội lỗi sinh hạ đứa con của quỷ. Hắn chật vật sống đến 5 tuổi thì được cưu mang bởi Illiasviel khi đó cũng chỉ là một đứa trẻ mồ côi 10 tuổi.\n\nSau này Illiasviel vì để có thể bảo vệ và nuôi sống Ayin nên khi vừa đủ 18 tuổi liền đầu nhập vào quân đội.\n\nAyin là đứa bé ngoan ngoãn hiền lành, dù bị người dân đuổi đánh cũng không oán hận, vì để Illiasviel không phiền lòng, hết lần này đến lần khác cố gắng chung sống hòa thuận với họ. Nếu không cần thiết liền sẽ không ra ngoài chọc phiền toái. Ayin biết vì hắn mà Illiasviel phải chịu không ít bất công trong quân ngũ, vốn là một cô gái, có thể làm quân nhân đã không dễ dàng, cho nên khi những binh lính khác đến tìm hắn đánh đập nhục mạ hoặc sai bảo hắn, hắn đều không phản kháng, chỉ cầu xin bọn họ che chở cho Isode.\n\nKhi Illiasviel thăng cấp, trở nên có tiếng nói hơn một chút trong quân đội liền gửi Ayin đến một thư viện chạy việc vặt, cô biết trường học bình thường kì thị chủng tộc của Ayin, còn Học Viện Hoàng Gia thì quá đắt đỏ, hơn nữa đám con cháu quý tộc ở đó còn khắc nghiệt hơn, Ayin khó mà đi học đàng hoàng. Cô biết Ayin có thiên phú đọc sách, cũng đặc biệt nhanh nhạy với phép thuật, nếu cứ để cậu vùi mặt vào làm mấy việc linh tinh của dân làng sẽ mất đi tương lai.\n\nAyinviel vừa được tiếp xúc với sách vở và phép thuật liền bộc lộ tài năng kinh người, rất nhanh đã trở thành một thuật sĩ được thủ thư ở thư viện coi trọng.\n\nChiến tranh xảy ra, Illiasviel lúc này đã trở thành Isode, hiệp sĩ Vụ Nguyệt thứ 12 cực kỳ có danh vọng, tất nhiên phải ra chiến trường. Còn Ayinviel là một thanh niên 24 tuổi đẹp trai tao nhã, đưa tay nhấc chân đều tỏa ra khí chất hiền giả khiến người khác nể trọng, dù vậy cũng chỉ là một thuật sĩ cấp 5 mà pháp sư hoàng gia thấp nhất cũng là cấp 7, không thể xin đi cùng Isode.\n\nHai năm sau đó, tin báo Isode chết trận gửi về, Ayinviel sụp đổ, Thuật Sĩ Ma Quỷ - Bạo Tạc Vương ra đời.\n\n[...]",
+              "text_en": "Ayinviel is a half-tiefling whose mother was human. Because of this origin, he was chased and beaten by everyone when he was small and weak. Ayin's father was killed by adventurers hired by the villagers, while his mother was burned at the stake by the villagers for the crime of giving birth to a devil's child. He struggled to survive until the age of 5, when he was taken in by Illiasviel, who was then herself only a 10-year-old orphan.\n\nLater, in order to protect and provide for Ayin, Illiasviel joined the army as soon as she turned 18.\n\nAyin was a good and gentle child. Even when the townsfolk chased and beat him, he bore no grudge, and so as not to trouble Illiasviel he tried again and again to live in peace with them. Unless it was necessary, he did not go out and invite trouble. Ayin knew that because of him Illiasviel suffered no small amount of injustice in the army, where it was already hard enough for a girl to be a soldier. So when other soldiers came to beat, insult or order him around, he never fought back, and only begged them to look after Isode.\n\nWhen Illiasviel was promoted and gained a little more say in the army, she sent Ayin to run errands at a library. She knew that ordinary schools discriminated against Ayin's race, while the Royal Academy was far too expensive, and the noble children there were harsher still, so Ayin could hardly study there in peace. She knew that Ayin had a gift for reading and was especially quick with magic, and that if she let him bury himself in odd jobs for the villagers, he would lose his future.\n\nAs soon as Ayinviel came into contact with books and magic, he showed astonishing talent, and very quickly became a wizard held in high regard by the librarian.\n\nWar broke out. By then Illiasviel had become Isode, the highly renowned 12th Mistmoon Knight, and naturally had to go to the battlefield. Ayinviel was a handsome and refined young man of 24 whose every gesture carried the air of a sage and earned him the respect of others. Even so, he was only a 5th-level wizard, while the lowest of the royal mages was 7th level, so he could not ask to go with Isode.\n\nTwo years later, news came that Isode had fallen in battle. Ayinviel broke down, and the Demon Wizard - the Blast King - was born.\n\n[...]"
             }
           ]
         }
@@ -546,13 +580,15 @@
       "operation": "update",
       "recordId": "record_ca_biet_thu_13",
       "title": "Cá biệt thứ 13",
+      "title_en": "The Thirteenth Anomaly",
       "subtitle": "",
       "category": "factions",
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần bí ẩn có thể chỉnh sửa cả vị trí của một vị diện trong Biển Sao.",
+      "lead_en": "A mysterious god able to alter even the position of a plane within the Sea of Stars.",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": []
     },
@@ -1494,17 +1530,20 @@
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần của những lò rèn và mỏ kim loại. Cai quản kỹ thuật luyện kim, sự ồn ào và nóng nảy. Bảo hộ cho các dwarf và halfling.",
+      "lead_en": "God of forges and metal mines. Rules over metallurgy, clamor and hot tempers. Protector of dwarves and halflings.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -1596,94 +1635,113 @@
       "recordId": "record_erythia",
       "title": "Erythia",
       "subtitle": "Kẻ Kế Thừa Ác Ma",
+      "subtitle_en": "Heir of the Demon",
       "category": "factions",
       "typeLabel": "RECORD · GODDESS",
       "aliases": [],
       "lead": "Nữ thần Erythia - Kẻ kế thừa ác ma - là con gái của thần tình yêu Illiadvier, được biết đến như vị tân thần không có người thờ phụng.",
+      "lead_en": "The goddess Erythia - Heir of the Demon - is the daughter of Illiadvier, god of love, and is known as the new god whom no one worships.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Tân Thần · Kẻ Đoạt Ngôi"
+              "text": "Tân Thần · Kẻ Đoạt Ngôi",
+              "text_en": "Neovareth"
             }
           ]
         },
         {
           "id": "sec_1797361124886_br3n45",
           "title": "Mô tả",
+          "title_en": "Description",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Trong lời kể của tín đồ, Erythia từng xuất hiện dưới hình dạng một cô gái có mái tóc màu bạch kim dài chấm đất và làn da nhợt nhạt, trên mặt có một vài miếng vảy bạc như da rắn, thân hình quyến rũ, chân có móng sắc, cưỡi trên lưng một con rắn khổng lồ màu trắng với đôi mắt màu hổ phách. Trong một vài lời truyền miệng khác, Erythia lại mang hình dáng to lớn với đôi cánh ác ma màu xám bạc, nửa trên là người và nửa thân dưới là rắn."
+              "text": "Trong lời kể của tín đồ, Erythia từng xuất hiện dưới hình dạng một cô gái có mái tóc màu bạch kim dài chấm đất và làn da nhợt nhạt, trên mặt có một vài miếng vảy bạc như da rắn, thân hình quyến rũ, chân có móng sắc, cưỡi trên lưng một con rắn khổng lồ màu trắng với đôi mắt màu hổ phách. Trong một vài lời truyền miệng khác, Erythia lại mang hình dáng to lớn với đôi cánh ác ma màu xám bạc, nửa trên là người và nửa thân dưới là rắn.",
+              "text_en": "In the accounts of her followers, Erythia once appeared as a young woman with platinum hair that trailed to the ground and pallid skin, a few silver scales like those of a snake on her face, an alluring figure and sharp claws on her feet, riding a gigantic white serpent with amber eyes. In some other oral accounts, Erythia instead takes a towering form with silver-gray demon wings, human from the waist up and serpent from the waist down."
             }
           ]
         },
         {
           "id": "sec_1797361124893_tal2dl",
           "title": "Cõi thiêng liêng",
+          "title_en": "Sacred Realm",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Chưa một ai từng nghe nói về bất cứ nơi nào được coi như cõi thiêng liêng của Erythia, ngay cả vị tín đồ thân cận nhất của cô - một á thần vì yêu mà can tâm tình nguyện trở thành tín đồ vô điều kiện ngay từ khi cô chưa có bất cứ tín đồ nào cũng không biết điều này."
+              "text": "Chưa một ai từng nghe nói về bất cứ nơi nào được coi như cõi thiêng liêng của Erythia, ngay cả vị tín đồ thân cận nhất của cô - một á thần vì yêu mà can tâm tình nguyện trở thành tín đồ vô điều kiện ngay từ khi cô chưa có bất cứ tín đồ nào cũng không biết điều này.",
+              "text_en": "No one has ever heard of any place regarded as Erythia's sacred realm. Even her closest follower - a demigod who, out of love, willingly became her unconditional believer back when she had no followers at all - does not know of one."
             }
           ]
         },
         {
           "id": "sec_1797361124900_ztbk8x",
           "title": "Các mối quan hệ",
+          "title_en": "Relationships",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "**Á thần rừng tuyết Ilad**"
+              "text": "**Á thần rừng tuyết Ilad**",
+              "text_en": "**Ilad, demigod of the snow forest**"
             },
             {
               "kind": "paragraph",
-              "text": "Kẻ được thế nhân gọi là Odnoliub, tín đồ đầu tiên của Erythia, vốn là một eladrin mùa đông sinh sống trong rừng tuyết của dãy Helerius có tuổi thọ đến vài trăm năm. Mạnh mẽ và lạnh lùng, sức mạnh của anh đã tiệm cận một vị thần nhưng vì cơ duyên với Erythia mà từ bỏ ngưỡng cửa để bước vào Biển Sao phía cuối con đường luân hồi."
+              "text": "Kẻ được thế nhân gọi là Odnoliub, tín đồ đầu tiên của Erythia, vốn là một eladrin mùa đông sinh sống trong rừng tuyết của dãy Helerius có tuổi thọ đến vài trăm năm. Mạnh mẽ và lạnh lùng, sức mạnh của anh đã tiệm cận một vị thần nhưng vì cơ duyên với Erythia mà từ bỏ ngưỡng cửa để bước vào Biển Sao phía cuối con đường luân hồi.",
+              "text_en": "Known to the world as Odnoliub, Erythia's first follower was originally a winter eladrin living in the snow forests of the Helerius range, with a lifespan of several hundred years. Strong and cold, his power had come close to that of a god, but because of his fated bond with Erythia he gave up that threshold to step into the Sea of Stars at the end of the road of reincarnation."
             },
             {
               "kind": "paragraph",
-              "text": "**Chúa tể dối trá**"
+              "text": "**Chúa tể dối trá**",
+              "text_en": "**Lord of Lies**"
             },
             {
               "kind": "paragraph",
-              "text": "Vị thần nhắm đến khả năng thao túng linh hồn bẩm sinh của Erythia khiến cô bị cha - Thần tình yêu Illiadvier - giấu trong một hầm ngục vô danh tại Vainheim ngay từ khi sinh ra. Đây chính là lý do lớn nhất khiến Erythia là một vị thần không được biết đến và thờ phụng."
+              "text": "Vị thần nhắm đến khả năng thao túng linh hồn bẩm sinh của Erythia khiến cô bị cha - Thần tình yêu Illiadvier - giấu trong một hầm ngục vô danh tại Vainheim ngay từ khi sinh ra. Đây chính là lý do lớn nhất khiến Erythia là một vị thần không được biết đến và thờ phụng.",
+              "text_en": "The god who set their sights on Erythia's innate ability to manipulate souls, causing her father - Illiadvier, god of love - to hide her in a nameless dungeon in Vainheim from the moment she was born. This is the main reason Erythia is a god neither known nor worshipped."
             }
           ]
         },
         {
           "id": "sec_1797361124907_r4ou89",
           "title": "Thần lực",
+          "title_en": "Divine Power",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Erythia cai quản một nhánh của hành lang luân hồi, dẫn dắt những linh hồn lưu lạc trở về đúng với dòng chảy luân hồi trong phạm vi mà mình cai quản."
+              "text": "Erythia cai quản một nhánh của hành lang luân hồi, dẫn dắt những linh hồn lưu lạc trở về đúng với dòng chảy luân hồi trong phạm vi mà mình cai quản.",
+              "text_en": "Erythia governs one branch of the corridor of reincarnation, guiding wandering souls back to the proper flow of reincarnation within the bounds of her domain."
             }
           ]
         },
         {
           "id": "sec_1797361124914_e7d02p",
           "title": "Thiên tính",
+          "title_en": "Divine Nature",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Erythia là một vị thần trung lập. Phần lớn lý do là vì cô chưa từng được trưởng thành như một vị thần bình thường và chưa từng tiếp xúc với thế giới bên ngoài."
+              "text": "Erythia là một vị thần trung lập. Phần lớn lý do là vì cô chưa từng được trưởng thành như một vị thần bình thường và chưa từng tiếp xúc với thế giới bên ngoài.",
+              "text_en": "Erythia is a neutral god. This is largely because she never grew up as an ordinary god would, and never had contact with the outside world."
             }
           ]
         },
         {
           "id": "sec_1797361124921_9d0ktr",
           "title": "Không còn là \"Vị thần không được thờ phụng\"",
+          "title_en": "No Longer \"The God No One Worships\"",
           "blocks": []
         },
         {
           "id": "sec_1797361124928_o1tvds",
           "title": "Không còn là vị thần vô danh trong hầm ngục",
+          "title_en": "No Longer the Nameless God in the Dungeon",
           "blocks": []
         },
         {
@@ -1692,7 +1750,8 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Tạo bởi: Ai đó từng có biệt danh discord là Catt"
+              "text": "Tạo bởi: Ai đó từng có biệt danh discord là Catt",
+              "text_en": "Created by: Someone who once went by the Discord nickname Catt"
             }
           ]
         }
@@ -1853,17 +1912,20 @@
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần của cung tiễn và tình yêu. Cai quản những tầng mây, đồng cỏ và mùa màng. Bảo hộ cho các elf và half elf.",
+      "lead_en": "God of archery and love. Rules over the clouds, the grasslands and the harvest. Protector of elves and half-elves.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -2074,6 +2136,7 @@
       "recordId": "record_kieu_nguyet_lam",
       "title": "Kiều Nguyệt Lâm",
       "subtitle": "Nguyệt Mẫu · Lâm Nguyệt Thần",
+      "subtitle_en": "Mother Moon · Moonwood Goddess",
       "category": "factions",
       "typeLabel": "RECORD · GODDESS",
       "aliases": [
@@ -2083,8 +2146,9 @@
         "Thần Mặt Trăng"
       ],
       "lead": "Nữ thần của mặt trăng và những khu rừng. Cai quản các ánh sáng trong đêm, sự lãng mạn và là vị thần bảo hộ cho những cô gái dưới 27 tuổi.",
+      "lead_en": "Goddess of the moon and the forests. She rules over the lights of the night and romance, and is the patron deity of young women under the age of 27.",
       "summary": "",
-      "revision": 3,
+      "revision": 4,
       "relationships": [
         {
           "name": "Illiadvier",
@@ -2115,7 +2179,8 @@
             {
               "kind": "image",
               "text": "Nguyệt Thần",
-              "url": "kieu-nguyet-lam"
+              "url": "kieu-nguyet-lam",
+              "caption_en": "Moon Goddess"
             }
           ]
         },
@@ -2125,111 +2190,133 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Kiều Nguyệt Lâm còn được biết đến như Nguyệt Mẫu hay Lâm Nguyệt Thần, từ năm VH thứ 113 trước Thời Kì Sụp Đổ, cô là một nữ thần vĩ đại được thờ phụng rất phổ biến trên khắp Vainheim. Đền thờ và tín đồ trải dài khắp rìa eo biển phía Nam. Cho đến trước Thời Kì Sụp Đổ, người ta tin rằng Lâm Nguyệt Thần còn bảo hộ cho cả những cô gái dưới hai mươi bảy tuổi và cả sự lãng mạn trên toàn cõi Vainheim.\n\nTrong các tư liệu văn chương, tranh vẽ và điêu khắc, Nguyệt Thần được miêu tả là một cô gái xinh đẹp với mái tóc dài màu lục của cây cối và những khu rừng. Thay vì tôn kính gọi một tiếng Nguyệt Mẫu bởi những điều răn hiền từ, rất nhiều tín đồ lại yêu thương gọi cô bằng danh xưng Lâm Nguyệt Công Chúa. Những cô gái tin rằng trước khi làm lễ trưởng thành, người nào nhận được chúc phúc từ Lâm Nguyệt Công Chúa sẽ có một khuôn mặt xinh đẹp và dáng người cân đối.\n\nBiểu tượng thánh của Nguyệt Thần trong đêm tối thường phát ra ánh sáng mờ như ánh sáng của những con đom đóm bất kể nó có được thanh tẩy qua hay chưa."
+              "text": "Kiều Nguyệt Lâm còn được biết đến như Nguyệt Mẫu hay Lâm Nguyệt Thần, từ năm VH thứ 113 trước Thời Kì Sụp Đổ, cô là một nữ thần vĩ đại được thờ phụng rất phổ biến trên khắp Vainheim. Đền thờ và tín đồ trải dài khắp rìa eo biển phía Nam. Cho đến trước Thời Kì Sụp Đổ, người ta tin rằng Lâm Nguyệt Thần còn bảo hộ cho cả những cô gái dưới hai mươi bảy tuổi và cả sự lãng mạn trên toàn cõi Vainheim.\n\nTrong các tư liệu văn chương, tranh vẽ và điêu khắc, Nguyệt Thần được miêu tả là một cô gái xinh đẹp với mái tóc dài màu lục của cây cối và những khu rừng. Thay vì tôn kính gọi một tiếng Nguyệt Mẫu bởi những điều răn hiền từ, rất nhiều tín đồ lại yêu thương gọi cô bằng danh xưng Lâm Nguyệt Công Chúa. Những cô gái tin rằng trước khi làm lễ trưởng thành, người nào nhận được chúc phúc từ Lâm Nguyệt Công Chúa sẽ có một khuôn mặt xinh đẹp và dáng người cân đối.\n\nBiểu tượng thánh của Nguyệt Thần trong đêm tối thường phát ra ánh sáng mờ như ánh sáng của những con đom đóm bất kể nó có được thanh tẩy qua hay chưa.",
+              "text_en": "Kiều Nguyệt Lâm is also known as Mother Moon or the Moonwood Goddess. From the year VH 113, before the Age of Collapse, she was a great goddess whose worship was widespread throughout Vainheim. Her temples and followers stretched along the shores of the southern strait. Until the Age of Collapse, people believed that the Moonwood Goddess also watched over young women under the age of twenty-seven and over romance in all of Vainheim.\n\nIn literature, paintings and sculpture, the Moon Goddess is depicted as a beautiful young woman with long hair the green of trees and forests. Rather than reverently calling her Mother Moon for her gentle commandments, many followers affectionately call her the Moonwood Princess. Young women believe that whoever receives the Moonwood Princess's blessing before her coming-of-age ceremony will have a beautiful face and a well-proportioned figure.\n\nIn the dark of night, the Moon Goddess's holy symbol often gives off a faint glow like that of fireflies, whether or not it has been consecrated."
             }
           ]
         },
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             },
             {
               "kind": "paragraph",
-              "text": "Di Thần · Kẻ Sống Sót"
+              "text": "Di Thần · Kẻ Sống Sót",
+              "text_en": "Tredvareth"
             }
           ]
         },
         {
           "id": "sec_1791810589826_3be0wp",
           "title": "Cõi thiêng liêng",
+          "title_en": "Sacred Realm",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Các tài liệu thường viết rằng hiện thân của Lâm Nguyệt Thần là những con đom đóm, những khu rừng nơi có nhiều đom đóm tập trung lại chính là nơi cô đang hiện diện. Thực chất, Kiều Nguyệt Lâm cư ngụ tại Vườn Đom Đóm trong một nơi được gọi là Học viện Vainheim. Trung tâm của Vườn Đom Đóm, tại một ngôi nhà gỗ với những cây nấm dạ quang và bộ bàn ghế là những viên đá lớn nhãn nhụi."
+              "text": "Các tài liệu thường viết rằng hiện thân của Lâm Nguyệt Thần là những con đom đóm, những khu rừng nơi có nhiều đom đóm tập trung lại chính là nơi cô đang hiện diện. Thực chất, Kiều Nguyệt Lâm cư ngụ tại Vườn Đom Đóm trong một nơi được gọi là Học viện Vainheim. Trung tâm của Vườn Đom Đóm, tại một ngôi nhà gỗ với những cây nấm dạ quang và bộ bàn ghế là những viên đá lớn nhãn nhụi.",
+              "text_en": "Written sources often say that the Moonwood Goddess manifests as fireflies, and that the forests where many fireflies gather are the places where she is present. In truth, Kiều Nguyệt Lâm dwells in the Firefly Garden, in a place called the Vainheim Academy: at the heart of the garden, in a wooden house with glowing mushrooms and a table and chairs made of large, smooth stones."
             }
           ]
         },
         {
           "id": "sec_1791810609368_z9c5ng",
           "title": "Các mối quan hệ",
+          "title_en": "Relationships",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Đồng minh nổi bật của Kiều Nguyệt Lâm là Illiadvier và Tian Xiao. Hai vị thần này thường giúp đỡ cô trong những trận xung đột với Rate kể từ khi còn là học viên ở Học viện Vainheim. Trong những cuộc xung đột, khi có ai đó hỏi về việc vì sao Tian Xiao và Illiadvier luôn đứng về phía Kiều Nguyệt Lâm, bọn họ thường sẽ nói rằng Nguyệt Thần quá xinh đẹp khiến họ khó có thể nảy sinh sự chán ghét.\n\nKhông phải là kẻ thù, hoặc có lẽ phải, Rate với tính tình kiêu ngạo và hiếu chiến vẫn luôn tạo những rắc rối dù lớn hay nhỏ và vui sướng khi Kiều Nguyệt Lâm buộc phải đi giải quyết những hậu quả của việc đó. Người ta đồn rằng, nếu Kiều Nguyệt Lâm yếu ớt thì có lẽ đã sớm bị Rate giết chết và cô ta sẽ nói rằng đó là một xung đột không đáng kể.\n\nMột kẻ khác không hợp với Kiều Nguyệt Lâm là Tet-enchan bởi những trò nghịch ngợm không biết nặng nhẹ của cậu ta. Chính Tet cũng là kẻ gợi ý cho Kiều Nguyệt Lâm ra khỏi cổng và đi tìm sự giúp đỡ của Tinh Linh Hộ Thần."
+              "text": "Đồng minh nổi bật của Kiều Nguyệt Lâm là Illiadvier và Tian Xiao. Hai vị thần này thường giúp đỡ cô trong những trận xung đột với Rate kể từ khi còn là học viên ở Học viện Vainheim. Trong những cuộc xung đột, khi có ai đó hỏi về việc vì sao Tian Xiao và Illiadvier luôn đứng về phía Kiều Nguyệt Lâm, bọn họ thường sẽ nói rằng Nguyệt Thần quá xinh đẹp khiến họ khó có thể nảy sinh sự chán ghét.\n\nKhông phải là kẻ thù, hoặc có lẽ phải, Rate với tính tình kiêu ngạo và hiếu chiến vẫn luôn tạo những rắc rối dù lớn hay nhỏ và vui sướng khi Kiều Nguyệt Lâm buộc phải đi giải quyết những hậu quả của việc đó. Người ta đồn rằng, nếu Kiều Nguyệt Lâm yếu ớt thì có lẽ đã sớm bị Rate giết chết và cô ta sẽ nói rằng đó là một xung đột không đáng kể.\n\nMột kẻ khác không hợp với Kiều Nguyệt Lâm là Tet-enchan bởi những trò nghịch ngợm không biết nặng nhẹ của cậu ta. Chính Tet cũng là kẻ gợi ý cho Kiều Nguyệt Lâm ra khỏi cổng và đi tìm sự giúp đỡ của Tinh Linh Hộ Thần.",
+              "text_en": "Kiều Nguyệt Lâm's most notable allies are Illiadvier and Tian Xiao. These two gods have often helped her in her clashes with Rate ever since they were students at the Vainheim Academy. When someone asks why Tian Xiao and Illiadvier always take Kiều Nguyệt Lâm's side in these conflicts, they usually answer that the Moon Goddess is too beautiful for them to find it in themselves to dislike her.\n\nNot an enemy, or perhaps one after all, the proud and warlike Rate has always stirred up trouble both great and small, and delights when Kiều Nguyệt Lâm is forced to deal with the aftermath. Rumor has it that if Kiều Nguyệt Lâm were weak, Rate would have killed her long ago and then called it a conflict not worth mentioning.\n\nAnother who does not get along with Kiều Nguyệt Lâm is Tet-enchan, because of his pranks that never know when to stop. It was also Tet who suggested that Kiều Nguyệt Lâm go out through the gate and seek the help of the Spirit Guardian."
             }
           ]
         },
         {
           "id": "sec_1791810627054_uy2b1z",
           "title": "Dị giáo",
+          "title_en": "Heresy",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Một phần nhỏ tín đồ cực đoan của Lâm Nguyệt Thần tin rằng trong đêm tối, toàn bộ ánh sáng họ nhìn thấy đều là phước lành của nữ thần và thường tổ chức các buổi lễ để ca ngợi Nguyệt Mẫu và báng bổ những vị thần ánh sáng khác."
+              "text": "Một phần nhỏ tín đồ cực đoan của Lâm Nguyệt Thần tin rằng trong đêm tối, toàn bộ ánh sáng họ nhìn thấy đều là phước lành của nữ thần và thường tổ chức các buổi lễ để ca ngợi Nguyệt Mẫu và báng bổ những vị thần ánh sáng khác.",
+              "text_en": "A small group of the Moonwood Goddess's extremist followers believe that every light they see in the dark of night is the goddess's blessing, and they often hold ceremonies to praise Mother Moon and blaspheme the other gods of light."
             }
           ]
         },
         {
           "id": "sec_1791810642423_0ap2ip",
           "title": "Niềm tin",
+          "title_en": "Beliefs",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Một vài truyền thuyết cho rằng nếu các cặp đôi trao nhau lời thề khi Nguyệt Mẫu hiện diện bởi đàn đom đóm trong đêm trăng sẽ không có xung đột trong hôn nhân.\n\nNhững viên đá mặt trăng trắng được những tín đồ tin là giọt nước mắt linh thiêng của Lâm Nguyệt Thần.\n\nVới những thợ mỏ, nếu tìm thấy ngọc lục bảo ở một mỏ khoáng không phải chuyên khai thác ngọc lục bảo thì viên đá đó chính là sự chúc phúc của Nguyệt Thần và những viên đá này thường có giá rất cao."
+              "text": "Một vài truyền thuyết cho rằng nếu các cặp đôi trao nhau lời thề khi Nguyệt Mẫu hiện diện bởi đàn đom đóm trong đêm trăng sẽ không có xung đột trong hôn nhân.\n\nNhững viên đá mặt trăng trắng được những tín đồ tin là giọt nước mắt linh thiêng của Lâm Nguyệt Thần.\n\nVới những thợ mỏ, nếu tìm thấy ngọc lục bảo ở một mỏ khoáng không phải chuyên khai thác ngọc lục bảo thì viên đá đó chính là sự chúc phúc của Nguyệt Thần và những viên đá này thường có giá rất cao.",
+              "text_en": "Some legends say that if a couple exchange vows while Mother Moon is present in a swarm of fireflies on a moonlit night, there will be no conflict in their marriage.\n\nWhite moonstones are believed by her followers to be the sacred tears of the Moonwood Goddess.\n\nAmong miners, an emerald found in a mine not dedicated to emeralds is held to be the Moon Goddess's blessing, and such stones usually fetch a very high price."
             }
           ]
         },
         {
           "id": "sec_1791810652617_5hqnps",
           "title": "Thời Đại Thần Thánh",
+          "title_en": "The Divine Age",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Kiều Nguyệt Lâm sinh ra là một tạo tác của Đấng sáng tạo, là một học viên xuất sắc ở học viện Vainheim dưới sự dìu dắt của Người.\n\nMặc dù nổi tiếng với sự dịu dàng đằm thắm, Kiều Nguyệt Lâm vẫn là cái gai trong mắt Rate, người mà sau này trở thành Nữ Thần Chiến Tranh. Bọn họ chỉ đơn giản là không hợp nhau, như cái cách mà trường kiếm và quyền trượng đối đầu."
+              "text": "Kiều Nguyệt Lâm sinh ra là một tạo tác của Đấng sáng tạo, là một học viên xuất sắc ở học viện Vainheim dưới sự dìu dắt của Người.\n\nMặc dù nổi tiếng với sự dịu dàng đằm thắm, Kiều Nguyệt Lâm vẫn là cái gai trong mắt Rate, người mà sau này trở thành Nữ Thần Chiến Tranh. Bọn họ chỉ đơn giản là không hợp nhau, như cái cách mà trường kiếm và quyền trượng đối đầu.",
+              "text_en": "Kiều Nguyệt Lâm was born a creation of the Creator, and was an outstanding student at the Vainheim Academy under the Creator's guidance.\n\nThough renowned for her gentleness and grace, Kiều Nguyệt Lâm was still a thorn in the side of Rate, who would later become the Goddess of War. They simply did not get along, in the way that longsword and scepter stand opposed."
             }
           ]
         },
         {
           "id": "sec_1791810671260_q0lzki",
           "title": "Thời Đại Nhân Loại",
+          "title_en": "The Age of Mankind",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Những học viên đầu tiên cũng là những tạo tác của Đấng Sáng Tạo tốt nghiệp Học viện Vainheim, bọn họ trở thành những vị thần được Đấng Sáng Tạo ủy thác việc trông coi và xây dựng thế giới sau khi những cư dân của thế giới hình thành.\n\nKiều Nguyệt Lâm, người coi sóc và dẫn dắt nhân loại một cách ôn hòa. Hướng dẫn họ trồng hoa màu, soi sáng con đường trong đêm tối cho họ. Và tất nhiên, vẫn tiếp tục bị Nữ Thần Chiến Tranh tìm tới gây chuyện bằng việc nhân loại đấu đá lẫn nhau. Những cuộc chiến giữa các vương quốc nổ ra, lương thực không đủ cho người dân, cây cối bị tàn phá và những người phụ nữ tội nghiệp luôn cầu xin Nguyệt Thần bảo hộ cho họ.\n\nHai nữ thần vẫn không thể hòa thuận cho đến tận lúc Đấng Sáng Tạo đột nhiên biến mất."
+              "text": "Những học viên đầu tiên cũng là những tạo tác của Đấng Sáng Tạo tốt nghiệp Học viện Vainheim, bọn họ trở thành những vị thần được Đấng Sáng Tạo ủy thác việc trông coi và xây dựng thế giới sau khi những cư dân của thế giới hình thành.\n\nKiều Nguyệt Lâm, người coi sóc và dẫn dắt nhân loại một cách ôn hòa. Hướng dẫn họ trồng hoa màu, soi sáng con đường trong đêm tối cho họ. Và tất nhiên, vẫn tiếp tục bị Nữ Thần Chiến Tranh tìm tới gây chuyện bằng việc nhân loại đấu đá lẫn nhau. Những cuộc chiến giữa các vương quốc nổ ra, lương thực không đủ cho người dân, cây cối bị tàn phá và những người phụ nữ tội nghiệp luôn cầu xin Nguyệt Thần bảo hộ cho họ.\n\nHai nữ thần vẫn không thể hòa thuận cho đến tận lúc Đấng Sáng Tạo đột nhiên biến mất.",
+              "text_en": "The first students, who were also creations of the Creator, graduated from the Vainheim Academy and became the gods entrusted by the Creator with watching over and building the world once its inhabitants had come into being.\n\nKiều Nguyệt Lâm watched over and led humankind with a gentle hand. She taught them to grow crops and lit their way through the dark of night. And of course, the Goddess of War still kept coming to make trouble for her by setting humans against one another. Wars broke out between kingdoms, there was not enough food for the people, the trees were laid waste, and the poor women constantly prayed to the Moon Goddess for protection.\n\nThe two goddesses remained unable to live in harmony right up until the Creator suddenly vanished."
             }
           ]
         },
         {
           "id": "sec_1791810682920_fnytl5",
           "title": "Cuộc Chiến Giữa Những Vị Thần",
+          "title_en": "The War Between the Gods",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Dưới sự biến mất của Đấng Sáng Tạo, thế giới dần mất đi phương hướng của nó. Kiều Nguyệt Lâm cùng hơn 200 thần linh khác tìm được Kẻ Ngoại Đạo và khiêu chiến yêu cầu hắn trả tự do cho Người, nhưng bọn họ đã thất bại.\n\nDưới sự vị tha mỉa mai của Kẻ Ngoại Đạo, mười ba người sống sót trong đó có Kiều Nguyệt Lâm."
+              "text": "Dưới sự biến mất của Đấng Sáng Tạo, thế giới dần mất đi phương hướng của nó. Kiều Nguyệt Lâm cùng hơn 200 thần linh khác tìm được Kẻ Ngoại Đạo và khiêu chiến yêu cầu hắn trả tự do cho Người, nhưng bọn họ đã thất bại.\n\nDưới sự vị tha mỉa mai của Kẻ Ngoại Đạo, mười ba người sống sót trong đó có Kiều Nguyệt Lâm.",
+              "text_en": "With the Creator gone, the world gradually lost its direction. Kiều Nguyệt Lâm, together with more than 200 other gods, found the Outsider and challenged him, demanding that he set the Creator free, but they failed.\n\nBy the Outsider's mocking mercy, thirteen survived, Kiều Nguyệt Lâm among them."
             }
           ]
         },
         {
           "id": "sec_1791810695493_80jy8l",
           "title": "Thời Kì Sụp Đổ",
+          "title_en": "The Age of Collapse",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Kiều Nguyệt Lâm không thể tiếp tục nhìn những tín đồ đáng thương chết dần chết mòn bởi sự vĩnh hằng bất biến, cô đã tìm kiếm sự giúp đỡ của Tinh Linh Hộ Thần, vị thần quản lí Hành Lang Tinh Linh bên ngoài vị diện.\n\nMặc dù đã được cảnh báo việc bất cứ ngoại thần nào cũng không được phép tác động có chủ đích đến một thế giới, có nghĩa là sự giúp đỡ của Tinh Linh Hộ Thần có thể sẽ đem đến diệt vong cho những tín đồ nhưng Kiều Nguyệt Lâm vẫn quyết định thực hiện. Sau đó, không ngoài dự đoán những tín đồ cuối cùng của cô đã bị thiêu cháy bởi chính phép thuật mà cô nói rằng nó sẽ cứu rỗi cho họ."
+              "text": "Kiều Nguyệt Lâm không thể tiếp tục nhìn những tín đồ đáng thương chết dần chết mòn bởi sự vĩnh hằng bất biến, cô đã tìm kiếm sự giúp đỡ của Tinh Linh Hộ Thần, vị thần quản lí Hành Lang Tinh Linh bên ngoài vị diện.\n\nMặc dù đã được cảnh báo việc bất cứ ngoại thần nào cũng không được phép tác động có chủ đích đến một thế giới, có nghĩa là sự giúp đỡ của Tinh Linh Hộ Thần có thể sẽ đem đến diệt vong cho những tín đồ nhưng Kiều Nguyệt Lâm vẫn quyết định thực hiện. Sau đó, không ngoài dự đoán những tín đồ cuối cùng của cô đã bị thiêu cháy bởi chính phép thuật mà cô nói rằng nó sẽ cứu rỗi cho họ.",
+              "text_en": "Unable to go on watching her poor followers waste away under an unchanging eternity, Kiều Nguyệt Lâm sought the help of the Spirit Guardian, the god who oversees the Spirit Corridor beyond the plane.\n\nShe had been warned that no god from outside is permitted to deliberately influence a world, which meant that the Spirit Guardian's help could bring destruction upon her followers, but Kiều Nguyệt Lâm still decided to go through with it. Afterward, just as expected, the last of her followers were burned to death by the very magic she had told them would save them."
             }
           ]
         },
         {
           "id": "sec_1791810705025_8ub3ph",
           "title": "Thời Kì Vĩnh Hằng",
+          "title_en": "The Eternal Age",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "[Chương này bỏ trống, chỉ toàn là giấy trắng]"
+              "text": "[Chương này bỏ trống, chỉ toàn là giấy trắng]",
+              "text_en": "[This chapter is left empty, nothing but blank pages]"
             }
           ]
         }
@@ -2245,17 +2332,20 @@
       "typeLabel": "RECORD · GODDESS",
       "aliases": [],
       "lead": "Nữ thần trí tuệ và thư viện. Cai quản tri thức và sự thông thái. Bảo hộ cho các hiền giả.",
+      "lead_en": "Goddess of wisdom and libraries. Rules over knowledge and sagacity. Protector of sages.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -2384,7 +2474,9 @@
     {
       "recordId": "record_lord_of_lies",
       "title": "Chúa Tể Dối Trá",
+      "title_en": "Lord of Lies",
       "subtitle": "Vị Thần Của Sự Thật & Gian Dối",
+      "subtitle_en": "God of Truth & Deceit",
       "category": "factions",
       "typeLabel": "RECORD · DEITY",
       "aliases": [
@@ -2393,8 +2485,10 @@
         "Yi Ling"
       ],
       "lead": "Cổ thần quyền năng đứng giữa ranh giới của chân lý và dối lừa, kẻ chi phối những giao ước bí mật nơi đáy vực thẳm.",
+      "lead_en": "A powerful elder god who stands on the border between truth and deception, the one who governs secret pacts at the bottom of the abyss.",
       "summary": "Vị thần của dối trá và sự thật. Cai quản giả kim thuật và ảo ảnh. Bảo hộ cho những \"outlander\".",
-      "revision": 5,
+      "summary_en": "God of lies and truth. Rules over alchemy and illusion. Protector of the \"outlanders\".",
+      "revision": 6,
       "relationships": [
         {
           "targetId": "record_ayinviel",
@@ -2422,20 +2516,24 @@
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         },
         {
           "id": "cult",
           "title": "Giáo phái",
+          "title_en": "Cult",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Không phải bất kỳ ai cũng có thể diện kiến ngài. Không có đền thờ công khai dành cho ngài; ngài chỉ hiện diện trong những lời thề ngầm và những khát vọng không thể thốt nên lời."
+              "text": "Không phải bất kỳ ai cũng có thể diện kiến ngài. Không có đền thờ công khai dành cho ngài; ngài chỉ hiện diện trong những lời thề ngầm và những khát vọng không thể thốt nên lời.",
+              "text_en": "Not just anyone may come face to face with this god. No public temple stands in the Lord of Lies' honor; the god is present only in unspoken oaths and in desires that can never be put into words."
             }
           ]
         }
@@ -2486,17 +2584,20 @@
       "typeLabel": "RECORD · GODDESS",
       "aliases": [],
       "lead": "Nữ thần của nước và những dòng sông. Cai quản sức khỏe và bệnh tật. Bảo hộ cho những y dược sư.",
+      "lead_en": "Goddess of water and rivers. Rules over health and sickness. Protector of healers and apothecaries.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -3030,17 +3131,20 @@
       "typeLabel": "RECORD · GODDESS",
       "aliases": [],
       "lead": "Nữ thần chiến tranh được biết đến rằng đã xuất hiện từ thời kì thế giới sơ khai cùng với các vị đại thần khác. Nổi tiếng với việc không mặc giáp nặng khi chiến đấu và sử dụng cùng lúc hai thanh kiếm dài cùng một thanh trọng kiếm.",
+      "lead_en": "The goddess of war, said to have existed since the dawn of the world alongside the other great gods. She is famed for fighting without heavy armor, wielding two longswords and a greatsword all at once.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -4191,17 +4295,20 @@
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần của trò chơi và trẻ em. Cai quản dòng chảy phép thuật. Bảo hộ cho Cổng Tinh Linh.",
+      "lead_en": "God of games and children. Governs the flow of magic. Protector of the Spirit Gate.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -4314,22 +4421,26 @@
       "operation": "update",
       "recordId": "record_thien_tieu",
       "title": "Thiên Tiêu",
+      "title_en": "Tian Xiao",
       "subtitle": "",
       "category": "factions",
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần của âm nhạc và thơ ca. Cai quản nghệ thuật và thẩm mỹ. Bảo hộ cho các nghệ nhân, sự vui vẻ và tiệc tùng.",
+      "lead_en": "God of music and poetry. Rules over art and beauty. Protector of artists, merriment and revelry.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -5215,17 +5326,20 @@
       "typeLabel": "RECORD · GODDESS",
       "aliases": [],
       "lead": "Nữ thần của rượu và những cơn gió. Cai quản sự tự do và dẫn lối cho những kẻ đi lạc ở \"nơi gió bay qua\".",
+      "lead_en": "Goddess of wine and the winds. Rules over freedom and guides those who have lost their way in \"the place where the wind passes\".",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -5545,17 +5659,20 @@
       "typeLabel": "RECORD · DEITY",
       "aliases": [],
       "lead": "Vị thần của đất đai và nông nghiệp. Cai quản những cánh đồng và động vật. Bảo hộ cho những người \"không phải là quý tộc\".",
+      "lead_en": "God of the earth and agriculture. Rules over fields and animals. Protector of those who are \"not nobility\".",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
           "id": "cap_bac",
           "title": "Cấp bậc",
+          "title_en": "Rank",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Cổ Thần · Kẻ Sơ Khai"
+              "text": "Cổ Thần · Kẻ Sơ Khai",
+              "text_en": "Eldvareth"
             }
           ]
         }
@@ -5567,28 +5684,39 @@
       "subtitle": "",
       "category": "places",
       "categoryName": "Quốc Gia",
+      "categoryName_en": "Countries",
       "typeLabel": "RECORD · Country",
       "aliases": [
         "Toái Mộng Linh Uyên"
       ],
       "lead": "Một đất nước nhỏ dựa vào phong thổ tươi đẹp cùng tôn giáo phát triển mà tự xưng Vương quốc thánh Zerbrechens.",
+      "lead_en": "A small country that, on the strength of its beautiful land and flourishing religion, styles itself the Holy Kingdom of Zerbrechens.",
       "summary": "",
-      "revision": 4,
+      "revision": 5,
       "relationships": [],
       "sections": [
         {
           "id": "sec_1791812651476_tmvf7c",
           "title": "Tôn giáo",
+          "title_en": "Religion",
           "blocks": [
             {
               "kind": "table",
               "title": "Cổ Thần",
+              "title_en": "Elder Gods",
               "headers": [
                 "Tên cổ",
                 "Danh",
                 "Hiệu",
                 "Thần Chức",
                 "Cấp bậc"
+              ],
+              "headers_en": [
+                "Ancient Name",
+                "Name",
+                "Title",
+                "Domain",
+                "Rank"
               ],
               "rows": [
                 [
@@ -5703,26 +5831,149 @@
                   "",
                   ""
                 ]
+              ],
+              "rows_en": [
+                [
+                  "Lunira",
+                  "[[record_kieu_nguyet_lam|Kiều Nguyệt Lâm]]",
+                  "Moon Goddess",
+                  "Moon, Forests",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Rate",
+                  "Goddess of War",
+                  "War, Conflict",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Wind Tiania",
+                  "Wind Goddess",
+                  "Wind, Wine",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Illiadvier",
+                  "God of Love",
+                  "Archery, Love",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Apepclion",
+                  "Ice God",
+                  "Desert, Ice and Snow",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Dorak Agiri",
+                  "Forge God",
+                  "Forge, Metal",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Tian Xiao",
+                  "God of the Arts",
+                  "Art, Literature",
+                  "Eldvareth"
+                ],
+                [
+                  "Gimridu",
+                  "Kim Nhật Tử",
+                  "Goddess of Wisdom",
+                  "Wisdom, Knowledge",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Yi Ling",
+                  "[[record_lord_of_lies|Lord of Lies]]",
+                  "Lies, Truth",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Aril",
+                  "God of Death",
+                  "Law, Death",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Tet-enchan",
+                  "God of Games",
+                  "Games, Children",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Lynx-ru",
+                  "Water Goddess",
+                  "Water",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "Zal",
+                  "Earth God",
+                  "Earth, Agriculture",
+                  "Eldvareth"
+                ],
+                [
+                  "",
+                  "The Thirteenth Anomaly",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Kel'Aruth",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Xel'Nahr",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
               ]
             },
             {
               "kind": "paragraph",
-              "text": "Trong vô số thần linh xưa cũ, nhân loại chỉ biết đến 12 Thượng Cổ Đại Thần. Và còn rất nhiều những vị thần đã chìm vào quên lãng vẫn đang âm thầm nhìn ngắm thế giới này, cùng những thần linh khác được tôn thờ tại địa phương tùy vào tín ngưỡng từng vùng."
+              "text": "Trong vô số thần linh xưa cũ, nhân loại chỉ biết đến 12 Thượng Cổ Đại Thần. Và còn rất nhiều những vị thần đã chìm vào quên lãng vẫn đang âm thầm nhìn ngắm thế giới này, cùng những thần linh khác được tôn thờ tại địa phương tùy vào tín ngưỡng từng vùng.",
+              "text_en": "Of the countless gods of old, humankind knows only the 12 Great Primordial Gods. Many more gods who have sunk into oblivion still silently watch over this world, along with other deities worshipped locally according to the beliefs of each region."
             }
           ]
         },
         {
           "id": "sec_1791812829018_z2sen0",
           "title": "Tân thần",
+          "title_en": "New Gods",
           "blocks": [
             {
               "kind": "table",
               "title": "Tân Thần",
+              "title_en": "New Gods",
               "headers": [
                 "Danh",
                 "Hiệu",
                 "Thần Chức",
                 "Cấp bậc"
+              ],
+              "headers_en": [
+                "Name",
+                "Title",
+                "Domain",
+                "Rank"
               ],
               "rows": [
                 [
@@ -5737,6 +5988,20 @@
                   "Người Yali-yasi",
                   "Kẻ Đoạt Ngôi"
                 ]
+              ],
+              "rows_en": [
+                [
+                  "Erythia",
+                  "Heir of the Demon",
+                  "Souls",
+                  "Neovareth"
+                ],
+                [
+                  "Stonewarden",
+                  "God of the Snow Mountain",
+                  "The Yali-yasi people",
+                  "Neovareth"
+                ]
               ]
             }
           ]
@@ -5744,81 +6009,97 @@
         {
           "id": "sec_1791812900297_jbbhbg",
           "title": "Quốc vương",
+          "title_en": "The King",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Trải qua quá trình lập quốc và xây dựng từ năm HN 2137 đến nay đã được điều hành bởi 21 vị quốc vương thuộc 11 dòng dõi khác nhau. Năm 3013 lịch HN, vị quốc vương gần nhất là Aldric Amon lên ngôi trị vì theo chế độ kế thừa và chọn lọc từ con cháu hoàng tộc.\n\nQuốc vương là người phê duyệt và đưa ra mệnh lệnh cuối cùng trước khi bất cứ hiến pháp nào được thi hành. Đồng thời hoàng tộc cũng là biểu tượng tinh thần của nhân dân, vì vậy chương trình giáo dục của con cháu hoàng tộc là vô cùng nghiêm khắc và đồ sộ, mỗi người đều được dạy dỗ để trở thành quốc vương tương lai."
+              "text": "Trải qua quá trình lập quốc và xây dựng từ năm HN 2137 đến nay đã được điều hành bởi 21 vị quốc vương thuộc 11 dòng dõi khác nhau. Năm 3013 lịch HN, vị quốc vương gần nhất là Aldric Amon lên ngôi trị vì theo chế độ kế thừa và chọn lọc từ con cháu hoàng tộc.\n\nQuốc vương là người phê duyệt và đưa ra mệnh lệnh cuối cùng trước khi bất cứ hiến pháp nào được thi hành. Đồng thời hoàng tộc cũng là biểu tượng tinh thần của nhân dân, vì vậy chương trình giáo dục của con cháu hoàng tộc là vô cùng nghiêm khắc và đồ sộ, mỗi người đều được dạy dỗ để trở thành quốc vương tương lai.",
+              "text_en": "Since its founding in the year HN 2137, the country has been ruled by 21 kings from 11 different lineages. In the year HN 3013, the most recent king, Aldric Amon, took the throne under a system of inheritance and selection among the descendants of the royal family.\n\nThe king gives final approval and issues the final order before any constitution is put into effect. The royal family is also the spiritual symbol of the people, so the education of its children is extremely strict and extensive, and each of them is taught to become a future king."
             }
           ]
         },
         {
           "id": "sec_1791812924223_70l485",
           "title": "Chấp chính",
+          "title_en": "The Consuls",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "8 vị chấp chính có trách nhiệm phụ giúp quốc vương trong các công việc của đất nước như quản lý, xây dựng luật lệ, ngoại giao và nhiều vấn đề khác. Một chấp chính thường là gia chủ của một gia tộc nào đó có uy tín trong nhân dân đồng thời được chỉ định bởi quốc vương. Dù vậy, việc kế thừa tước vị vẫn rất phổ biến và thường khó thay đổi trong thời gian dài.\n\n4 chấp chính sẽ là người ban chủ thần, nghĩa là dòng tộc của họ tôn thờ một vị thần nào đó không phải là tà thần. Thông thường có nhiệm vụ lo liệu các vấn đề văn hóa và tín ngưỡng của nhân dân.\n\n4 chấp chính còn lại sẽ là ban vô thần, nghĩa là họ và gia tộc của họ không tôn thờ một vị thần nào trong 13 Cổ Thần. Thường chịu trách nhiệm các vấn đề kinh tế và quân sự."
+              "text": "8 vị chấp chính có trách nhiệm phụ giúp quốc vương trong các công việc của đất nước như quản lý, xây dựng luật lệ, ngoại giao và nhiều vấn đề khác. Một chấp chính thường là gia chủ của một gia tộc nào đó có uy tín trong nhân dân đồng thời được chỉ định bởi quốc vương. Dù vậy, việc kế thừa tước vị vẫn rất phổ biến và thường khó thay đổi trong thời gian dài.\n\n4 chấp chính sẽ là người ban chủ thần, nghĩa là dòng tộc của họ tôn thờ một vị thần nào đó không phải là tà thần. Thông thường có nhiệm vụ lo liệu các vấn đề văn hóa và tín ngưỡng của nhân dân.\n\n4 chấp chính còn lại sẽ là ban vô thần, nghĩa là họ và gia tộc của họ không tôn thờ một vị thần nào trong 13 Cổ Thần. Thường chịu trách nhiệm các vấn đề kinh tế và quân sự.",
+              "text_en": "The 8 consuls are responsible for assisting the king in the affairs of the country, such as administration, lawmaking, diplomacy and many other matters. A consul is usually the head of a family that is respected by the people, and is appointed by the king. Even so, inheritance of the title remains very common and is usually hard to change over long periods.\n\n4 consuls form the theist council, meaning that their families worship some god who is not an evil god. They are usually in charge of the people's cultural and religious affairs.\n\nThe other 4 consuls form the atheist council, meaning that they and their families do not worship any of the 13 Elder Gods. They are usually responsible for economic and military affairs."
             }
           ]
         },
         {
           "id": "sec_1791812932641_pdmxup",
           "title": "Thập Nhị Hiệp Sĩ Vụ Nguyệt",
+          "title_en": "The Twelve Mistmoon Knights",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Thực tế chỉ có 11 người. Thời điểm thành lập là 12 hiệp sĩ nhưng sau khi hiệp sĩ ghế 12 là Isode mất mạng trên chiến trường thì ghế 12 buộc phải bỏ trống dưới áp lực của Bạo Tạc Vương Đề Phu Lâm."
+              "text": "Thực tế chỉ có 11 người. Thời điểm thành lập là 12 hiệp sĩ nhưng sau khi hiệp sĩ ghế 12 là Isode mất mạng trên chiến trường thì ghế 12 buộc phải bỏ trống dưới áp lực của Bạo Tạc Vương Đề Phu Lâm.",
+              "text_en": "In reality there are only 11. There were 12 knights at the founding, but after Isode, the knight of the 12th seat, lost her life on the battlefield, the 12th seat had to be left empty under pressure from the Tiefling Blast King."
             }
           ]
         },
         {
           "id": "sec_1791812941316_udnbha",
           "title": "Hội đồng pháp sư",
+          "title_en": "The Council of Mages",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Gồm nhiều hiền giả chịu trách nhiệm các vấn đề về giáo dục và điều hành Học Viện Hoàng Gia. Các học viên xuất sắc khi tốt nghiệp thường sẽ được chiêu mộ vào bộ máy nhà nước hoặc quân đội."
+              "text": "Gồm nhiều hiền giả chịu trách nhiệm các vấn đề về giáo dục và điều hành Học Viện Hoàng Gia. Các học viên xuất sắc khi tốt nghiệp thường sẽ được chiêu mộ vào bộ máy nhà nước hoặc quân đội.",
+              "text_en": "Made up of many sages responsible for education and for running the Royal Academy. Outstanding students are usually recruited into the government or the army when they graduate."
             }
           ]
         },
         {
           "id": "sec_1791812948822_y22vdd",
           "title": "Quý tộc",
+          "title_en": "The Nobility",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Các quý tộc thường có đất phong và mang trách nhiệm quản lý vùng đất của mình, nộp thuế và báo cáo tình hình về các chấp chính."
+              "text": "Các quý tộc thường có đất phong và mang trách nhiệm quản lý vùng đất của mình, nộp thuế và báo cáo tình hình về các chấp chính.",
+              "text_en": "Nobles usually hold fiefs and are responsible for managing their lands, paying taxes and reporting on the situation to the consuls."
             }
           ]
         },
         {
           "id": "sec_1791812957112_nfwa8i",
           "title": "Công hội mạo hiểm giả",
+          "title_en": "The Adventurers' Guild",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Có cơ sở ở khắp mọi nơi. Lễ tân của tất cả cơ sở đều được gọi là Kath. Các mạo hiểm giả được phát thẻ mạo hiểm giả như một loại giấy tờ tùy thân. Thông thường sẽ ghi tên, chủng tộc, lưu phái và cấp mạo hiểm."
+              "text": "Có cơ sở ở khắp mọi nơi. Lễ tân của tất cả cơ sở đều được gọi là Kath. Các mạo hiểm giả được phát thẻ mạo hiểm giả như một loại giấy tờ tùy thân. Thông thường sẽ ghi tên, chủng tộc, lưu phái và cấp mạo hiểm.",
+              "text_en": "It has branches everywhere. The receptionist at every branch is called Kath. Adventurers are issued an adventurer card that serves as a form of identification. It usually lists their name, race, class and adventurer rank."
             }
           ]
         },
         {
           "id": "sec_1791812964863_tz0mnh",
           "title": "Thương hội",
+          "title_en": "The Merchants' Guild",
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Giống như hội mạo hiểm, thương hội có cơ sở ở khắp nơi, là một tổ chức bán tư nhân, nghĩa là quốc vương và chấp chính sẽ để mắt đến tổ chức này. Hầu hết người điều hành của thương hội các đời hội trưởng đều là một vị chấp chính nào đó mà quốc vương coi trọng nhưng thương hội không phải là một tổ chức kiếm tiền cho bộ máy chính trị mà đóng vai trò là cơ quan điều hòa kinh tế của Zerbrechens."
+              "text": "Giống như hội mạo hiểm, thương hội có cơ sở ở khắp nơi, là một tổ chức bán tư nhân, nghĩa là quốc vương và chấp chính sẽ để mắt đến tổ chức này. Hầu hết người điều hành của thương hội các đời hội trưởng đều là một vị chấp chính nào đó mà quốc vương coi trọng nhưng thương hội không phải là một tổ chức kiếm tiền cho bộ máy chính trị mà đóng vai trò là cơ quan điều hòa kinh tế của Zerbrechens.",
+              "text_en": "Like the Adventurers' Guild, the Merchants' Guild has branches everywhere. It is a semi-private organization, meaning that the king and the consuls keep an eye on it. Nearly all of its guildmasters through the generations have been consuls favored by the king, yet the guild is not a money-making organization for the political apparatus; it serves as the body that regulates the economy of Zerbrechens."
             }
           ]
         },
         {
           "id": "sec_1791812982078_i7y1tu",
           "title": "Bản đồ chung",
+          "title_en": "General Map",
           "blocks": [
             {
               "kind": "image",
               "text": "Zerb's map",
-              "url": "zerbrechens"
+              "url": "zerbrechens",
+              "caption_en": "Zerb's map"
             }
           ]
         }
