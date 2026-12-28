@@ -1,0 +1,210 @@
+{
+  "operation": "update",
+  "recordId": "record_dai_quy_nguyen",
+  "title": "Đại Quy Nguyên",
+  "title_en": "The Great Returning",
+  "subtitle": "The Great Returning",
+  "category": "lore",
+  "categoryName": "Tri Thức",
+  "typeLabel": "RECORD · LORE",
+  "aliases": [],
+  "lead": "Nghiên mực này cạn từ thuở còn vui, nay lão mài lại.",
+  "lead_en": "This inkstone ran dry back when the days were happy. Now I grind the ink again.",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "loi_mo_dau",
+      "title": "Lời mở đầu",
+      "title_en": "Foreword",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Lão vốn là kẻ gác đèn ở Học Viện, chữ nghĩa chẳng được bao nhiêu. Nghiên mực này cạn từ thuở còn vui, nay lão mài lại. Tay có run, mong người đọc lượng thứ.\n\nChuyện chinh chiến, lão không dám bàn. Được thua ra sao, rồi khắc có bậc cao minh chép lại. Lão chỉ biết phận mình. Mỗi vị thần có một ngọn đèn nơi hành lang này, đèn nào tắt, lão ghi lấy một cái tên.\n\nNgười đời gọi trận ấy là Đại Quy Nguyên. Lão chẳng rõ ai đặt ra, chỉ thấy nghe cũng êm tai, tựa hồ họ đang dắt nhau về nhà.",
+          "text_en": "I am only the lamp keeper of the Academy, and I never had much learning. This inkstone ran dry back when the days were happy; now I grind the ink again. My hand shakes, and I ask the reader to forgive it.\n\nOf the war itself I dare not speak. Who won and who lost, some wiser head will set down in time. I know only my own duty. Each god has a lamp in this corridor, and whenever a lamp goes out, I write down a name.\n\nPeople call that battle the Great Returning. I do not know who first named it so. I only find it gentle on the ear, as though they were leading one another home."
+        }
+      ]
+    },
+    {
+      "id": "nhung_ngon_den_da_tat",
+      "title": "Những ngọn đèn đã tắt",
+      "title_en": "The Lamps That Have Gone Out",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "**Hestiru, Kẻ Quy Nguyên.** Thần bếp lửa. Đêm ấy nhà nào cũng nhóm được lửa, mà không nhà nào thấy ấm.",
+          "text_en": "**Hestiru, the Returned.** God of the hearth. That night every house got its fire lit, and not one of them felt warm."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Nenaru, Kẻ Quy Nguyên.** Thần của lời ru. Đêm ấy trẻ con tự nín khóc, như thể biết rằng không còn ai dỗ.",
+          "text_en": "**Nenaru, the Returned.** God of lullabies. That night the children stopped crying by themselves, as if they knew there was no one left to soothe them."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Thalaru, Kẻ Quy Nguyên.** Thần thủy triều. Biển lùi ra xa để tìm Người, rồi quên mất đường về.",
+          "text_en": "**Thalaru, the Returned.** God of the tides. The sea drew back to search for its god, then forgot the way home."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Avelaru, Kẻ Quy Nguyên.** Thần của loài chim. Mùa thu năm ấy, đàn chim bay đi rất đúng ngày, chỉ là không biết bay về đâu.",
+          "text_en": "**Avelaru, the Returned.** God of birds. That autumn the flocks left on the very day they should, only without knowing where to go."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Fulgaru, Kẻ Quy Nguyên.** Thần tia chớp. Từ đó, tiếng sấm luôn đến muộn, như người chạy theo gọi mãi một cái tên.",
+          "text_en": "**Fulgaru, the Returned.** God of lightning. Ever since, the thunder has come late, like someone running behind, calling and calling a name."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Telaru, Kẻ Quy Nguyên.** Thần khung cửi. Trên khung còn tấm vải dệt dở, và rổ chỉ đã hết sạch màu đỏ.",
+          "text_en": "**Telaru, the Returned.** God of the loom. A half-woven cloth is still on the frame, and the thread basket has run out of red."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Riselu, Kẻ Quy Nguyên.** Thần tiếng cười. Người ngã xuống khi đang kể dở một câu chuyện vui. Không ai nỡ đoán đoạn kết.",
+          "text_en": "**Riselu, the Returned.** God of laughter. Fell halfway through telling a funny story. No one has the heart to guess the ending."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Drymaru, Kẻ Quy Nguyên.** Thần rừng già. Cây trong rừng đều nghiêng về một phía, phía Người đã đi.",
+          "text_en": "**Drymaru, the Returned.** God of the old forest. The trees there all lean one way, the way their god went."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Fideru, Kẻ Quy Nguyên.** Thần của lời hứa. Người hứa sẽ trở về. Đó là lời duy nhất Người không giữ được.",
+          "text_en": "**Fideru, the Returned.** God of promises. Promised to come back. It was the only promise this god ever failed to keep."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Somniru, Kẻ Quy Nguyên.** Thần giấc mơ. Đêm ấy cả nhân loại cùng mơ thấy một cánh cửa khép lại.",
+          "text_en": "**Somniru, the Returned.** God of dreams. That night all of humankind dreamed of the same door closing."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Spicaru, Kẻ Quy Nguyên.** Thần mùa gặt. Lúa vẫn chín, vẫn cúi đầu, và không ngẩng lên nữa.",
+          "text_en": "**Spicaru, the Returned.** God of the harvest. The rice still ripened, still bowed its head, and did not raise it again."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Limenu, Kẻ Quy Nguyên.** Thần ngưỡng cửa. Nhiều nhà vẫn để cửa hé, phòng khi có người về khuya.",
+          "text_en": "**Limenu, the Returned.** God of the threshold. Many houses still leave the door ajar, in case someone comes home late."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Keramu, Kẻ Quy Nguyên.** Thần đất nung. Chiếc bát cuối cùng Người nặn còn in một dấu ngón tay.",
+          "text_en": "**Keramu, the Returned.** God of fired clay. The last bowl this god shaped still bears a single fingerprint."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Droselu, Kẻ Quy Nguyên.** Thần sương mai. Sáng hôm sau cỏ vẫn ướt, nhưng người già bảo đó không phải là sương.",
+          "text_en": "**Droselu, the Returned.** God of the morning dew. The next morning the grass was still wet, but the old folk said it was not dew."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Resonu, Kẻ Quy Nguyên.** Thần tiếng vọng. Người ta gọi tên Người vào vách núi. Vách núi lặng im.",
+          "text_en": "**Resonu, the Returned.** God of echoes. People called the name to the cliffs. The cliffs were silent."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Hodaru, Kẻ Quy Nguyên.** Thần của những con đường. Người thuộc mọi lối về, trừ lối này.",
+          "text_en": "**Hodaru, the Returned.** God of roads. Knew every way home by heart, except this one."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Veranthi, Kẻ Quy Nguyên.** Thần mùa hoa. Những nụ hoa năm ấy vẫn khép, như còn đợi một người đến gọi dậy.",
+          "text_en": "**Veranthi, the Returned.** God of the flowering season. The buds that year stayed closed, as if still waiting for someone to come and wake them."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Orthiru, Kẻ Quy Nguyên.** Thần sao mai. Người thường thức dậy trước tất cả. Sáng hôm ấy, lão lại dậy trước Người.",
+          "text_en": "**Orthiru, the Returned.** God of the morning star. Always the first of all to wake. That morning, this old man was up first."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Neaniru, Kẻ Quy Nguyên.** Vị thần trẻ nhất, chưa kịp chọn điều mình trông coi. Người chỉ kịp hỏi: đã tới lượt con chưa?",
+          "text_en": "**Neaniru, the Returned.** The youngest of the gods, who had not yet chosen what to watch over. There was only time to ask: is it my turn yet?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Solauru, Kẻ Quy Nguyên.** Thần mặt trời. Người đi trước mở đường, chưa một lần ngoái lại xem có ai theo sau, vì Người tin là có.",
+          "text_en": "**Solauru, the Returned.** God of the sun. Walked ahead to open the way and never once looked back to see if anyone followed, trusting that they did."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Onomiru, Kẻ Quy Nguyên.** Thần của những cái tên. Người đi rồi, lão bắt đầu quên. Bởi vậy mới có cuốn sách này.",
+          "text_en": "**Onomiru, the Returned.** God of names. Once this god was gone, I began to forget. That is why there is this book."
+        },
+        {
+          "kind": "paragraph",
+          "text": "**[Tên bị nước làm nhòe], Kẻ Quy Nguyên.** Không ai nhớ Người trông coi điều gì. Chỉ biết từ hôm ấy, thế gian thiếu đi một màu.",
+          "text_en": "**[Name blurred by water], the Returned.** No one remembers what this god watched over. We only know that since that day, the world has been missing a color."
+        },
+        {
+          "kind": "paragraph",
+          "text": "*Người đã quy nguyên.*",
+          "text_en": "*They have returned.*"
+        }
+      ]
+    },
+    {
+      "id": "manh_vai_do",
+      "title": "Mảnh vải đỏ",
+      "title_en": "The Scrap of Red Cloth",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Giữa hai trang giấy có kẹp một mảnh vải đỏ, mép xé nham nhở.*\n\nHôm ấy tuyết xuống dày, có người ghé qua hành lang, vai để trần. Lão mời chén nước ấm, người ấy chỉ lắc đầu, rồi ngồi xuống lật từng trang, đọc chậm lắm.\n\nĐến cái tên nhòe này thì dừng lại, hỏi lão là ai. Lão thưa, lão già rồi, chẳng còn nhớ nữa.\n\nNgười ấy lặng thinh hồi lâu, đặt mảnh vải lên trang giấy, như đắp chăn cho kẻ đang ngủ. Lúc ra về, còn khép cửa rất khẽ.",
+          "text_en": "*Pressed between two pages is a scrap of red cloth, its edges roughly torn.*\n\nThe snow lay thick that day when someone came by the corridor, shoulders bare. I offered a cup of warm water. The visitor only shook their head, then sat down and turned the pages one by one, reading very slowly.\n\nAt this blurred name they stopped, and asked me who it was. I answered that I am old, and no longer remember.\n\nThey were silent a long while, then laid the cloth upon the page, as one draws a blanket over a sleeper. On the way out, they closed the door very softly."
+        }
+      ]
+    },
+    {
+      "id": "khuc_tien_quan",
+      "title": "Khúc tiễn quân",
+      "title_en": "The Farewell Song",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Rượu đã rót, xin người đừng vội cạn,*\n*để ta giữ bóng người thêm một lát trong chén trăng này.*\n*Đường người đi, sao rơi làm hoa trải lối,*\n*mây chiều cởi áo, khoác lên vai người một dải đỏ thắm.*",
+          "text_en": "*The wine is poured, but do not drain it yet;*\n*let me keep your shadow a little longer in this cup of moon.*\n*Along your road the stars fall down for flowers,*\n*and the evening cloud slips off its robe to lay one band of red upon your shoulders.*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "*Hỡi người đi về phía chưa có bình minh,*\n*nếu một mai nghe tiếng đàn theo gió gọi,*\n*xin cứ lần theo khúc hát mà về.*\n*Ở cuối con đường ấy, ta sẽ . . .*",
+          "text_en": "*O you who walk toward where no dawn has come,*\n*if one day you hear the strings calling on the wind,*\n*then follow the song, and let it lead you home.*\n*At the end of that road, I will . . .*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lão nghe được đến đó thì tiếng đàn dừng. Lão vẫn chừa lại một dòng, phòng khi có ngày được nghe nốt.",
+          "text_en": "I had heard that much when the strings fell silent. I have left one line empty, in case the day comes when I hear the rest."
+        }
+      ]
+    },
+    {
+      "id": "nhung_trang_da_mat",
+      "title": "Những trang đã mất",
+      "title_en": "The Lost Pages",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Từ đây, hơn trăm trang sách đã hỏng. Có trang cháy sém, có trang dính vào nhau vì nước. Có trang còn nguyên vẹn, nét mực rõ ràng, nhưng ai đọc xong cũng không nhớ mình vừa đọc tên gì.*",
+          "text_en": "*From here on, more than a hundred pages are ruined. Some are scorched, some stuck together by water. Some are whole, the ink still clear, yet no one who reads them can remember what name they have just read.*"
+        }
+      ]
+    },
+    {
+      "id": "trang_cuoi",
+      "title": "Trang cuối",
+      "title_en": "The Last Page",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Trang này lão để trống, dành cho những ngọn đèn còn sáng. Dòng thì đã kẻ sẵn, chỉ mong chẳng bao giờ phải viết vào.\n\nĐêm qua lão kẻ mười hai dòng. Sáng nay đếm lại, hóa ra mười ba. Chắc là mắt lão kém rồi.\n\nMực hãy còn đầy. Lão chỉ ước có một ngày mở nắp nghiên ra, thấy mực đã cạn tự bao giờ mà chẳng ai hay.",
+          "text_en": "This page I leave blank, for the lamps still burning. The lines are already ruled, and I only hope I never have to write on them.\n\nLast night I ruled twelve lines. This morning I counted again, and there were thirteen. My eyes must be failing.\n\nThere is still plenty of ink. I only wish that one day I might lift the lid of the inkstone and find it had long since run dry, without anyone noticing."
+        }
+      ]
+    }
+  ]
+}
