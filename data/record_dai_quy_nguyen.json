@@ -11,7 +11,7 @@
   "lead": "Nghiên mực này cạn từ thuở còn vui, nay lão mài lại.",
   "lead_en": "This inkstone ran dry back when the days were happy. Now I grind the ink again.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
@@ -138,8 +138,8 @@
         },
         {
           "kind": "paragraph",
-          "text": "**[Tên bị nước làm nhòe], Kẻ Quy Nguyên.** Không ai nhớ Người trông coi điều gì. Chỉ biết từ hôm ấy, thế gian thiếu đi một màu.",
-          "text_en": "**[Name blurred by water], the Returned.** No one remembers what this god watched over. We only know that since that day, the world has been missing a color."
+          "text": "**[Tên bị nước làm nhòe], Kẻ Quy Nguyên.** Lão hỏi khắp lượt, chẳng ai nhớ ra. Chỉ biết từ độ Người đi xa, cầu vồng sau mưa thiếu mất một màu.",
+          "text_en": "**[Name blurred by water], the Returned.** I asked everyone in turn, and no one could recall. We only know that since this god went far away, the rainbow after the rain has been missing a color."
         },
         {
           "kind": "paragraph",
