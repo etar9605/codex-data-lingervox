@@ -2,6 +2,7 @@
   "recordId": "record_kieu_nguyet_lam",
   "title": "Kiều Nguyệt Lâm",
   "subtitle": "Nguyệt Mẫu · Lâm Nguyệt Thần",
+  "subtitle_en": "Mother Moon · Moonwood Goddess",
   "category": "factions",
   "typeLabel": "RECORD · GODDESS",
   "aliases": [
@@ -11,8 +12,9 @@
     "Thần Mặt Trăng"
   ],
   "lead": "Nữ thần của mặt trăng và những khu rừng. Cai quản các ánh sáng trong đêm, sự lãng mạn và là vị thần bảo hộ cho những cô gái dưới 27 tuổi.",
+  "lead_en": "Goddess of the moon and the forests. She rules over the lights of the night and romance, and is the patron deity of young women under the age of 27.",
   "summary": "",
-  "revision": 3,
+  "revision": 4,
   "relationships": [
     {
       "name": "Illiadvier",
@@ -43,7 +45,8 @@
         {
           "kind": "image",
           "text": "Nguyệt Thần",
-          "url": "kieu-nguyet-lam"
+          "url": "kieu-nguyet-lam",
+          "caption_en": "Moon Goddess"
         }
       ]
     },
@@ -53,111 +56,133 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Kiều Nguyệt Lâm còn được biết đến như Nguyệt Mẫu hay Lâm Nguyệt Thần, từ năm VH thứ 113 trước Thời Kì Sụp Đổ, cô là một nữ thần vĩ đại được thờ phụng rất phổ biến trên khắp Vainheim. Đền thờ và tín đồ trải dài khắp rìa eo biển phía Nam. Cho đến trước Thời Kì Sụp Đổ, người ta tin rằng Lâm Nguyệt Thần còn bảo hộ cho cả những cô gái dưới hai mươi bảy tuổi và cả sự lãng mạn trên toàn cõi Vainheim.\n\nTrong các tư liệu văn chương, tranh vẽ và điêu khắc, Nguyệt Thần được miêu tả là một cô gái xinh đẹp với mái tóc dài màu lục của cây cối và những khu rừng. Thay vì tôn kính gọi một tiếng Nguyệt Mẫu bởi những điều răn hiền từ, rất nhiều tín đồ lại yêu thương gọi cô bằng danh xưng Lâm Nguyệt Công Chúa. Những cô gái tin rằng trước khi làm lễ trưởng thành, người nào nhận được chúc phúc từ Lâm Nguyệt Công Chúa sẽ có một khuôn mặt xinh đẹp và dáng người cân đối.\n\nBiểu tượng thánh của Nguyệt Thần trong đêm tối thường phát ra ánh sáng mờ như ánh sáng của những con đom đóm bất kể nó có được thanh tẩy qua hay chưa."
+          "text": "Kiều Nguyệt Lâm còn được biết đến như Nguyệt Mẫu hay Lâm Nguyệt Thần, từ năm VH thứ 113 trước Thời Kì Sụp Đổ, cô là một nữ thần vĩ đại được thờ phụng rất phổ biến trên khắp Vainheim. Đền thờ và tín đồ trải dài khắp rìa eo biển phía Nam. Cho đến trước Thời Kì Sụp Đổ, người ta tin rằng Lâm Nguyệt Thần còn bảo hộ cho cả những cô gái dưới hai mươi bảy tuổi và cả sự lãng mạn trên toàn cõi Vainheim.\n\nTrong các tư liệu văn chương, tranh vẽ và điêu khắc, Nguyệt Thần được miêu tả là một cô gái xinh đẹp với mái tóc dài màu lục của cây cối và những khu rừng. Thay vì tôn kính gọi một tiếng Nguyệt Mẫu bởi những điều răn hiền từ, rất nhiều tín đồ lại yêu thương gọi cô bằng danh xưng Lâm Nguyệt Công Chúa. Những cô gái tin rằng trước khi làm lễ trưởng thành, người nào nhận được chúc phúc từ Lâm Nguyệt Công Chúa sẽ có một khuôn mặt xinh đẹp và dáng người cân đối.\n\nBiểu tượng thánh của Nguyệt Thần trong đêm tối thường phát ra ánh sáng mờ như ánh sáng của những con đom đóm bất kể nó có được thanh tẩy qua hay chưa.",
+          "text_en": "Kiều Nguyệt Lâm is also known as Mother Moon or the Moonwood Goddess. From the year VH 113, before the Age of Collapse, she was a great goddess whose worship was widespread throughout Vainheim. Her temples and followers stretched along the shores of the southern strait. Until the Age of Collapse, people believed that the Moonwood Goddess also watched over young women under the age of twenty-seven and over romance in all of Vainheim.\n\nIn literature, paintings and sculpture, the Moon Goddess is depicted as a beautiful young woman with long hair the green of trees and forests. Rather than reverently calling her Mother Moon for her gentle commandments, many followers affectionately call her the Moonwood Princess. Young women believe that whoever receives the Moonwood Princess's blessing before her coming-of-age ceremony will have a beautiful face and a well-proportioned figure.\n\nIn the dark of night, the Moon Goddess's holy symbol often gives off a faint glow like that of fireflies, whether or not it has been consecrated."
         }
       ]
     },
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         },
         {
           "kind": "paragraph",
-          "text": "Di Thần · Kẻ Sống Sót"
+          "text": "Di Thần · Kẻ Sống Sót",
+          "text_en": "Tredvareth"
         }
       ]
     },
     {
       "id": "sec_1791810589826_3be0wp",
       "title": "Cõi thiêng liêng",
+      "title_en": "Sacred Realm",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Các tài liệu thường viết rằng hiện thân của Lâm Nguyệt Thần là những con đom đóm, những khu rừng nơi có nhiều đom đóm tập trung lại chính là nơi cô đang hiện diện. Thực chất, Kiều Nguyệt Lâm cư ngụ tại Vườn Đom Đóm trong một nơi được gọi là Học viện Vainheim. Trung tâm của Vườn Đom Đóm, tại một ngôi nhà gỗ với những cây nấm dạ quang và bộ bàn ghế là những viên đá lớn nhãn nhụi."
+          "text": "Các tài liệu thường viết rằng hiện thân của Lâm Nguyệt Thần là những con đom đóm, những khu rừng nơi có nhiều đom đóm tập trung lại chính là nơi cô đang hiện diện. Thực chất, Kiều Nguyệt Lâm cư ngụ tại Vườn Đom Đóm trong một nơi được gọi là Học viện Vainheim. Trung tâm của Vườn Đom Đóm, tại một ngôi nhà gỗ với những cây nấm dạ quang và bộ bàn ghế là những viên đá lớn nhãn nhụi.",
+          "text_en": "Written sources often say that the Moonwood Goddess manifests as fireflies, and that the forests where many fireflies gather are the places where she is present. In truth, Kiều Nguyệt Lâm dwells in the Firefly Garden, in a place called the Vainheim Academy: at the heart of the garden, in a wooden house with glowing mushrooms and a table and chairs made of large, smooth stones."
         }
       ]
     },
     {
       "id": "sec_1791810609368_z9c5ng",
       "title": "Các mối quan hệ",
+      "title_en": "Relationships",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Đồng minh nổi bật của Kiều Nguyệt Lâm là Illiadvier và Tian Xiao. Hai vị thần này thường giúp đỡ cô trong những trận xung đột với Rate kể từ khi còn là học viên ở Học viện Vainheim. Trong những cuộc xung đột, khi có ai đó hỏi về việc vì sao Tian Xiao và Illiadvier luôn đứng về phía Kiều Nguyệt Lâm, bọn họ thường sẽ nói rằng Nguyệt Thần quá xinh đẹp khiến họ khó có thể nảy sinh sự chán ghét.\n\nKhông phải là kẻ thù, hoặc có lẽ phải, Rate với tính tình kiêu ngạo và hiếu chiến vẫn luôn tạo những rắc rối dù lớn hay nhỏ và vui sướng khi Kiều Nguyệt Lâm buộc phải đi giải quyết những hậu quả của việc đó. Người ta đồn rằng, nếu Kiều Nguyệt Lâm yếu ớt thì có lẽ đã sớm bị Rate giết chết và cô ta sẽ nói rằng đó là một xung đột không đáng kể.\n\nMột kẻ khác không hợp với Kiều Nguyệt Lâm là Tet-enchan bởi những trò nghịch ngợm không biết nặng nhẹ của cậu ta. Chính Tet cũng là kẻ gợi ý cho Kiều Nguyệt Lâm ra khỏi cổng và đi tìm sự giúp đỡ của Tinh Linh Hộ Thần."
+          "text": "Đồng minh nổi bật của Kiều Nguyệt Lâm là Illiadvier và Tian Xiao. Hai vị thần này thường giúp đỡ cô trong những trận xung đột với Rate kể từ khi còn là học viên ở Học viện Vainheim. Trong những cuộc xung đột, khi có ai đó hỏi về việc vì sao Tian Xiao và Illiadvier luôn đứng về phía Kiều Nguyệt Lâm, bọn họ thường sẽ nói rằng Nguyệt Thần quá xinh đẹp khiến họ khó có thể nảy sinh sự chán ghét.\n\nKhông phải là kẻ thù, hoặc có lẽ phải, Rate với tính tình kiêu ngạo và hiếu chiến vẫn luôn tạo những rắc rối dù lớn hay nhỏ và vui sướng khi Kiều Nguyệt Lâm buộc phải đi giải quyết những hậu quả của việc đó. Người ta đồn rằng, nếu Kiều Nguyệt Lâm yếu ớt thì có lẽ đã sớm bị Rate giết chết và cô ta sẽ nói rằng đó là một xung đột không đáng kể.\n\nMột kẻ khác không hợp với Kiều Nguyệt Lâm là Tet-enchan bởi những trò nghịch ngợm không biết nặng nhẹ của cậu ta. Chính Tet cũng là kẻ gợi ý cho Kiều Nguyệt Lâm ra khỏi cổng và đi tìm sự giúp đỡ của Tinh Linh Hộ Thần.",
+          "text_en": "Kiều Nguyệt Lâm's most notable allies are Illiadvier and Tian Xiao. These two gods have often helped her in her clashes with Rate ever since they were students at the Vainheim Academy. When someone asks why Tian Xiao and Illiadvier always take Kiều Nguyệt Lâm's side in these conflicts, they usually answer that the Moon Goddess is too beautiful for them to find it in themselves to dislike her.\n\nNot an enemy, or perhaps one after all, the proud and warlike Rate has always stirred up trouble both great and small, and delights when Kiều Nguyệt Lâm is forced to deal with the aftermath. Rumor has it that if Kiều Nguyệt Lâm were weak, Rate would have killed her long ago and then called it a conflict not worth mentioning.\n\nAnother who does not get along with Kiều Nguyệt Lâm is Tet-enchan, because of his pranks that never know when to stop. It was also Tet who suggested that Kiều Nguyệt Lâm go out through the gate and seek the help of the Spirit Guardian."
         }
       ]
     },
     {
       "id": "sec_1791810627054_uy2b1z",
       "title": "Dị giáo",
+      "title_en": "Heresy",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Một phần nhỏ tín đồ cực đoan của Lâm Nguyệt Thần tin rằng trong đêm tối, toàn bộ ánh sáng họ nhìn thấy đều là phước lành của nữ thần và thường tổ chức các buổi lễ để ca ngợi Nguyệt Mẫu và báng bổ những vị thần ánh sáng khác."
+          "text": "Một phần nhỏ tín đồ cực đoan của Lâm Nguyệt Thần tin rằng trong đêm tối, toàn bộ ánh sáng họ nhìn thấy đều là phước lành của nữ thần và thường tổ chức các buổi lễ để ca ngợi Nguyệt Mẫu và báng bổ những vị thần ánh sáng khác.",
+          "text_en": "A small group of the Moonwood Goddess's extremist followers believe that every light they see in the dark of night is the goddess's blessing, and they often hold ceremonies to praise Mother Moon and blaspheme the other gods of light."
         }
       ]
     },
     {
       "id": "sec_1791810642423_0ap2ip",
       "title": "Niềm tin",
+      "title_en": "Beliefs",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Một vài truyền thuyết cho rằng nếu các cặp đôi trao nhau lời thề khi Nguyệt Mẫu hiện diện bởi đàn đom đóm trong đêm trăng sẽ không có xung đột trong hôn nhân.\n\nNhững viên đá mặt trăng trắng được những tín đồ tin là giọt nước mắt linh thiêng của Lâm Nguyệt Thần.\n\nVới những thợ mỏ, nếu tìm thấy ngọc lục bảo ở một mỏ khoáng không phải chuyên khai thác ngọc lục bảo thì viên đá đó chính là sự chúc phúc của Nguyệt Thần và những viên đá này thường có giá rất cao."
+          "text": "Một vài truyền thuyết cho rằng nếu các cặp đôi trao nhau lời thề khi Nguyệt Mẫu hiện diện bởi đàn đom đóm trong đêm trăng sẽ không có xung đột trong hôn nhân.\n\nNhững viên đá mặt trăng trắng được những tín đồ tin là giọt nước mắt linh thiêng của Lâm Nguyệt Thần.\n\nVới những thợ mỏ, nếu tìm thấy ngọc lục bảo ở một mỏ khoáng không phải chuyên khai thác ngọc lục bảo thì viên đá đó chính là sự chúc phúc của Nguyệt Thần và những viên đá này thường có giá rất cao.",
+          "text_en": "Some legends say that if a couple exchange vows while Mother Moon is present in a swarm of fireflies on a moonlit night, there will be no conflict in their marriage.\n\nWhite moonstones are believed by her followers to be the sacred tears of the Moonwood Goddess.\n\nAmong miners, an emerald found in a mine not dedicated to emeralds is held to be the Moon Goddess's blessing, and such stones usually fetch a very high price."
         }
       ]
     },
     {
       "id": "sec_1791810652617_5hqnps",
       "title": "Thời Đại Thần Thánh",
+      "title_en": "The Divine Age",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Kiều Nguyệt Lâm sinh ra là một tạo tác của Đấng sáng tạo, là một học viên xuất sắc ở học viện Vainheim dưới sự dìu dắt của Người.\n\nMặc dù nổi tiếng với sự dịu dàng đằm thắm, Kiều Nguyệt Lâm vẫn là cái gai trong mắt Rate, người mà sau này trở thành Nữ Thần Chiến Tranh. Bọn họ chỉ đơn giản là không hợp nhau, như cái cách mà trường kiếm và quyền trượng đối đầu."
+          "text": "Kiều Nguyệt Lâm sinh ra là một tạo tác của Đấng sáng tạo, là một học viên xuất sắc ở học viện Vainheim dưới sự dìu dắt của Người.\n\nMặc dù nổi tiếng với sự dịu dàng đằm thắm, Kiều Nguyệt Lâm vẫn là cái gai trong mắt Rate, người mà sau này trở thành Nữ Thần Chiến Tranh. Bọn họ chỉ đơn giản là không hợp nhau, như cái cách mà trường kiếm và quyền trượng đối đầu.",
+          "text_en": "Kiều Nguyệt Lâm was born a creation of the Creator, and was an outstanding student at the Vainheim Academy under the Creator's guidance.\n\nThough renowned for her gentleness and grace, Kiều Nguyệt Lâm was still a thorn in the side of Rate, who would later become the Goddess of War. They simply did not get along, in the way that longsword and scepter stand opposed."
         }
       ]
     },
     {
       "id": "sec_1791810671260_q0lzki",
       "title": "Thời Đại Nhân Loại",
+      "title_en": "The Age of Mankind",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Những học viên đầu tiên cũng là những tạo tác của Đấng Sáng Tạo tốt nghiệp Học viện Vainheim, bọn họ trở thành những vị thần được Đấng Sáng Tạo ủy thác việc trông coi và xây dựng thế giới sau khi những cư dân của thế giới hình thành.\n\nKiều Nguyệt Lâm, người coi sóc và dẫn dắt nhân loại một cách ôn hòa. Hướng dẫn họ trồng hoa màu, soi sáng con đường trong đêm tối cho họ. Và tất nhiên, vẫn tiếp tục bị Nữ Thần Chiến Tranh tìm tới gây chuyện bằng việc nhân loại đấu đá lẫn nhau. Những cuộc chiến giữa các vương quốc nổ ra, lương thực không đủ cho người dân, cây cối bị tàn phá và những người phụ nữ tội nghiệp luôn cầu xin Nguyệt Thần bảo hộ cho họ.\n\nHai nữ thần vẫn không thể hòa thuận cho đến tận lúc Đấng Sáng Tạo đột nhiên biến mất."
+          "text": "Những học viên đầu tiên cũng là những tạo tác của Đấng Sáng Tạo tốt nghiệp Học viện Vainheim, bọn họ trở thành những vị thần được Đấng Sáng Tạo ủy thác việc trông coi và xây dựng thế giới sau khi những cư dân của thế giới hình thành.\n\nKiều Nguyệt Lâm, người coi sóc và dẫn dắt nhân loại một cách ôn hòa. Hướng dẫn họ trồng hoa màu, soi sáng con đường trong đêm tối cho họ. Và tất nhiên, vẫn tiếp tục bị Nữ Thần Chiến Tranh tìm tới gây chuyện bằng việc nhân loại đấu đá lẫn nhau. Những cuộc chiến giữa các vương quốc nổ ra, lương thực không đủ cho người dân, cây cối bị tàn phá và những người phụ nữ tội nghiệp luôn cầu xin Nguyệt Thần bảo hộ cho họ.\n\nHai nữ thần vẫn không thể hòa thuận cho đến tận lúc Đấng Sáng Tạo đột nhiên biến mất.",
+          "text_en": "The first students, who were also creations of the Creator, graduated from the Vainheim Academy and became the gods entrusted by the Creator with watching over and building the world once its inhabitants had come into being.\n\nKiều Nguyệt Lâm watched over and led humankind with a gentle hand. She taught them to grow crops and lit their way through the dark of night. And of course, the Goddess of War still kept coming to make trouble for her by setting humans against one another. Wars broke out between kingdoms, there was not enough food for the people, the trees were laid waste, and the poor women constantly prayed to the Moon Goddess for protection.\n\nThe two goddesses remained unable to live in harmony right up until the Creator suddenly vanished."
         }
       ]
     },
     {
       "id": "sec_1791810682920_fnytl5",
       "title": "Cuộc Chiến Giữa Những Vị Thần",
+      "title_en": "The War Between the Gods",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Dưới sự biến mất của Đấng Sáng Tạo, thế giới dần mất đi phương hướng của nó. Kiều Nguyệt Lâm cùng hơn 200 thần linh khác tìm được Kẻ Ngoại Đạo và khiêu chiến yêu cầu hắn trả tự do cho Người, nhưng bọn họ đã thất bại.\n\nDưới sự vị tha mỉa mai của Kẻ Ngoại Đạo, mười ba người sống sót trong đó có Kiều Nguyệt Lâm."
+          "text": "Dưới sự biến mất của Đấng Sáng Tạo, thế giới dần mất đi phương hướng của nó. Kiều Nguyệt Lâm cùng hơn 200 thần linh khác tìm được Kẻ Ngoại Đạo và khiêu chiến yêu cầu hắn trả tự do cho Người, nhưng bọn họ đã thất bại.\n\nDưới sự vị tha mỉa mai của Kẻ Ngoại Đạo, mười ba người sống sót trong đó có Kiều Nguyệt Lâm.",
+          "text_en": "With the Creator gone, the world gradually lost its direction. Kiều Nguyệt Lâm, together with more than 200 other gods, found the Outsider and challenged him, demanding that he set the Creator free, but they failed.\n\nBy the Outsider's mocking mercy, thirteen survived, Kiều Nguyệt Lâm among them."
         }
       ]
     },
     {
       "id": "sec_1791810695493_80jy8l",
       "title": "Thời Kì Sụp Đổ",
+      "title_en": "The Age of Collapse",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Kiều Nguyệt Lâm không thể tiếp tục nhìn những tín đồ đáng thương chết dần chết mòn bởi sự vĩnh hằng bất biến, cô đã tìm kiếm sự giúp đỡ của Tinh Linh Hộ Thần, vị thần quản lí Hành Lang Tinh Linh bên ngoài vị diện.\n\nMặc dù đã được cảnh báo việc bất cứ ngoại thần nào cũng không được phép tác động có chủ đích đến một thế giới, có nghĩa là sự giúp đỡ của Tinh Linh Hộ Thần có thể sẽ đem đến diệt vong cho những tín đồ nhưng Kiều Nguyệt Lâm vẫn quyết định thực hiện. Sau đó, không ngoài dự đoán những tín đồ cuối cùng của cô đã bị thiêu cháy bởi chính phép thuật mà cô nói rằng nó sẽ cứu rỗi cho họ."
+          "text": "Kiều Nguyệt Lâm không thể tiếp tục nhìn những tín đồ đáng thương chết dần chết mòn bởi sự vĩnh hằng bất biến, cô đã tìm kiếm sự giúp đỡ của Tinh Linh Hộ Thần, vị thần quản lí Hành Lang Tinh Linh bên ngoài vị diện.\n\nMặc dù đã được cảnh báo việc bất cứ ngoại thần nào cũng không được phép tác động có chủ đích đến một thế giới, có nghĩa là sự giúp đỡ của Tinh Linh Hộ Thần có thể sẽ đem đến diệt vong cho những tín đồ nhưng Kiều Nguyệt Lâm vẫn quyết định thực hiện. Sau đó, không ngoài dự đoán những tín đồ cuối cùng của cô đã bị thiêu cháy bởi chính phép thuật mà cô nói rằng nó sẽ cứu rỗi cho họ.",
+          "text_en": "Unable to go on watching her poor followers waste away under an unchanging eternity, Kiều Nguyệt Lâm sought the help of the Spirit Guardian, the god who oversees the Spirit Corridor beyond the plane.\n\nShe had been warned that no god from outside is permitted to deliberately influence a world, which meant that the Spirit Guardian's help could bring destruction upon her followers, but Kiều Nguyệt Lâm still decided to go through with it. Afterward, just as expected, the last of her followers were burned to death by the very magic she had told them would save them."
         }
       ]
     },
     {
       "id": "sec_1791810705025_8ub3ph",
       "title": "Thời Kì Vĩnh Hằng",
+      "title_en": "The Eternal Age",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "[Chương này bỏ trống, chỉ toàn là giấy trắng]"
+          "text": "[Chương này bỏ trống, chỉ toàn là giấy trắng]",
+          "text_en": "[This chapter is left empty, nothing but blank pages]"
         }
       ]
     }

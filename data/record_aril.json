@@ -7,17 +7,20 @@
   "typeLabel": "RECORD · DEITY",
   "aliases": [],
   "lead": "Vị thần của luật lệ và công lý. Cai quản các phiên xét xử và sự ngay thẳng. Bảo hộ cho những \"lawful\".",
+  "lead_en": "God of law and justice. Presides over trials and integrity. Protector of the \"lawful\".",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }

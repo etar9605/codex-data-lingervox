@@ -7,17 +7,20 @@
   "typeLabel": "RECORD · DEITY",
   "aliases": [],
   "lead": "Vị thần của sa mạc và tuyết trắng. Cai quản những vùng đất cằn cỗi, sự im lặng và điêu linh. Bảo hộ cho bán long nhân.",
+  "lead_en": "God of deserts and white snow. Rules over barren lands, silence and desolation. Protector of the half-dragons.",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }

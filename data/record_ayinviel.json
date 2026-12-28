@@ -2,8 +2,10 @@
   "recordId": "record_ayinviel",
   "title": "Ayinviel",
   "subtitle": "Hiền Triết Ảo Ảnh · Á Thần",
+  "subtitle_en": "Sage of Illusions · Hemvareth",
   "category": "characters",
   "categoryName": "Nhân Vật",
+  "categoryName_en": "Characters",
   "typeLabel": "RECORD · DEITY",
   "aliases": [
     "Ngải Nhân",
@@ -15,8 +17,10 @@
     "Bạo Tạc Vương"
   ],
   "lead": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
+  "lead_en": "Known as the servant who dared to betray the Lord of Lies, Ayinviel is a time wizard renowned for the knowledge of one of the foremost sages of the age and for a fighting style as brutal as it is dazzling.",
   "summary": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
-  "revision": 3,
+  "summary_en": "Known as the servant who dared to betray the Lord of Lies, Ayinviel is a time wizard renowned for the knowledge of one of the foremost sages of the age and for a fighting style as brutal as it is dazzling.",
+  "revision": 4,
   "relationships": [
     {
       "targetId": "record_illiasviel",
@@ -51,98 +55,122 @@
         {
           "kind": "image",
           "text": "Ngải nhân Vire",
-          "url": "ayinviel"
+          "url": "ayinviel",
+          "caption_en": "Ngải Nhân Vire"
         }
       ]
     },
     {
       "id": "sec_1791620112854_mn830k",
       "title": "Tên khác",
+      "title_en": "Other Names",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Ayin, Ngải Nhân, Ngải Nhân Vire, Thuật Sĩ Ma Quỷ, Kẻ Phản Bội, Hiền Triết Ảo Ảnh, Kẻ Dị Giáo, Bạo Tạc Vương."
+          "text": "Ayin, Ngải Nhân, Ngải Nhân Vire, Thuật Sĩ Ma Quỷ, Kẻ Phản Bội, Hiền Triết Ảo Ảnh, Kẻ Dị Giáo, Bạo Tạc Vương.",
+          "text_en": "Ayin, Ngải Nhân, Ngải Nhân Vire, the Demon Wizard, the Traitor, the Sage of Illusions, the Heretic, the Blast King."
         }
       ]
     },
     {
       "id": "sec_1791620170805_qag8f6",
       "title": "Thông tin",
+      "title_en": "Information",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Tư liệu về Ayinviel không nhiều, hầu hết là thông tin truyền miệng. Trong văn chương và thơ ca, Ayinviel thường là nguyên mẫu cho hình tượng phản diện âm ngoan tàn bạo điển hình."
+          "text": "Tư liệu về Ayinviel không nhiều, hầu hết là thông tin truyền miệng. Trong văn chương và thơ ca, Ayinviel thường là nguyên mẫu cho hình tượng phản diện âm ngoan tàn bạo điển hình.",
+          "text_en": "Records of Ayinviel are scarce, and most of what is known has been passed down by word of mouth. In literature and poetry, Ayinviel is often the model for the archetypal sinister and brutal villain."
         },
         {
           "kind": "callout",
           "title": "Những thông tin phổ biến nhưng chưa được chứng thực:",
-          "body": "Chủng tộc: Half-Tiefling\nGiới tính: Nam\nTuổi: 400+\nLưu phái: Wizard\nCấp bậc: Á Thần, Kẻ Lãng Du"
+          "title_en": "Widespread but unverified information:",
+          "body": "Chủng tộc: Half-Tiefling\nGiới tính: Nam\nTuổi: 400+\nLưu phái: Wizard\nCấp bậc: Á Thần, Kẻ Lãng Du",
+          "body_en": "Race: Half-Tiefling\nGender: Male\nAge: 400+\nClass: Wizard\nRank: Hemvareth"
         }
       ]
     },
     {
       "id": "sec_1791620229461_5znkgm",
       "title": "Ngoại hình",
+      "title_en": "Appearance",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Thường xuất hiện dưới dạng một nam nhân tóc đen, tròng mắt đỏ như máu, có thể có hoặc không có sừng, trang phục chỉnh tề. Trong tất cả những miêu tả đều nói Ayinviel là một người có ngoại hình đẹp và cuốn hút. Đôi khi là một thiếu niên, đôi khi là một người trưởng thành. Giọng nói trầm thấp và êm ái."
+          "text": "Thường xuất hiện dưới dạng một nam nhân tóc đen, tròng mắt đỏ như máu, có thể có hoặc không có sừng, trang phục chỉnh tề. Trong tất cả những miêu tả đều nói Ayinviel là một người có ngoại hình đẹp và cuốn hút. Đôi khi là một thiếu niên, đôi khi là một người trưởng thành. Giọng nói trầm thấp và êm ái.",
+          "text_en": "He usually appears as a black-haired man with blood-red irises, with or without horns, impeccably dressed. Every description says that Ayinviel is handsome and captivating. Sometimes he is a youth, sometimes a grown man. His voice is low and smooth."
         }
       ]
     },
     {
       "id": "sec_1791620245916_bg51zm",
       "title": "Tính cách",
+      "title_en": "Personality",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Ayinviel hay cười, nụ cười rất đẹp nhưng ý cười không đến mắt. Hầu hết đều khiến người ta cảm thấy đang âm mưu gì đó không tốt lành. Là một người nổi tiếng với sự ngang ngược không nói lý nhưng cũng không phải là không thể giao tiếp được.\n\nTính tình cổ quái và tùy tiện, Ayinviel sẽ làm việc gì mà hắn cảm thấy thú vị, về cơ bản không quan tâm đó là việc tốt hay việc xấu."
+          "text": "Ayinviel hay cười, nụ cười rất đẹp nhưng ý cười không đến mắt. Hầu hết đều khiến người ta cảm thấy đang âm mưu gì đó không tốt lành. Là một người nổi tiếng với sự ngang ngược không nói lý nhưng cũng không phải là không thể giao tiếp được.\n\nTính tình cổ quái và tùy tiện, Ayinviel sẽ làm việc gì mà hắn cảm thấy thú vị, về cơ bản không quan tâm đó là việc tốt hay việc xấu.",
+          "text_en": "Ayinviel smiles often. His smile is beautiful, but it never reaches his eyes, and it usually gives people the feeling that he is plotting something sinister. He is notorious for being overbearing and unreasonable, though not impossible to talk to.\n\nEccentric and capricious, Ayinviel does whatever he finds interesting and basically does not care whether it is good or bad."
         }
       ]
     },
     {
       "id": "sec_vquh5",
       "title": "Các mối quan hệ",
+      "title_en": "Relationships",
       "blocks": [
         {
           "kind": "callout",
           "title": "Illiasviel",
-          "body": "Cô gái mà Ayinviel yêu sâu đậm. Là một trong 12 hiệp sĩ Vụ Nguyệt, danh hiệp sĩ Isode, cô ấy đã bỏ mạng trên chiến trường. Cái chết của Illiasviel là nguyên nhân khiến Ayin đầu quân dưới trướng Chúa Tể Dối Trá trong hàng trăm năm, hy vọng tìm được cách hồi sinh Illiasviel."
+          "title_en": "Illiasviel",
+          "body": "Cô gái mà Ayinviel yêu sâu đậm. Là một trong 12 hiệp sĩ Vụ Nguyệt, danh hiệp sĩ Isode, cô ấy đã bỏ mạng trên chiến trường. Cái chết của Illiasviel là nguyên nhân khiến Ayin đầu quân dưới trướng Chúa Tể Dối Trá trong hàng trăm năm, hy vọng tìm được cách hồi sinh Illiasviel.",
+          "body_en": "The girl Ayinviel loved deeply. One of the 12 Mistmoon Knights, bearing the knightly title Isode, she lost her life on the battlefield. Illiasviel's death is the reason Ayin served under the Lord of Lies for hundreds of years, hoping to find a way to bring her back to life."
         },
         {
           "kind": "callout",
           "title": "Tel-charvia",
-          "body": "Phù Thủy Tro Đỏ Tel-charvia đã cưu mang Ayin khi hắn vừa phản bội Chúa Tể Dối Trá và chạy trốn khỏi cung điện Dối Trá. Một trong số cực kỳ ít những người có thể ảnh hưởng đến hành động của Ayinviel."
+          "title_en": "Tel-charvia",
+          "body": "Phù Thủy Tro Đỏ Tel-charvia đã cưu mang Ayin khi hắn vừa phản bội Chúa Tể Dối Trá và chạy trốn khỏi cung điện Dối Trá. Một trong số cực kỳ ít những người có thể ảnh hưởng đến hành động của Ayinviel.",
+          "body_en": "Tel-charvia, the Red Ash Witch, took Ayin in when he had just betrayed the Lord of Lies and fled the Palace of Lies. She is one of the very few people who can influence Ayinviel's actions."
         },
         {
           "kind": "callout",
           "title": "Chúa Tể Dối Trá",
-          "body": "Thời điểm Ayinviel ôm thi thể của Illiasviel rơi vào tuyệt vọng, vị thần của Sự Thật và Dối Trá đã xuất hiện và rằng nếu Ayin thề trở thành thuộc hạ trung thành với mình thì sẽ giúp hắn hồi sinh Illiasviel."
+          "title_en": "Lord of Lies",
+          "body": "Thời điểm Ayinviel ôm thi thể của Illiasviel rơi vào tuyệt vọng, vị thần của Sự Thật và Dối Trá đã xuất hiện và rằng nếu Ayin thề trở thành thuộc hạ trung thành với mình thì sẽ giúp hắn hồi sinh Illiasviel.",
+          "body_en": "When Ayinviel held Illiasviel's body and sank into despair, the god of Truth and Lies appeared and told Ayin that if he swore to become a loyal servant, the god would help him bring Illiasviel back to life."
         },
         {
           "kind": "callout",
           "title": "12 hiệp sĩ Vụ Nguyệt",
-          "body": "Từ khi hiệp sĩ Isode chết, ghế hiệp sĩ Vụ Nguyệt số 12 bị bỏ trống. Kẻ nào dám cuồng ngôn bình phẩm ác ý về Isode hoặc dám ngồi vào vị trí hiệp sĩ Vụ Nguyệt số 12 này, Ayinviel sẽ giết sạch cả nhà kẻ đó khiến cho trong suốt 135 năm trị vì của vua Amon Đệ Nhị - Amon Zerbrec, danh tiếng Thuật Sĩ Ma Quỷ của Ayinviel là nỗi sợ của rất nhiều người trong và ngoài Zerbrechens."
+          "title_en": "The 12 Mistmoon Knights",
+          "body": "Từ khi hiệp sĩ Isode chết, ghế hiệp sĩ Vụ Nguyệt số 12 bị bỏ trống. Kẻ nào dám cuồng ngôn bình phẩm ác ý về Isode hoặc dám ngồi vào vị trí hiệp sĩ Vụ Nguyệt số 12 này, Ayinviel sẽ giết sạch cả nhà kẻ đó khiến cho trong suốt 135 năm trị vì của vua Amon Đệ Nhị - Amon Zerbrec, danh tiếng Thuật Sĩ Ma Quỷ của Ayinviel là nỗi sợ của rất nhiều người trong và ngoài Zerbrechens.",
+          "body_en": "Since the death of the knight Isode, the 12th seat of the Mistmoon Knights has stood empty. Should anyone dare to speak ill of Isode or to take the 12th seat, Ayinviel would slaughter their entire household. Throughout the 135-year reign of King Amon the Second - Amon Zerbrec - Ayinviel's name as the Demon Wizard was the terror of many people in and beyond Zerbrechens."
         }
       ]
     },
     {
       "id": "sec_1791620365922_zk92ut",
       "title": "Phong cách chiến đấu",
+      "title_en": "Fighting Style",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Ưu nhã tựa như một quý tộc, đặc trưng của một ma pháp sư tầm xa và các phép thuật diện rộng. Việc chạy trốn khỏi Chúa Tể Dối Trá khiến Ayin hình thành thói quen duy trì ít nhất một ảnh phân thân để giao tiếp với người khác.\n\nThông thạo rất nhiều phép thuật của thuật sĩ, thậm chí là cả những phép thuật của lưu phái khác. Là một trong những hiền triết thông thái bậc nhất trong những hiền triết cùng thời đại, Ayinviel thậm chí có thể sáng tạo phép thuật mới bằng những lý thuyết phép thuật phức tạp. Những trận đánh có sự tham gia của Ayinviel thường vô cùng tráng lệ, tất nhiên sức tàn phá cũng cực kỳ khủng bố."
+          "text": "Ưu nhã tựa như một quý tộc, đặc trưng của một ma pháp sư tầm xa và các phép thuật diện rộng. Việc chạy trốn khỏi Chúa Tể Dối Trá khiến Ayin hình thành thói quen duy trì ít nhất một ảnh phân thân để giao tiếp với người khác.\n\nThông thạo rất nhiều phép thuật của thuật sĩ, thậm chí là cả những phép thuật của lưu phái khác. Là một trong những hiền triết thông thái bậc nhất trong những hiền triết cùng thời đại, Ayinviel thậm chí có thể sáng tạo phép thuật mới bằng những lý thuyết phép thuật phức tạp. Những trận đánh có sự tham gia của Ayinviel thường vô cùng tráng lệ, tất nhiên sức tàn phá cũng cực kỳ khủng bố.",
+          "text_en": "As elegant as a nobleman, with the hallmarks of a long-range mage and wide-area spells. Fleeing from the Lord of Lies left Ayin with the habit of maintaining at least one illusory double through which to deal with others.\n\nHe has mastered a great many wizard spells, and even spells belonging to other classes. As one of the wisest sages of his era, Ayinviel can even create new spells from complex magical theory. The battles he takes part in are usually magnificent, and of course their destructive power is terrifying as well."
         }
       ]
     },
     {
       "id": "sec_1791620376763_4p0bmk",
       "title": "Truyền thuyết dân gian",
+      "title_en": "Folk Legend",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Ayinviel là một bán tiefling, có mẹ là con người. Xuất thân này khiến hắn bị người người đuổi đánh khi còn nhỏ yếu. Cha Ayin bị mạo hiểm giả do dân làng thuê giết còn mẹ bị dân làng hỏa thiêu vì tội lỗi sinh hạ đứa con của quỷ. Hắn chật vật sống đến 5 tuổi thì được cưu mang bởi Illiasviel khi đó cũng chỉ là một đứa trẻ mồ côi 10 tuổi.\n\nSau này Illiasviel vì để có thể bảo vệ và nuôi sống Ayin nên khi vừa đủ 18 tuổi liền đầu nhập vào quân đội.\n\nAyin là đứa bé ngoan ngoãn hiền lành, dù bị người dân đuổi đánh cũng không oán hận, vì để Illiasviel không phiền lòng, hết lần này đến lần khác cố gắng chung sống hòa thuận với họ. Nếu không cần thiết liền sẽ không ra ngoài chọc phiền toái. Ayin biết vì hắn mà Illiasviel phải chịu không ít bất công trong quân ngũ, vốn là một cô gái, có thể làm quân nhân đã không dễ dàng, cho nên khi những binh lính khác đến tìm hắn đánh đập nhục mạ hoặc sai bảo hắn, hắn đều không phản kháng, chỉ cầu xin bọn họ che chở cho Isode.\n\nKhi Illiasviel thăng cấp, trở nên có tiếng nói hơn một chút trong quân đội liền gửi Ayin đến một thư viện chạy việc vặt, cô biết trường học bình thường kì thị chủng tộc của Ayin, còn Học Viện Hoàng Gia thì quá đắt đỏ, hơn nữa đám con cháu quý tộc ở đó còn khắc nghiệt hơn, Ayin khó mà đi học đàng hoàng. Cô biết Ayin có thiên phú đọc sách, cũng đặc biệt nhanh nhạy với phép thuật, nếu cứ để cậu vùi mặt vào làm mấy việc linh tinh của dân làng sẽ mất đi tương lai.\n\nAyinviel vừa được tiếp xúc với sách vở và phép thuật liền bộc lộ tài năng kinh người, rất nhanh đã trở thành một thuật sĩ được thủ thư ở thư viện coi trọng.\n\nChiến tranh xảy ra, Illiasviel lúc này đã trở thành Isode, hiệp sĩ Vụ Nguyệt thứ 12 cực kỳ có danh vọng, tất nhiên phải ra chiến trường. Còn Ayinviel là một thanh niên 24 tuổi đẹp trai tao nhã, đưa tay nhấc chân đều tỏa ra khí chất hiền giả khiến người khác nể trọng, dù vậy cũng chỉ là một thuật sĩ cấp 5 mà pháp sư hoàng gia thấp nhất cũng là cấp 7, không thể xin đi cùng Isode.\n\nHai năm sau đó, tin báo Isode chết trận gửi về, Ayinviel sụp đổ, Thuật Sĩ Ma Quỷ - Bạo Tạc Vương ra đời.\n\n[...]"
+          "text": "Ayinviel là một bán tiefling, có mẹ là con người. Xuất thân này khiến hắn bị người người đuổi đánh khi còn nhỏ yếu. Cha Ayin bị mạo hiểm giả do dân làng thuê giết còn mẹ bị dân làng hỏa thiêu vì tội lỗi sinh hạ đứa con của quỷ. Hắn chật vật sống đến 5 tuổi thì được cưu mang bởi Illiasviel khi đó cũng chỉ là một đứa trẻ mồ côi 10 tuổi.\n\nSau này Illiasviel vì để có thể bảo vệ và nuôi sống Ayin nên khi vừa đủ 18 tuổi liền đầu nhập vào quân đội.\n\nAyin là đứa bé ngoan ngoãn hiền lành, dù bị người dân đuổi đánh cũng không oán hận, vì để Illiasviel không phiền lòng, hết lần này đến lần khác cố gắng chung sống hòa thuận với họ. Nếu không cần thiết liền sẽ không ra ngoài chọc phiền toái. Ayin biết vì hắn mà Illiasviel phải chịu không ít bất công trong quân ngũ, vốn là một cô gái, có thể làm quân nhân đã không dễ dàng, cho nên khi những binh lính khác đến tìm hắn đánh đập nhục mạ hoặc sai bảo hắn, hắn đều không phản kháng, chỉ cầu xin bọn họ che chở cho Isode.\n\nKhi Illiasviel thăng cấp, trở nên có tiếng nói hơn một chút trong quân đội liền gửi Ayin đến một thư viện chạy việc vặt, cô biết trường học bình thường kì thị chủng tộc của Ayin, còn Học Viện Hoàng Gia thì quá đắt đỏ, hơn nữa đám con cháu quý tộc ở đó còn khắc nghiệt hơn, Ayin khó mà đi học đàng hoàng. Cô biết Ayin có thiên phú đọc sách, cũng đặc biệt nhanh nhạy với phép thuật, nếu cứ để cậu vùi mặt vào làm mấy việc linh tinh của dân làng sẽ mất đi tương lai.\n\nAyinviel vừa được tiếp xúc với sách vở và phép thuật liền bộc lộ tài năng kinh người, rất nhanh đã trở thành một thuật sĩ được thủ thư ở thư viện coi trọng.\n\nChiến tranh xảy ra, Illiasviel lúc này đã trở thành Isode, hiệp sĩ Vụ Nguyệt thứ 12 cực kỳ có danh vọng, tất nhiên phải ra chiến trường. Còn Ayinviel là một thanh niên 24 tuổi đẹp trai tao nhã, đưa tay nhấc chân đều tỏa ra khí chất hiền giả khiến người khác nể trọng, dù vậy cũng chỉ là một thuật sĩ cấp 5 mà pháp sư hoàng gia thấp nhất cũng là cấp 7, không thể xin đi cùng Isode.\n\nHai năm sau đó, tin báo Isode chết trận gửi về, Ayinviel sụp đổ, Thuật Sĩ Ma Quỷ - Bạo Tạc Vương ra đời.\n\n[...]",
+          "text_en": "Ayinviel is a half-tiefling whose mother was human. Because of this origin, he was chased and beaten by everyone when he was small and weak. Ayin's father was killed by adventurers hired by the villagers, while his mother was burned at the stake by the villagers for the crime of giving birth to a devil's child. He struggled to survive until the age of 5, when he was taken in by Illiasviel, who was then herself only a 10-year-old orphan.\n\nLater, in order to protect and provide for Ayin, Illiasviel joined the army as soon as she turned 18.\n\nAyin was a good and gentle child. Even when the townsfolk chased and beat him, he bore no grudge, and so as not to trouble Illiasviel he tried again and again to live in peace with them. Unless it was necessary, he did not go out and invite trouble. Ayin knew that because of him Illiasviel suffered no small amount of injustice in the army, where it was already hard enough for a girl to be a soldier. So when other soldiers came to beat, insult or order him around, he never fought back, and only begged them to look after Isode.\n\nWhen Illiasviel was promoted and gained a little more say in the army, she sent Ayin to run errands at a library. She knew that ordinary schools discriminated against Ayin's race, while the Royal Academy was far too expensive, and the noble children there were harsher still, so Ayin could hardly study there in peace. She knew that Ayin had a gift for reading and was especially quick with magic, and that if she let him bury himself in odd jobs for the villagers, he would lose his future.\n\nAs soon as Ayinviel came into contact with books and magic, he showed astonishing talent, and very quickly became a wizard held in high regard by the librarian.\n\nWar broke out. By then Illiasviel had become Isode, the highly renowned 12th Mistmoon Knight, and naturally had to go to the battlefield. Ayinviel was a handsome and refined young man of 24 whose every gesture carried the air of a sage and earned him the respect of others. Even so, he was only a 5th-level wizard, while the lowest of the royal mages was 7th level, so he could not ask to go with Isode.\n\nTwo years later, news came that Isode had fallen in battle. Ayinviel broke down, and the Demon Wizard - the Blast King - was born.\n\n[...]"
         }
       ]
     }

@@ -7,17 +7,20 @@
   "typeLabel": "RECORD · DEITY",
   "aliases": [],
   "lead": "Vị thần của trò chơi và trẻ em. Cai quản dòng chảy phép thuật. Bảo hộ cho Cổng Tinh Linh.",
+  "lead_en": "God of games and children. Governs the flow of magic. Protector of the Spirit Gate.",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }

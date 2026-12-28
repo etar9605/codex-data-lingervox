@@ -2,22 +2,26 @@
   "operation": "update",
   "recordId": "record_thien_tieu",
   "title": "Thiên Tiêu",
+  "title_en": "Tian Xiao",
   "subtitle": "",
   "category": "factions",
   "typeLabel": "RECORD · DEITY",
   "aliases": [],
   "lead": "Vị thần của âm nhạc và thơ ca. Cai quản nghệ thuật và thẩm mỹ. Bảo hộ cho các nghệ nhân, sự vui vẻ và tiệc tùng.",
+  "lead_en": "God of music and poetry. Rules over art and beauty. Protector of artists, merriment and revelry.",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }

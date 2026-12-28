@@ -7,17 +7,20 @@
   "typeLabel": "RECORD · DEITY",
   "aliases": [],
   "lead": "Vị thần của đất đai và nông nghiệp. Cai quản những cánh đồng và động vật. Bảo hộ cho những người \"không phải là quý tộc\".",
+  "lead_en": "God of the earth and agriculture. Rules over fields and animals. Protector of those who are \"not nobility\".",
   "summary": "",
-  "revision": 2,
+  "revision": 3,
   "relationships": [],
   "sections": [
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
+      "title_en": "Rank",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Cổ Thần · Kẻ Sơ Khai"
+          "text": "Cổ Thần · Kẻ Sơ Khai",
+          "text_en": "Eldvareth"
         }
       ]
     }
