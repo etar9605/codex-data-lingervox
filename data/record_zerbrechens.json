@@ -12,7 +12,7 @@
   "lead": "Một đất nước nhỏ dựa vào phong thổ tươi đẹp cùng tôn giáo phát triển mà tự xưng Vương quốc thánh Zerbrechens.",
   "lead_en": "A small country that, on the strength of its beautiful land and flourishing religion, styles itself the Holy Kingdom of Zerbrechens.",
   "summary": "",
-  "revision": 5,
+  "revision": 6,
   "relationships": [],
   "sections": [
     {
@@ -47,42 +47,42 @@
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Varkadu",
               "Rate",
               "Chiến thần",
               "Chiến tranh, Xung đột",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Zefanu",
               "Wind Tiania",
               "Phong Thần",
               "Gió, Rượu",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Sagelira",
               "Illiadvier",
               "Thần Tình Yêu",
               "Cung tiễn, Tình Yêu",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Nivharu",
               "Apepclion",
               "Băng Thần",
               "Sa mạc, Băng tuyết",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Ferdoru",
               "Dorak Agiri",
               "Thần Rèn",
               "Lò rèn, Kim loại",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Cantiru",
               "Thiên Tiêu",
               "Thần Nghệ Thuật",
               "Nghệ thuật, Văn học",
@@ -96,35 +96,35 @@
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Falmiru",
               "Yi Ling",
               "[[record_lord_of_lies|Chúa tể Dối Trá]]",
               "Dối trá, Sự thật",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Nomthara",
               "Aril",
               "Thần Chết",
               "Luật lệ, Cái chết",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Ludiri",
               "Tet-enchan",
               "Thần Trò chơi",
               "Trò chơi, Trẻ em",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Nerisalu",
               "Lynx-ru",
               "Thủy Thần",
               "Nước",
               "Kẻ Sơ Khai"
             ],
             [
-              "",
+              "Humadru",
               "Zal",
               "Thổ Thần",
               "Đất, Nông nghiệp",
@@ -161,42 +161,42 @@
               "Eldvareth"
             ],
             [
-              "",
+              "Varkadu",
               "Rate",
               "Goddess of War",
               "War, Conflict",
               "Eldvareth"
             ],
             [
-              "",
+              "Zefanu",
               "Wind Tiania",
               "Wind Goddess",
               "Wind, Wine",
               "Eldvareth"
             ],
             [
-              "",
+              "Sagelira",
               "Illiadvier",
               "God of Love",
               "Archery, Love",
               "Eldvareth"
             ],
             [
-              "",
+              "Nivharu",
               "Apepclion",
               "Ice God",
               "Desert, Ice and Snow",
               "Eldvareth"
             ],
             [
-              "",
+              "Ferdoru",
               "Dorak Agiri",
               "Forge God",
               "Forge, Metal",
               "Eldvareth"
             ],
             [
-              "",
+              "Cantiru",
               "Tian Xiao",
               "God of the Arts",
               "Art, Literature",
@@ -210,35 +210,35 @@
               "Eldvareth"
             ],
             [
-              "",
+              "Falmiru",
               "Yi Ling",
               "[[record_lord_of_lies|Lord of Lies]]",
               "Lies, Truth",
               "Eldvareth"
             ],
             [
-              "",
+              "Nomthara",
               "Aril",
               "God of Death",
               "Law, Death",
               "Eldvareth"
             ],
             [
-              "",
+              "Ludiri",
               "Tet-enchan",
               "God of Games",
               "Games, Children",
               "Eldvareth"
             ],
             [
-              "",
+              "Nerisalu",
               "Lynx-ru",
               "Water Goddess",
               "Water",
               "Eldvareth"
             ],
             [
-              "",
+              "Humadru",
               "Zal",
               "Earth God",
               "Earth, Agriculture",
