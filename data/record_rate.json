@@ -5,13 +5,36 @@
   "subtitle": "",
   "category": "factions",
   "typeLabel": "RECORD · GODDESS",
-  "aliases": [],
+  "aliases": [
+    "Vilate",
+    "Suruu",
+    "Nhã Duy An",
+    "Chiến Thần",
+    "Ngạo Sư"
+  ],
   "lead": "Nữ thần chiến tranh được biết đến rằng đã xuất hiện từ thời kì thế giới sơ khai cùng với các vị đại thần khác. Nổi tiếng với việc không mặc giáp nặng khi chiến đấu và sử dụng cùng lúc hai thanh kiếm dài cùng một thanh trọng kiếm.",
   "lead_en": "The goddess of war, said to have existed since the dawn of the world alongside the other great gods. She is famed for fighting without heavy armor, wielding two longswords and a greatsword all at once.",
   "summary": "",
-  "revision": 3,
-  "relationships": [],
+  "revision": 4,
+  "relationships": [
+    {
+      "name": "Kiều Nguyệt Lâm",
+      "relation": "???",
+      "detail": ""
+    }
+  ],
   "sections": [
+    {
+      "id": "gioi_thieu",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Trong tranh vẽ và tượng đá, Rate luôn là một người phụ nữ tóc đỏ như lửa bắt vào gió, đôi mắt sắc và sáng, nhìn ai cũng như đang hỏi: ngươi có dám không? Cô đứng thẳng, cằm hơi hất lên, vai trần không giáp. Người thợ tạc tượng nào cũng than rằng khó nhất không phải ba thanh kiếm, mà là nét kiêu ngạo nơi khóe môi. Tạc nhẹ tay thì không giống, tạc mạnh tay thì tượng nứt.\n\nNgười đời gọi cô là Chiến Thần, là Ngạo Sư. Cô bảo hộ những người bước vào trận chiến, và cả những người bước ra khỏi đó mà không biết phải sống tiếp ra sao.\n\nBiểu tượng thánh của cô là một thanh trọng kiếm cắm xuống đất. Lính mới hỏi vì sao không phải là một thanh kiếm giơ cao. Lính già chỉ cười, không đáp.",
+          "text_en": "In paintings and in stone, Rate is always a woman with hair as red as fire catching the wind, her eyes keen and bright, looking at everyone as if to ask: do you dare? She stands straight, chin slightly raised, shoulders bare of armor. Every sculptor complains that the hardest part is not the three swords but the pride at the corner of her lips. Carve it too lightly and it is not her; carve it too hard and the statue cracks.\n\nPeople call her the War God, and Ngạo Sư. She protects those who walk into battle, and also those who walk out of it not knowing how to go on living.\n\nHer holy symbol is a greatsword planted in the ground. New soldiers ask why it is not a sword raised high. Old soldiers only smile and give no answer."
+        }
+      ]
+    },
     {
       "id": "cap_bac",
       "title": "Cấp bậc",
@@ -21,6 +44,153 @@
           "kind": "paragraph",
           "text": "Cổ Thần · Kẻ Sơ Khai",
           "text_en": "Eldvareth"
+        }
+      ]
+    },
+    {
+      "id": "coi_thieng_lieng",
+      "title": "Cõi thiêng liêng",
+      "title_en": "Sacred Realm",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Không tấm bản đồ nào ghi nơi Rate ở. Kinh sách tả đó là một chiến trường rực lửa, gươm giáo dựng san sát như rừng. Nhưng có một người lính từng suýt chết kể lại rằng ông đã đi lạc tới đó, và chỉ thấy một cánh đồng hoa rất rộng, gió thổi qua, dưới mỗi khóm hoa có một thanh kiếm gỉ.\n\nKhông ai tin ông. Ông cũng không cãi.",
+          "text_en": "No map marks the place where Rate dwells. The scriptures describe a blazing battlefield, with swords and spears standing as thick as a forest. But a soldier who once came close to death told of losing his way and wandering into it, and of seeing only a vast field of flowers with the wind passing over it, and beneath each cluster of flowers, a rusted sword.\n\nNo one believed him. He did not argue."
+        }
+      ]
+    },
+    {
+      "id": "cac_moi_quan_he",
+      "title": "Các mối quan hệ",
+      "title_en": "Relationships",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ai cũng biết Rate và Kiều Nguyệt Lâm không đội trời chung. Kỳ lạ là không một trang kinh nào dạy tín đồ phải ghét Nguyệt Thần.\n\nDorak Agiri là người duy nhất dám mắng cô, thường là vì cô lại mang về một thanh kiếm mẻ. Ông mắng xong thì rèn lại, năm nào cũng thế.\n\nIlliadvier và Thiên Tiêu luôn đứng về phía Nguyệt Thần. Rate chưa từng trách họ. Có lần cô chỉ nói: “Tốt. Cứ đứng yên ở đó.”",
+          "text_en": "Everyone knows that Rate and Kiều Nguyệt Lâm cannot live under the same sky. The strange thing is that not one page of scripture teaches her followers to hate the Moon Goddess.\n\nDorak Agiri is the only one who dares to scold her, usually because she has brought back yet another chipped sword. Once he is done scolding, he reforges it. It is the same every year.\n\nIlliadvier and Tian Xiao always take the Moon Goddess's side. Rate has never blamed them. Once, all she said was: “Good. Stay right there.”"
+        }
+      ]
+    },
+    {
+      "id": "tin_do",
+      "title": "Tín đồ",
+      "title_en": "Followers",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Rate không răn dạy. Những lời hoa mỹ trong kinh sách đều do nhân loại viết, còn cô chỉ khiến mọi chuyện xảy ra.\n\nMột số ít tu sĩ của cô ở lại giữ đền. Phần lớn sống ngoài chiến trường, và truyền thuyết về họ còn nhiều hơn về nữ thần của họ. Người ta gọi họ là những kẻ si tình, những kẻ cuồng nhiệt, và trong truyện kể trước giờ ngủ, họ thường là người xấu. Hiếm ai kể rằng khi trận đánh tan, họ là những người về sau cùng, trên lưng cõng người còn thở của cả hai phe.",
+          "text_en": "Rate does not preach. The ornate words in the scriptures were all written by humankind; she simply makes things happen.\n\nA small number of her clergy stay behind to tend the temples. Most of them live on the battlefield, and there are even more legends about them than about their goddess. People call them lovesick, call them zealots, and in bedtime stories they are usually the villains. Few ever mention that when the fighting is over they are the last to leave, carrying on their backs those of both sides who are still breathing."
+        }
+      ]
+    },
+    {
+      "id": "loi_truyen",
+      "title": "Lời truyền",
+      "title_en": "Sayings",
+      "blocks": [
+        {
+          "kind": "quote",
+          "text": "“Gặp đối thủ mạnh, chỉ cần ngươi có gan khiêu chiến là đã đủ để ta công nhận ngươi.”",
+          "text_en": "“When you meet a strong opponent, having the nerve to challenge them is enough for me to acknowledge you.”"
+        },
+        {
+          "kind": "quote",
+          "text": "“Có thể liều nhưng không thể ngu, không bỏ chạy thì bỏ mạng.”",
+          "text_en": "“You may be reckless, but you may not be stupid. If you will not run, you will die.”"
+        },
+        {
+          "kind": "quote",
+          "text": "“Nhân loại sẽ trì trệ nếu như không có chiến tranh.”",
+          "text_en": "“Without war, humankind would stagnate.”"
+        },
+        {
+          "kind": "quote",
+          "text": "“Nhân danh Rate, khiêu chiến giới hạn của ngươi!”",
+          "text_en": "“In the name of Rate, challenge your limits!”"
+        }
+      ]
+    },
+    {
+      "id": "di_giao",
+      "title": "Dị giáo",
+      "title_en": "Heresy",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Có một nhóm người tin rằng làm tổn thương kẻ hầu cận của Nguyệt Thần là lễ vật đẹp lòng Rate nhất. Họ mài những thanh kiếm được ban phúc và đi săn trong đêm trăng.\n\nTrong sổ của tòa thánh có một ghi chép ngắn: thanh kiếm nào từng vung lên vì lý do ấy, sáng hôm sau đều cùn.",
+          "text_en": "There are those who believe that harming the Moon Goddess's attendants is the offering that pleases Rate most. They whet blessed swords and go hunting on moonlit nights.\n\nThe records of the holy see contain a brief note: every sword ever raised for that reason was blunt by the following morning."
+        }
+      ]
+    },
+    {
+      "id": "niem_tin",
+      "title": "Niềm tin",
+      "title_en": "Beliefs",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Hoa mọc trên chiến trường cũ là nơi Rate từng cắm kiếm, không ai được hái.\n\nNgười lính trước giờ xuất trận buộc một sợi vải đỏ vào cổ tay. Trở về được thì tháo ra, buộc lên cành cây trước nhà.\n\nTrẻ con sinh vào ngày im tiếng gươm được cho là đứa trẻ cô nhường đường.",
+          "text_en": "Flowers growing on an old battlefield mark where Rate once planted her sword, and no one may pick them.\n\nBefore going into battle, soldiers tie a strip of red cloth around their wrist. If they make it back, they take it off and tie it to a branch in front of their home.\n\nA child born on a day when no swords ring out is said to be a child for whom she stepped aside."
+        }
+      ]
+    },
+    {
+      "id": "thoi_dai_than_thanh",
+      "title": "Thời Đại Thần Thánh",
+      "title_en": "The Divine Age",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Đấng Sáng Tạo tạo ra Rate lúc bình minh, và nghe nói cô mở mắt trước khi Người kịp làm xong.\n\nỞ Học viện Vainheim, cô là học viên bị phạt nhiều nhất, và cũng là người chưa bao giờ xin tha. Cô thách đấu với gió, với thác nước, với chính cái bóng của mình. Thua thì cười, hôm sau lại tới.\n\nChữ cô xấu nhất lớp. Đấng Sáng Tạo từng bắt cô chép phạt một trăm lần, chép xong chữ vẫn xấu y như cũ. Người nhìn trang giấy rất lâu, rồi bật cười.\n\nCó một người cô ngày nào cũng tìm tới để cãi nhau. Nếu hôm nào người ấy ốm, cô ngồi ngoài hiên lớp học mài kiếm từ sáng tới tối, và không ai dám đi ngang qua làm ồn.",
+          "text_en": "The Creator made Rate at daybreak, and it is said that she opened her eyes before the work was finished.\n\nAt the Vainheim Academy she was the student most often punished, and the one who never once asked to be let off. She challenged the wind, the waterfall, her own shadow. When she lost she laughed, and the next day she was back again.\n\nHer handwriting was the worst in the class. The Creator once made her copy out lines a hundred times, and by the end it was exactly as bad as before. The Creator looked at the page for a long while, then burst out laughing.\n\nThere was one person she sought out every single day to quarrel with. Whenever that person fell ill, she sat on the classroom veranda whetting her sword from morning till night, and no one dared walk past and make a noise."
+        }
+      ]
+    },
+    {
+      "id": "thoi_dai_nhan_loai",
+      "title": "Thời Đại Nhân Loại",
+      "title_en": "The Age of Mankind",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Khi các vị thần dạy nhân loại gieo trồng, ca hát, dựng nhà, Rate đứng nhìn từ xa. Rồi cô hỏi: “Còn khi có kẻ đến lấy mất, họ sẽ làm gì?” Không ai trả lời, nên cô tự mình đi dạy.\n\nCô đi tới đâu, gươm rút khỏi vỏ tới đó. Những bức tường thành mọc lên vì từng có thành bị phá. Những vị vua tốt được chọn vì từng có vua tồi bị lật. Người ta nguyền rủa tên cô trong đêm, rồi sáng ra lại dựng nhà bằng những thứ học được từ hôm qua.\n\nCô nghe hết những lời nguyền rủa ấy. Cô chưa từng thanh minh, cũng chưa từng nói rằng mình đúng.\n\nĐêm nào cũng có một vầng trăng đi sau lưng cô, băng bó những gì cô để lại. Cô không quay đầu, nhưng bước chân chậm lại.",
+          "text_en": "While the gods taught humankind to sow, to sing, to build houses, Rate stood watching from a distance. Then she asked: “And when someone comes to take it all away, what will they do?” No one answered, so she went to teach them herself.\n\nWherever she went, swords left their scabbards. City walls rose because cities had once been broken. Good kings were chosen because bad kings had once been overthrown. People cursed her name in the night, and in the morning they rebuilt their homes with what they had learned the day before.\n\nShe heard every one of those curses. She never defended herself, nor did she ever say that she was right.\n\nEvery night a moon followed behind her, binding up what she had left in her wake. She did not turn her head, but her footsteps slowed."
+        }
+      ]
+    },
+    {
+      "id": "cuoc_chien",
+      "title": "Cuộc Chiến Giữa Những Vị Thần",
+      "title_en": "The War Between the Gods",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Đấng Sáng Tạo đi rồi, mùa hoa năm ấy nở muộn.\n\nCác vị thần tìm Người qua bao nhiêu mùa mưa, cho tới khi dấu chân của Kẻ Ngoại Đạo hiện ra ở cuối trời. Hơn hai trăm vị thần lặng im, và trong lặng im ấy, họ cùng nhìn về phía Rate.\n\nĐêm trước ngày đi, cô cắm trọng kiếm xuống giữa vòng lửa.\n\n*“Ta đã đi hết mọi con đường trong đầu mình, và hầu như con đường nào cũng tắt trước bình minh. Ai còn một mái nhà để nhớ, hãy về với nó. Ai đi cùng ta, xin đừng đi vì tin ta sẽ thắng.”*\n\nGió thổi qua, không ai đứng dậy. Tet-enchan tung một con xúc xắc lên trời, cược rằng họ sẽ trở về. Thiên Tiêu so lại dây đàn, hát một khúc tiễn quân, và để trống câu cuối, hẹn ngày về sẽ hát nốt. Có người khoác lên vai Rate một tấm áo choàng đỏ. Cô không mặc giáp, nhưng đêm ấy cô không từ chối.\n\nRồi họ đi, như một dòng sông đi về phía biển.\n\nTrận chiến dài hơn đời của những cánh rừng. Có một vùng biển nghe tiếng gươm mà lùi xa mãi, bỏ lại cánh đồng muối trắng, nơi những con thuyền vẫn nằm chờ thủy triều. Có một đêm, thanh kiếm dài của Rate gãy đôi, mũi kiếm bay ngang trời, sáng đến mức trẻ con dưới trần chắp tay ước nguyện. Mỗi khi một vị thần ngã xuống, cô xé một mảnh áo choàng đắp lên mắt họ. Áo cứ ngắn dần, ngắn dần, cho tới khi vai cô lại trần như thuở đầu.\n\nVà suốt mấy trăm mùa hoa không nở, ở nơi Nguyệt Thần đứng, ánh trăng chưa một lần vấy máu.\n\nNgày cuối cùng, tuyết rơi, hoặc là tro. Rate tựa vào trọng kiếm mà đứng lên, bước thêm một bước. Kẻ Ngoại Đạo nhìn cô rất lâu, rồi quay lưng, như người ta khép lại một cánh cửa.\n\nCô trở về. Con đường lúc đi chật tiếng cười, lúc về chỉ nghe tiếng gió.\n\nNgười đời chép rằng Nữ Thần Chiến Tranh đã thua, và họ chép không sai. Chỉ là từ đó, Thiên Tiêu không bao giờ hát lại khúc ca ấy. Còn con xúc xắc tung lên đêm nọ, chưa ai thấy nó rơi xuống.",
+          "text_en": "The Creator was gone, and the season of flowers came late that year.\n\nThe gods searched through season after season of rain, until the Outsider's footprints appeared at the far end of the sky. More than two hundred gods fell silent, and in that silence they all turned to look at Rate.\n\nOn the night before they set out, she planted her greatsword in the middle of the ring of fire.\n\n*“I have walked every road in my mind, and nearly all of them go dark before dawn. If you still have a home to remember, go back to it. If you come with me, do not come because you believe I will win.”*\n\nThe wind passed through, and no one rose to leave. Tet-enchan tossed a die into the sky, wagering that they would come back. Tian Xiao tuned his strings and sang them a marching song, leaving the last line empty, promising to finish it on the day of their return. Someone laid a red cloak across Rate's shoulders. She wore no armor, but that night she did not refuse it.\n\nThen they went, as a river goes toward the sea.\n\nThe war outlasted the lives of forests. There was a sea that heard the clash of swords and drew back, farther and farther, leaving a white field of salt where the boats still lie waiting for the tide. There was a night when one of Rate's longswords snapped in two and its point flew across the sky, so bright that the children below pressed their hands together and made a wish. Each time a god fell, she tore a strip from the cloak and laid it over their eyes. The cloak grew shorter, and shorter still, until her shoulders were as bare as they had been at the start.\n\nAnd through all those hundreds of seasons in which no flower bloomed, where the Moon Goddess stood, the moonlight was never once stained with blood.\n\nOn the last day snow was falling, or perhaps it was ash. Rate leaned on her greatsword, rose to her feet, and took one more step. The Outsider looked at her for a long time, then turned his back, the way one closes a door.\n\nShe came home. The road had been crowded with laughter when they left; on the way back there was only the wind.\n\nPeople wrote that the Goddess of War had lost, and they did not write wrongly. Only, since then, Tian Xiao has never sung that song again. And as for the die tossed up that night, no one has yet seen it fall."
+        }
+      ]
+    },
+    {
+      "id": "thoi_ki_sup_do",
+      "title": "Thời Kì Sụp Đổ",
+      "title_en": "The Age of Collapse",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Sau cuộc chiến, nhân loại bỗng thôi đánh nhau. Gươm hoen gỉ trong vỏ, trống trận thành chỗ cho chim làm tổ. Người ta gọi đó là hòa bình, và cảm tạ mọi vị thần.\n\nHọ không biết Rate chỉ còn đủ sức cho một trận đánh.\n\nCứ mười năm, Kẻ Ngoại Đạo lại đến lấy đi một thứ: một dãy núi, một dòng sông, tiếng hát của một thành phố. Và cứ mười năm, ở nơi hắn sắp đến, có một người phụ nữ đã đứng chờ từ trước. Cô chưa thắng lần nào. Cô khắc lên chuôi kiếm một vạch, rồi đi tới nơi kế tiếp.\n\nThế giới nhỏ dần, vạch khắc dày thêm. Tu sĩ của cô không còn trận nào để đánh, bèn học cách đào huyệt, dựng nhà, bế trẻ nhỏ qua những cây cầu sắp gãy. Đời sau quên mất điều này, chỉ nhớ họ từng cầm gươm.\n\nLần cuối cùng, cô không nhấc nổi trọng kiếm nữa. Cô cắm nó xuống đất và ngồi tựa lưng vào nó, như tựa vào vai một người bạn cũ. Nghe nói nơi ấy, qua một đêm, hoa mọc kín.\n\nRồi Học Viện rời khỏi dòng thời gian. Trên Bức Tường, phía ngoài, có một vết kiếm rất sâu. Chỉ một nhát. Không ai biết người chém đã muốn phá vào, hay đã dừng tay lại.",
+          "text_en": "After the war, humankind suddenly stopped fighting. Swords rusted in their scabbards, and birds nested in the war drums. People called it peace, and gave thanks to all the gods.\n\nThey did not know that Rate had only enough strength left for a single battle.\n\nEvery ten years the Outsider returned to take something away: a mountain range, a river, the singing of a city. And every ten years, in the place where he was about to appear, a woman already stood waiting. She never once won. She carved a notch into the hilt of her sword and went on to the next place.\n\nThe world grew smaller, and the notches grew more crowded. Her clergy, with no battles left to fight, learned to dig graves, to build houses, to carry small children across bridges about to give way. Later generations forgot this, and remembered only that they had once borne swords.\n\nThe last time, she could no longer lift the greatsword. She planted it in the ground and sat with her back against it, as one leans on the shoulder of an old friend. They say that in a single night, that place was covered in flowers.\n\nThen the Academy left the flow of time. On the outer face of the Wall there is a sword mark, very deep. Just one stroke. No one knows whether the one who struck it had meant to break in, or had stayed their hand."
+        }
+      ]
+    },
+    {
+      "id": "thoi_ki_vinh_hang",
+      "title": "Thời Kì Vĩnh Hằng",
+      "title_en": "The Eternal Age",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "[Chương này bỏ trống, chỉ toàn là giấy trắng]",
+          "text_en": "[This chapter is left empty, nothing but blank pages]"
         }
       ]
     }
