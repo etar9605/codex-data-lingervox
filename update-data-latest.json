@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.69_1798481066365",
-  "toVersion": "2.1.69",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.69",
+  "packageId": "wu_github_v2.1.70_1798481955574",
+  "toVersion": "2.1.70",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.70",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-28T18:04:26.365Z",
+  "createdAt": "2026-12-28T18:19:15.574Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -4978,7 +4978,7 @@
       ],
       "lead": "Xứ sở đào tạo ra thần linh lại trở thành vùng đất ngay cả thần linh cũng không thể bảo hộ được.",
       "summary": "",
-      "revision": 4,
+      "revision": 5,
       "relationships": [],
       "themes": {
         "secondary": [
@@ -5022,7 +5022,7 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Trong bảy ngàn sinh linh ấy, có mười hai (?) người được chính tay Đấng Sáng Tạo dìu dắt. Ngày tốt nghiệp, họ bước ra khỏi cổng trường và trở thành những vị thần đầu tiên, trông coi thế giới mà Người yêu quý.\n\nNgười chép sử ghi con số mười hai, dừng bút, rồi thêm vào bên cạnh một dấu hỏi. Ông không nhớ vì sao mình làm vậy, chỉ thấy nếu không thêm thì lòng cứ áy náy.\n\nNhân loại lớn lên chậm rãi, như cây lớn trong vườn có người chăm. Chín chủng tộc học tiếng nói của nhau, đổi cho nhau hạt giống và câu hát. Thần linh ngồi cùng bàn với người phàm, và có những đứa trẻ lớn lên mà không biết người hàng xóm hay kể chuyện cho mình nghe vốn là một vị thần.\n\nĐó là quãng ngày êm đềm nhất. Không ai ghi chép lại nhiều, vì khi hạnh phúc, người ta thường quên cầm bút."
+              "text": "Trong bảy ngàn sinh linh ấy, có mười hai (?) người được chính tay Đấng Sáng Tạo dìu dắt. Ngày tốt nghiệp, họ bước ra khỏi cổng trường và trở thành những vị thần đầu tiên, trông coi thế giới mà Người yêu quý.\n\nNgười chép sử ghi con số mười hai, dừng bút, rồi thêm vào bên cạnh một dấu hỏi. Ông không nhớ vì sao mình làm vậy, chỉ thấy nếu không thêm thì lòng cứ áy náy.\n\nNhân loại lớn lên chậm rãi, như cây lớn trong vườn có người chăm. Chín chủng tộc học tiếng nói của nhau, đổi cho nhau hạt giống và câu hát. Thần linh ngồi cùng bàn với người phàm, và có những đứa trẻ lớn lên mà không biết người hàng xóm hay kể chuyện cho mình nghe vốn là một vị thần.\n\nĐó là quãng ngày êm đềm nhất. Không ai ghi chép lại nhiều, vì khi hạnh phúc, người ta thường quên mất nghiên mực đã cạn."
             }
           ]
         },
