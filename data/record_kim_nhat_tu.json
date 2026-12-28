@@ -8,7 +8,18 @@
   "aliases": [],
   "lead": "Nữ thần trí tuệ và thư viện. Cai quản tri thức và sự thông thái. Bảo hộ cho các hiền giả.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Kẻ Sơ Khai"
+        }
+      ]
+    }
+  ]
 }

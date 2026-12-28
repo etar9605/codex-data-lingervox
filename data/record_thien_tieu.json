@@ -8,7 +8,18 @@
   "aliases": [],
   "lead": "Vị thần của âm nhạc và thơ ca. Cai quản nghệ thuật và thẩm mỹ. Bảo hộ cho các nghệ nhân, sự vui vẻ và tiệc tùng.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Kẻ Sơ Khai"
+        }
+      ]
+    }
+  ]
 }

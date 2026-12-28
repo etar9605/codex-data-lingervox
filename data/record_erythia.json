@@ -8,9 +8,19 @@
   "aliases": [],
   "lead": "Nữ thần Erythia - Kẻ kế thừa ác ma - là con gái của thần tình yêu Illiadvier, được biết đến như vị tân thần không có người thờ phụng.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Tân Thần · Kẻ Đoạt Ngôi"
+        }
+      ]
+    },
     {
       "id": "sec_1797361124886_br3n45",
       "title": "Mô tả",

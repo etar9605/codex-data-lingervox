@@ -8,7 +8,18 @@
   "aliases": [],
   "lead": "Nữ thần chiến tranh được biết đến rằng đã xuất hiện từ thời kì thế giới sơ khai cùng với các vị đại thần khác. Nổi tiếng với việc không mặc giáp nặng khi chiến đấu và sử dụng cùng lúc hai thanh kiếm dài cùng một thanh trọng kiếm.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Kẻ Sơ Khai"
+        }
+      ]
+    }
+  ]
 }

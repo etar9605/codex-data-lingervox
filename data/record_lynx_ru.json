@@ -8,7 +8,18 @@
   "aliases": [],
   "lead": "Nữ thần của nước và những dòng sông. Cai quản sức khỏe và bệnh tật. Bảo hộ cho những y dược sư.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Kẻ Sơ Khai"
+        }
+      ]
+    }
+  ]
 }

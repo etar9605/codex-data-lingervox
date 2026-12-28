@@ -8,7 +8,18 @@
   "aliases": [],
   "lead": "Vị thần của cung tiễn và tình yêu. Cai quản những tầng mây, đồng cỏ và mùa màng. Bảo hộ cho các elf và half elf.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "cap_bac",
+      "title": "Cấp bậc",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Cổ Thần · Kẻ Sơ Khai"
+        }
+      ]
+    }
+  ]
 }
