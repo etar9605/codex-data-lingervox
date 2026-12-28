@@ -12,7 +12,7 @@
   "lead": "Các vũ công dòng kiếm tự hào về khả năng chiến đấu của họ hơn hầu hết các vũ công khác, xoay người lao tới bằng cơ thể cũng như lưỡi kiếm và đem đến một vũ điệu chết chóc.",
   "lead_en": "Sword-style dancers take greater pride in their combat skills than most other dancers; they spin and charge forward using both their bodies and their swords, performing a deadly dance.",
   "summary": "",
-  "revision": 5,
+  "revision": 6,
   "relationships": [
     {
       "targetId": "record_dancer",
@@ -52,8 +52,8 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Bạn học được cách sử dụng mọi loại kiếm, kể cả loại nặng nhất. Với sự khéo léo và phong cách của mình, miễn là bạn có strength ability score từ 10 trở lên. Mọi Kiếm Khí đều được coi như finesse weapons khi bạn sử dụng chúng. Ngoài ra, mọi vũ khí Two-Handed cận chiến đều có thể được sử dụng bằng một tay, miễn là tay kia bạn không cầm bất kỳ vũ khí Two-Handed nào khác.",
-          "text_en": "You learn how to wield any type of sword, even the heaviest ones. Through your dexterity and style, as long as your Strength ability score is 10 or higher, all Sword Arts are treated as finesse weapons when you use them. Additionally, any two-handed melee weapon can be wielded in one hand, provided your other hand isn't holding another two-handed weapon."
+          "text": "Bạn học được cách sử dụng mọi loại kiếm, kể cả loại nặng nhất. Với sự khéo léo và phong cách của mình, miễn là bạn có strength ability score từ 10 trở lên. Mọi Kiếm Khí đều được coi như finesse weapons khi bạn sử dụng chúng. Ngoài ra, mọi vũ khí Two-Handed cận chiến đều có thể được sử dụng bằng một tay, miễn là tay kia bạn không cầm bất kỳ vũ khí Two-Handed nào khác. Tính năng này không có tác dụng khi bạn multiclass.",
+          "text_en": "You learn how to wield any type of sword, even the heaviest ones. Through your dexterity and style, as long as your Strength ability score is 10 or higher, all Sword Arts are treated as finesse weapons when you use them. Additionally, any two-handed melee weapon can be wielded in one hand, provided your other hand isn't holding another two-handed weapon. This feature has no effect if you multiclass."
         }
       ]
     },
@@ -75,8 +75,8 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Bắt đầu từ level 5, trong turn của bạn, bạn có thể thực hiện thêm 1 action để gây damgage nữa nếu action ban đầu của bạn cũng nhằm mục đích gây damage. Nếu có ít nhất hai đòn đánh trúng cùng mục tiêu, bạn gây thêm 1d6 sát thương chất chồng (force damage).",
-          "text_en": "Starting at level 5, during your turn, you can take one additional action to deal damage, provided your initial action was also intended to deal damage. If at least two attacks hit the same target, you deal an additional 1d6 force damage."
+          "text": "Bắt đầu từ level 5, trong turn của bạn, bạn có thể thực hiện thêm 1 action để gây damgage nữa nếu action ban đầu của bạn cũng nhằm mục đích gây damage. Trong turn bạn dùng action thêm này, bạn không thể dùng Extra Attack hoặc tính năng tương tự từ class khác. Nếu bạn dùng action thêm này để cast spell, spell đó phải thuộc spell list của Dancer. Nếu có ít nhất hai đòn đánh trúng cùng mục tiêu, bạn gây thêm 1d6 sát thương chất chồng (force damage).",
+          "text_en": "Starting at level 5, during your turn, you can take one additional action to deal damage, provided your initial action was also intended to deal damage. On a turn when you take this additional action, you can't use Extra Attack or a similar feature from another class. If you use this additional action to cast a spell, it must be from the Dancer spell list. If at least two attacks hit the same target, you deal an additional 1d6 force damage."
         }
       ]
     },
