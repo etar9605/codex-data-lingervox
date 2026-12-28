@@ -12,7 +12,7 @@
   "lead": "Các vũ công dòng kiếm tự hào về khả năng chiến đấu của họ hơn hầu hết các vũ công khác, xoay người lao tới bằng cơ thể cũng như lưỡi kiếm và đem đến một vũ điệu chết chóc.",
   "lead_en": "Sword-style dancers take greater pride in their combat skills than most other dancers; they spin and charge forward using both their bodies and their swords, performing a deadly dance.",
   "summary": "",
-  "revision": 6,
+  "revision": 7,
   "relationships": [
     {
       "targetId": "record_dancer",
@@ -75,8 +75,8 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Bắt đầu từ level 5, trong turn của bạn, bạn có thể thực hiện thêm 1 action để gây damgage nữa nếu action ban đầu của bạn cũng nhằm mục đích gây damage. Trong turn bạn dùng action thêm này, bạn không thể dùng Extra Attack hoặc tính năng tương tự từ class khác. Nếu bạn dùng action thêm này để cast spell, spell đó phải thuộc spell list của Dancer. Nếu có ít nhất hai đòn đánh trúng cùng mục tiêu, bạn gây thêm 1d6 sát thương chất chồng (force damage).",
-          "text_en": "Starting at level 5, during your turn, you can take one additional action to deal damage, provided your initial action was also intended to deal damage. On a turn when you take this additional action, you can't use Extra Attack or a similar feature from another class. If you use this additional action to cast a spell, it must be from the Dancer spell list. If at least two attacks hit the same target, you deal an additional 1d6 force damage."
+          "text": "Bắt đầu từ level 5, trong turn của bạn, bạn có thể thực hiện thêm 1 action để gây damgage nữa nếu action ban đầu của bạn cũng nhằm mục đích gây damage. Tính năng này không cộng dồn với Extra Attack, và spell cast bằng action thêm phải thuộc spell list của Dancer. Nếu có ít nhất hai đòn đánh trúng cùng mục tiêu, bạn gây thêm 1d6 sát thương chất chồng (force damage).",
+          "text_en": "Starting at level 5, during your turn, you can take one additional action to deal damage, provided your initial action was also intended to deal damage. This feature does not stack with Extra Attack, and any spell cast with the additional action must be from the Dancer spell list. If at least two attacks hit the same target, you deal an additional 1d6 force damage."
         }
       ]
     },
