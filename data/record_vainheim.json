@@ -10,7 +10,7 @@
   ],
   "lead": "Xứ sở đào tạo ra thần linh lại trở thành vùng đất ngay cả thần linh cũng không thể bảo hộ được.",
   "summary": "",
-  "revision": 3,
+  "revision": 4,
   "relationships": [],
   "themes": {
     "secondary": [
@@ -29,7 +29,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Một thế giới được kiến thiết bởi Đấng Sáng Tạo Toru. Lấy học viện Vainheim làm trung tâm, ở đây không có quốc gia, không có quận huyện, không có quân chủ. Dưới sự quản lý trực tiếp của Toru Lord, thế giới Vainheim từ một hạt giống sao nhỏ bé chậm rãi trở thành miền đất hứa mà mọi thần linh đều muốn ghé thăm một lần."
+          "text": "Một thế giới được kiến thiết bởi Đấng Sáng Tạo Toru. Lấy học viện Vainheim làm trung tâm, dưới sự quản lý trực tiếp của Toru Lord, thế giới Vainheim từ một hạt giống sao nhỏ bé chậm rãi trở thành miền đất hứa mà mọi thần linh đều muốn ghé thăm một lần."
         }
       ]
     },
@@ -44,7 +44,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Mặc dù gọi là Học Viện nhưng bản thân Vainheim là một thế giới rộng lớn, chưa từng có bất cứ tài liệu nào nói đến tận cùng của Vainheim là ở đâu. Toàn bộ thế giới đều là nơi học tập.\n\nTrong tất cả những tài liệu được ghi chép, bản đồ thế giới không quá rộng lớn, dường như mỗi khi đến thời điểm nào đó đất liền sẽ được mở rộng. Mặc dù vậy Học viện Vainheim, đại công trình được xây dựng dưới sự ủy thác của Đấng Sáng Tạo vẫn chiếm một nửa diện tích đại lục.\n\nMột năm có ba mùa lớn: Mùa mưa, mùa hoa và mùa lạnh. Phong thủy thổ nhưỡng đều tốt, trong suốt hàng ngàn năm chưa từng có thiên tai.\n\nNhững sinh linh trong thời đại này có số lượng khoảng bảy ngàn, cũng là những sinh linh cuối cùng có cơ hội ít nhất một lần từng được tiếp xúc với Đấng Sáng Tạo."
+          "text": "Người đời gọi nơi ấy là Học Viện, nhưng chưa từng có ai đi hết được sân trường.\n\nVainheim là một thế giới, và cả thế giới ấy là một lớp học. Dòng sông dạy về sự kiên nhẫn, ngọn núi dạy về sự lặng im. Chưa cuốn sách nào viết được nơi tận cùng của nó nằm ở đâu. Những người vẽ bản đồ kể rằng cứ lâu lâu, họ thức dậy và thấy đất liền đã rộng thêm một quãng trong đêm, và mực trên giấy lại phải vẽ tiếp.\n\nGiữa đại lục là tòa Học Viện dựng lên theo ý nguyện của Đấng Sáng Tạo, rộng bằng nửa phần đất liền. Một năm có ba mùa: mùa mưa để hạt nảy mầm, mùa hoa để ong tìm lối, mùa lạnh để người ta ngồi lại gần nhau. Mấy ngàn năm trôi qua, chưa một lần bầu trời nổi giận.\n\nThuở ấy có chừng bảy ngàn sinh linh. Họ từng nghe Người gọi tên mình, từng thấy Người dừng chân bên cửa lớp. Họ không biết mình là những người cuối cùng còn được như thế."
         }
       ]
     },
@@ -54,7 +54,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Trong bảy ngàn sinh linh từng được tiếp xúc với Toru Lord, mười hai (?) học viên đầu tiên được tự tay Người dìu dắt sau khi tốt nghiệp liền trở thành những vị thần trông coi và quản lý Vainheim.\n\nNền văn minh nhân loại ổn định và chậm rãi phát triển, 9 chủng tộc của nhân loại và thần linh chung sống vô cùng hòa thuận."
+          "text": "Trong bảy ngàn sinh linh ấy, có mười hai (?) người được chính tay Đấng Sáng Tạo dìu dắt. Ngày tốt nghiệp, họ bước ra khỏi cổng trường và trở thành những vị thần đầu tiên, trông coi thế giới mà Người yêu quý.\n\nNgười chép sử ghi con số mười hai, dừng bút, rồi thêm vào bên cạnh một dấu hỏi. Ông không nhớ vì sao mình làm vậy, chỉ thấy nếu không thêm thì lòng cứ áy náy.\n\nNhân loại lớn lên chậm rãi, như cây lớn trong vườn có người chăm. Chín chủng tộc học tiếng nói của nhau, đổi cho nhau hạt giống và câu hát. Thần linh ngồi cùng bàn với người phàm, và có những đứa trẻ lớn lên mà không biết người hàng xóm hay kể chuyện cho mình nghe vốn là một vị thần.\n\nĐó là quãng ngày êm đềm nhất. Không ai ghi chép lại nhiều, vì khi hạnh phúc, người ta thường quên cầm bút."
         }
       ]
     },
@@ -64,7 +64,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Đấng Sáng Tạo đột nhiên biến mất dẫn tới hỗn loạn trong nội bộ các vị thần. Sự ổn định của thế giới cũng bị lung lay. Đội ngũ hàng trăm vị thần bị ảnh hưởng không nhỏ cho tới khi họ tìm được phương pháp duy trì cân bằng thế giới mà không có Toru Lord. Mặc dù các thần linh không hòa thuận nhưng họ vẫn cùng nhau tìm kiếm Đấng Sáng Tạo. Sau cùng tìm được Kẻ Ngoại Đạo và khiêu chiến yêu cầu hắn trả tự do cho Người. Cuộc chiến kéo dài hàng vài trăm năm và bọn họ thất bại.\n\nDưới sự vị tha mỉa mai của Kẻ Ngoại Đạo, chỉ có số ít thần thánh còn sống sót."
+          "text": "Một buổi sáng, chiếc ghế của Đấng Sáng Tạo để trống. Đến chiều, nó vẫn trống. Và thế giới, như đứa trẻ thức dậy trong căn nhà vắng, bắt đầu run lên.\n\nCác vị thần trách nhau, rồi giận nhau. Sao lệch khỏi đường đi, mùa này lẫn sang mùa khác. Phải rất lâu họ mới học được cách giữ cho trời đất đứng yên khi không còn bàn tay Người. Họ vẫn không ưa nhau, nhưng đêm nào cũng cùng nhau thắp đèn đi tìm.\n\nCuối con đường ấy, họ gặp Kẻ Ngoại Đạo, và đòi hắn trả tự do cho Người.\n\nCuộc chiến kéo dài mấy trăm năm. Những đứa trẻ sinh ra dưới bầu trời đỏ, lớn lên, già đi, và kể cho cháu mình nghe rằng ngày xưa trời từng xanh. Mỗi khi một vị thần ngã xuống, có một ngọn đèn trong Học Viện tự tắt, và không ai thắp lại được.\n\nKhi tiếng gươm dứt hẳn, hành lang chỉ còn vài đốm sáng. Người gác đèn đi đếm, đếm mãi, lần nào cũng ra một con số khác."
         }
       ]
     },
@@ -79,7 +79,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Mười năm một lần, Kẻ Ngoại Đạo sẽ phá hủy một thứ gì đó như thể hành hạ sinh linh của Vainheim khiến y vui vẻ. Tới khi thần thánh chỉ còn lại vài người yếu ớt ngay cả năng lực bảo hộ cho thần dân của mình cũng không còn, phạm vi thế giới thu nhỏ chỉ còn tòa Học Viện và vùng không gian trống bên ngoài Bức Tường.\n\nVị Thần Vô Danh, hay còn gọi là Cá Biệt Thứ Mười Ba bằng năng lực nào đó đã tách Học Viện khỏi dòng thời gian và không gian của Biển Sao mà không bị Tinh Linh Hộ Thần ngăn cản.\n\nNhân loại không già đi, cây cối không lớn lên, tất cả mọi thứ đều dừng lại sự phát triển của nó. Cái chết len lỏi một cách chậm rãi vào từng tế bào của những sinh linh ít ỏi còn lại."
+          "text": "Cứ mười năm, Kẻ Ngoại Đạo lại trở lại, và mỗi lần hắn đến, thế giới mất đi một thứ. Người ta nói hắn làm thế cho vui, dù chưa ai từng thấy hắn cười.\n\nTấm bản đồ ngày xưa vẽ mãi không hết, giờ mỗi năm lại phải xóa bớt. Xóa biển, xóa rừng, xóa những thành phố còn chưa kịp đặt tên. Thần linh chỉ còn vài vị, yếu tới mức không giữ nổi mái nhà cho thần dân của mình. Cuối cùng trên giấy chỉ còn lại tòa Học Viện, Bức Tường bao quanh, và bên ngoài là một khoảng không trống rỗng.\n\nRồi có một người đứng dậy. Sử sách gọi vị thần ấy là Vô Danh, hay Cá Biệt Thứ Mười Ba. Không ai biết người ấy đã làm cách nào, chỉ biết sau một nhịp thở, Học Viện đã rời khỏi thời gian và không gian của Biển Sao, như một trang giấy được cắt rời khỏi cuốn sách. Tinh Linh Hộ Thần không ngăn lại.\n\nKẻ Ngoại Đạo không đến nữa. Nhưng mùa hoa cũng không đến nữa.\n\nNhân loại không già đi, cây không cao thêm, chén trà trên bàn không nguội. Và trong sự bình yên ấy, cái chết đi rất khẽ, từng chút một, qua từng sinh linh ít ỏi còn lại."
         }
       ]
     },
