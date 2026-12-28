@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-manifest",
-  "packageId": "wu_github_v2.1.66_1798479882277",
-  "latestVersion": "2.1.66",
-  "title": "Bản Cập Nhật Điển Tịch Tự Động v2.1.66",
+  "packageId": "wu_github_v2.1.67_1798480220638",
+  "latestVersion": "2.1.67",
+  "title": "Bản Cập Nhật Điển Tịch Tự Động v2.1.67",
   "description": "Cập nhật từ GitHub",
-  "packageUrl": "./update-data-latest.json?v=2.1.66",
-  "releasedAt": "2026-12-28T17:44:42.277Z",
+  "packageUrl": "./update-data-latest.json?v=2.1.67",
+  "releasedAt": "2026-12-28T17:50:20.638Z",
   "changeCount": 107
 }
