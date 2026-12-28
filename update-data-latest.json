@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.68_1798480882046",
-  "toVersion": "2.1.68",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.68",
+  "packageId": "wu_github_v2.1.69_1798481066365",
+  "toVersion": "2.1.69",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.69",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-28T18:01:22.046Z",
+  "createdAt": "2026-12-28T18:04:26.365Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -3139,7 +3139,7 @@
       "lead": "Nữ thần chiến tranh được biết đến rằng đã xuất hiện từ thời kì thế giới sơ khai cùng với các vị đại thần khác. Nổi tiếng với việc không mặc giáp nặng khi chiến đấu và sử dụng cùng lúc hai thanh kiếm dài cùng một thanh trọng kiếm.",
       "lead_en": "The goddess of war, said to have existed since the dawn of the world alongside the other great gods. She is famed for fighting without heavy armor, wielding two longswords and a greatsword all at once.",
       "summary": "",
-      "revision": 4,
+      "revision": 5,
       "relationships": [
         {
           "name": "Kiều Nguyệt Lâm",
@@ -3155,7 +3155,7 @@
             {
               "kind": "paragraph",
               "text": "Trong tranh vẽ và tượng đá, Rate luôn là một người phụ nữ tóc đỏ như lửa bắt vào gió, đôi mắt sắc và sáng, nhìn ai cũng như đang hỏi: ngươi có dám không? Cô đứng thẳng, cằm hơi hất lên, vai trần không giáp. Người thợ tạc tượng nào cũng than rằng khó nhất không phải ba thanh kiếm, mà là nét kiêu ngạo nơi khóe môi. Tạc nhẹ tay thì không giống, tạc mạnh tay thì tượng nứt.\n\nNgười đời gọi cô là Chiến Thần, là Ngạo Sư. Cô bảo hộ những người bước vào trận chiến, và cả những người bước ra khỏi đó mà không biết phải sống tiếp ra sao.\n\nBiểu tượng thánh của cô là một thanh trọng kiếm cắm xuống đất. Lính mới hỏi vì sao không phải là một thanh kiếm giơ cao. Lính già chỉ cười, không đáp.",
-              "text_en": "In paintings and in stone, Rate is always a woman with hair as red as fire catching the wind, her eyes keen and bright, looking at everyone as if to ask: do you dare? She stands straight, chin slightly raised, shoulders bare of armor. Every sculptor complains that the hardest part is not the three swords but the pride at the corner of her lips. Carve it too lightly and it is not her; carve it too hard and the statue cracks.\n\nPeople call her the War God, and Ngạo Sư. She protects those who walk into battle, and also those who walk out of it not knowing how to go on living.\n\nHer holy symbol is a greatsword planted in the ground. New soldiers ask why it is not a sword raised high. Old soldiers only smile and give no answer."
+              "text_en": "In paintings and in stone, Rate is always a woman with hair as red as fire catching the wind, her eyes keen and bright, looking at everyone as if to ask: do you dare? She stands straight, chin slightly raised, shoulders bare of armor. Every sculptor complains that the hardest part is not the three swords but the pride at the corner of her lips. Carve it too lightly and it is not her; carve it too hard and the statue cracks.\n\nPeople call her the War God, and the Proud Master. She protects those who walk into battle, and also those who walk out of it not knowing how to go on living.\n\nHer holy symbol is a greatsword planted in the ground. New soldiers ask why it is not a sword raised high. Old soldiers only smile and give no answer."
             }
           ]
         },
