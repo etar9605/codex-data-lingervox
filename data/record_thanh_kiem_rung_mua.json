@@ -2,14 +2,269 @@
   "operation": "update",
   "recordId": "record_thanh_kiem_rung_mua",
   "title": "Thanh kiếm rừng mưa",
-  "subtitle": "",
+  "subtitle": "Người Đếm Bước Trong Mưa",
   "category": "lore",
   "categoryName": "Tri Thức",
   "typeLabel": "RECORD · LORE",
   "aliases": [],
-  "lead": "Truyền thuyết dân gian xứ Tikva về một nữ dũng giả và thanh kiếm của cô ấy, một thanh kiếm luôn tìm mọi cách để trở về rừng mưa nơi cô ấy đã ngã xuống.",
+  "lead": "Truyền thuyết dân gian xứ Tikva về một nữ dũng giả và thanh kiếm của cô ấy, một thanh kiếm luôn tìm mọi cách để trở về rừng mưa nơi cô ấy đã dừng bước.",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
-  "sections": []
+  "sections": [
+    {
+      "id": "sec_thanh_kiem_rung_mua_0",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ở rừng mưa Tikva, người ta kể rằng Neria từng một mình chém ngã ba trăm kỵ binh."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cuốn sổ mục nát của trạm gác cũ thì chỉ ghi: *“Mưa chín đêm. Một cô gái hái nấm đưa bốn mươi mốt người ra khỏi rừng. Quên hỏi tên.”*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Chuyện thật nằm giữa hai điều ấy."
+        }
+      ]
+    },
+    {
+      "id": "sec_thanh_kiem_rung_mua_1",
+      "title": "I.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Neria hái nấm để sống, và cô sợ bóng tối."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Năm cô mười sáu, chị gái Maren vào rừng lúc chiều rồi không về. Neria xách đèn chạy theo, vừa chạy vừa đếm bước cho đỡ sợ. Đến bước thứ một trăm, mưa dập tắt đèn. Cô nghe tiếng chị gọi, xa lắm, nhưng còn nghe được."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Và cô quay về."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Không ai trách cô. Mẹ chỉ lặng lẽ dọn thêm một cái bát mỗi bữa, suốt nhiều năm. Giá mà có ai trách, có lẽ cô đã dễ thở hơn."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Từ đó, cứ đêm mưa, Neria lại ra bìa rừng. Cô đi một trăm bước, rồi thêm một bước nữa, rồi về. Đêm sau, thêm một bước nữa."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nhờ thế cô biết một điều cả làng không biết: khi mưa xuống, nấm trong rừng sẽ sáng, và chúng chỉ mọc ở nơi từng có người đi qua. Như thể khu rừng cũng đang cố nhớ."
+        }
+      ]
+    },
+    {
+      "id": "sec_thanh_kiem_rung_mua_2",
+      "title": "II.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ba năm sau, chiến tranh tới Tikva. Hồi ấy chưa ai gọi vùng đất này là Zerbrechens. Người ta chỉ gọi tên lãnh chúa của mình, và cứ qua một con sông là lại thành kẻ thù."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dân chạy loạn trốn vào rừng, rồi lính bại trận của cả hai phe. Đêm đêm, từ trong màn mưa vọng ra tiếng người gọi nhau. Mỗi đêm lại ít đi một chút."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đêm ấy, có một người phụ nữ vào trú dưới hiên nhà Neria. Vai để trần giữa trời lạnh, tấm áo choàng đỏ rách gần hết. Bên cạnh là một bó kiếm cũ đủ kiểu, như nhặt từ nhiều chiến trường khác nhau. Cô ta rút bừa một thanh ra mài, nghe tiếng gọi trong rừng, rất lâu không nói gì."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Ngươi biết đường trong đó.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Tôi biết chín trăm bước,” Neria đáp. “Sau đó thì không.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Vậy sao còn đứng đây?”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Tôi sợ.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Neria chờ một tiếng cười khinh. Nhưng người phụ nữ chỉ gật đầu, như vừa nghe một câu trả lời đúng."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Sợ là tốt. Kẻ không biết sợ thường không đưa được ai về.” Cô ta xé một dải áo choàng, kéo tay Neria lại, buộc một nút thật chặt. “Buộc cho từng người. Buộc cả lên cành cây, chỗ nào ngươi đã đi qua. Trong bóng tối, người ta không cần thấy đường. Người ta cần biết đã có ai đó đi trước mình.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cô ta nhìn mảnh vải trên tay, giọng thấp xuống."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Trước đây ta chỉ dùng nó để đắp cho người ta thôi. Buộc thì hơn.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sáng ra, hiên nhà trống không. Phần áo choàng còn lại được gấp vụng về trên bậc cửa. Cạnh đó, thanh kiếm mài dở đêm qua cắm xuống đất. Nó chẳng có gì đặc biệt, trừ mấy chữ mới khắc trên lưỡi, xấu đến nỗi không ai trong làng đọc nổi."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Neria nhìn mãi, chỉ đoán được chữ cuối cùng. Hình như là tên cô."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Mà đêm qua, cô chưa hề nói tên mình."
+        }
+      ]
+    },
+    {
+      "id": "sec_thanh_kiem_rung_mua_3",
+      "title": "III.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Neria không biết dùng kiếm. Cô dùng nó phát dây leo, dò bùn, và chống khi chân không còn đứng vững."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đêm đầu tiên, cô bước qua bước thứ chín trăm. Chân cô run đến mức phải đếm thành tiếng."
+        },
+        {
+          "kind": "paragraph",
+          "text": "*Chín trăm lẻ một.*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cô tìm thấy một bà cụ và hai đứa trẻ. Đêm sau là một người lính mất giày. Đêm sau nữa là hai kẻ thù đang ôm nhau cho khỏi chết cóng. Cô buộc vải đỏ vào cổ tay từng người, và không hỏi ai thuộc phe nào."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Đi theo tiếng tôi đếm,” cô nói. “Còn nghe tôi đếm là còn đường về.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Có người không qua khỏi trên lưng cô. Cô vẫn cõng họ ra, vẫn buộc vải, vẫn đếm cho đến bước cuối cùng."
+        }
+      ]
+    },
+    {
+      "id": "sec_thanh_kiem_rung_mua_4",
+      "title": "IV.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Đêm thứ chín, khi cô dẫn những người sau cùng ra tới bìa rừng, kỵ binh đã đứng chờ."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Viên chỉ huy đòi giao nộp lính địch. Sau lưng Neria, không ai còn sức chạy. Cô cắm kiếm xuống đất, không phải để thách thức, mà vì nếu không vịn vào nó, cô sẽ ngã."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Trong này cũng có người của ông,” cô nói. “Tôi không nhớ ai với ai nữa. Tôi chỉ nhớ có bốn mươi mốt người.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Không ai lên tiếng."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Và trong rừng vẫn còn một người đang gọi. Nếu ông muốn giết tôi, xin đợi tôi đón cậu ấy ra đã.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Mưa rơi trên giáp sắt. Rất lâu sau, viên chỉ huy xuống ngựa. Khi cất lời, giọng ông không còn là giọng của một người chỉ huy."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Em trai tôi tên là Tobin. Nó mười bảy tuổi.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Neria gật đầu. Cô nhổ thanh kiếm lên, chống nó mà quay người đi vào rừng."
+        }
+      ]
+    },
+    {
+      "id": "sec_thanh_kiem_rung_mua_5",
+      "title": "V.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Gần sáng, Tobin bước ra, một mình, cổ tay buộc dải vải đỏ cuối cùng."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cậu kể rằng họ đã đi gần tới nơi thì cô dừng lại. Bên gốc cây già có một cây nấm nhỏ, sáng hơn mọi cây nấm khác. Cô quỳ xuống trước nó, thật lâu, như người về nhà muộn mà không biết phải xin lỗi thế nào."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Rồi cô bảo cậu cứ đi tiếp, đường thẳng rồi, không lạc được đâu."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Còn chị?”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cô mỉm cười. Nụ cười mà đến tận khi già, Tobin vẫn chưa thấy ai cười nhẹ nhõm đến thế."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Tôi từng quay về một lần rồi.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cậu bước đi, và nghe tiếng đếm vang lên sau lưng, đều đặn, cho đến khi ra tới ánh sáng."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Người ta tìm cô suốt một mùa mưa. Cuối cùng, họ chỉ tìm thấy thanh kiếm, cắm giữa rừng sâu, ở nơi chưa ai từng đi tới."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Mưa Tikva dai dẳng, hoa chưa kịp nở đã nát. Vậy mà quanh lưỡi kiếm ấy, hoa nở kín mặt đất."
+        }
+      ]
+    },
+    {
+      "id": "sec_thanh_kiem_rung_mua_6",
+      "title": "VI.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Những người sống sót trở về đều buộc dải vải của mình lên cành cây trước nhà. Người nào không qua khỏi thì người thân buộc thay. Vải bạc màu dần, rồi mục, như mọi thứ trên đời."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Họ về những ngôi nhà ở hai bên chiến tuyến. Nhiều đời sau, khi chiến tuyến không còn nữa, con cháu họ mới nhận ra nhà nào cũng có một cái cây như thế."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nhưng những dải vải trong rừng Tikva thì vẫn đỏ. Người làng này nghĩ người làng kia thay. Người làng kia cũng nghĩ vậy."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đã có người nhổ thanh kiếm lên mang đi. Người thì bán, người thì giữ làm của gia truyền. Nhưng rồi một đêm mưa nào đó, họ tỉnh dậy và thấy chỗ treo kiếm trống không."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Giữa rừng Tikva, hoa lại nở quanh lưỡi kiếm. Không ai hái."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Còn trẻ con đi lạc ở Tikva bao giờ cũng tìm được đường về. Hỏi làm sao ra được, đứa nào cũng kể giống nhau: trời mưa, nấm sáng lên từng cây một, cách nhau đúng một bước chân."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Và ở đâu đó phía trước, có ai đang đếm."
+        }
+      ]
+    }
+  ]
 }
