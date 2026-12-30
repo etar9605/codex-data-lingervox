@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.72_1798485001706",
-  "toVersion": "2.1.72",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.72",
+  "packageId": "wu_github_v2.1.75_1798624675049",
+  "toVersion": "2.1.75",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.75",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-28T19:10:01.706Z",
+  "createdAt": "2026-12-30T09:57:55.049Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -593,69 +593,9 @@
       "sections": []
     },
     {
-      "operation": "update",
+      "operation": "delete",
       "recordId": "record_caffeine_scourge",
-      "title": "Caffeine Scourge",
-      "subtitle": "Large Elemental, Chaotic Neutral",
-      "category": "monsters",
-      "categoryName": "Ma Vật",
-      "typeLabel": "RECORD · MONSTER",
-      "aliases": [],
-      "lead": "",
-      "summary": "",
-      "revision": 1,
-      "relationships": [],
-      "sections": [
-        {
-          "id": "sec_1798195595353_sg9mmt",
-          "title": "",
-          "blocks": [
-            {
-              "kind": "stats",
-              "stats": {
-                "STR": "14 (+2)",
-                "DEX": "18 (+4)",
-                "CON": "18 (+4)",
-                "INT": "10 (+0)",
-                "WIS": "8 (-1)",
-                "CHA": "11 (+0)"
-              }
-            },
-            {
-              "kind": "paragraph",
-              "text": "**Armor Class.** 15 (natural armor)\n**Hit Points.** 95 (10d10 + 40)\n**Speed.** 50 ft.\n**Saving Throws.** Dex +6, Con +6\n**Damage Immunities.** fire, poison\n**Condition Immunities.** poisoned, exhaustion, sleep (mọi loại)\n**Senses.** darkvision 60 ft., passive Perception 9\n**Languages.** —\n**Challenge.** 4 (1100 XP)\n**Proficiency Bonus.** +2",
-              "text_en": "**Armor Class.** 15 (natural armor)\n**Hit Points.** 95 (10d10 + 40)\n**Speed.** 50 ft.\n**Saving Throws.** Dex +6, Con +6\n**Damage Immunities.** fire, poison\n**Condition Immunities.** poisoned, exhaustion, sleep (any kind)\n**Senses.** darkvision 60 ft., passive Perception 9\n**Languages.** —\n**Challenge.** 4 (1100 XP)\n**Proficiency Bonus.** +2"
-            },
-            {
-              "kind": "paragraph",
-              "text": "**Cạn Năng Lượng.** Cuối lượt thứ 3 của mình kể từ khi xuất hiện, Caffeine Scourge kiệt sức và về 0 hit points.\n\n**Tỉnh Như Sáo.** Trong vòng 60 ft. quanh Caffeine Scourge, exhaustion do mực của Inky Arbiter gây ra tạm mất tác dụng, trừ hiệu ứng chết ở level 6. Khi Caffeine Scourge về 0 hit points, exhaustion có tác dụng trở lại.\n\n**Cà Phê Đá.** Khi Caffeine Scourge nhận cold damage, tốc độ của nó giảm một nửa và nó không thể dùng bonus action đến hết lượt kế tiếp của nó.\n\n**Bồn Chồn.** Di chuyển của Caffeine Scourge không kích hoạt opportunity attack.",
-              "text_en": "**Burnout.** At the end of its 3rd turn after appearing, the Caffeine Scourge burns out and drops to 0 hit points.\n\n**Wide Awake.** Within 60 ft. of the Caffeine Scourge, exhaustion caused by the Inky Arbiter’s ink is suppressed, except for death at level 6. When the Caffeine Scourge drops to 0 hit points, the exhaustion takes effect again.\n\n**Iced Coffee.** When the Caffeine Scourge takes cold damage, its speed is halved and it can’t use bonus actions until the end of its next turn.\n\n**Jittery.** The Caffeine Scourge’s movement doesn’t provoke opportunity attacks."
-            }
-          ]
-        },
-        {
-          "id": "sec_1798195596353_b1jjrh",
-          "title": "Actions",
-          "blocks": [
-            {
-              "kind": "paragraph",
-              "text": "**Multiattack.** Caffeine Scourge thực hiện hai đòn Quất Nóng.\n\n**Quất Nóng.** *Melee Weapon Attack:* +6 to hit, reach 10 ft., một mục tiêu. *Hit:* 8 (1d8 + 4) bludgeoning damage cộng thêm 3 (1d6) fire damage.\n\n**Phun Sôi (Recharge 5–6).** Caffeine Scourge phun cà phê sôi theo hình nón 15 ft. Mỗi creature trong khu vực phải thực hiện Dexterity saving throw DC 14, nhận 14 (4d6) fire damage nếu thất bại, hoặc một nửa nếu thành công.",
-              "text_en": "**Multiattack.** The Caffeine Scourge makes two Scalding Lash attacks.\n\n**Scalding Lash.** *Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 8 (1d8 + 4) bludgeoning damage plus 3 (1d6) fire damage.\n\n**Boiling Spray (Recharge 5–6).** The Caffeine Scourge sprays boiling coffee in a 15-foot cone. Each creature in the area must make a DC 14 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much on a successful one."
-            }
-          ]
-        },
-        {
-          "id": "sec_1798195597353_z2r3wi",
-          "title": "Bonus Action",
-          "blocks": [
-            {
-              "kind": "paragraph",
-              "text": "**Double Shot (1/Day).** Caffeine Scourge thực hiện thêm một đòn Quất Nóng.",
-              "text_en": "**Double Shot (1/Day).** The Caffeine Scourge makes one additional Scalding Lash attack."
-            }
-          ]
-        }
-      ]
+      "title": "Caffeine Scourge"
     },
     {
       "recordId": "record_chiet_phien",
@@ -2202,7 +2142,7 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 5,
+      "revision": 7,
       "relationships": [],
       "sections": [
         {
@@ -2232,8 +2172,8 @@
             },
             {
               "kind": "paragraph",
-              "text": "**Đừng Ai Uống Mực.** Mọi creature bị mực của Inky Arbiter bắn trúng sẽ nhận các hiệu ứng sau (tối đa một lần mỗi lượt). Các hiệu ứng này cộng dồn và kéo dài đến hết lượt kế tiếp của Inky Arbiter: advantage với mọi d20 roll, tốc độ di chuyển +10 ft. Đồng thời, creature đó nhận 1 level exhaustion. Exhaustion này không mất đi khi các hiệu ứng trên kết thúc mà chỉ được xóa bỏ sau khi hoàn thành một long rest.\n\n**Bình Mực.** Inky Arbiter được bao bọc trong một bình mực tự nhiên. Khi bình còn nguyên vẹn, Inky Arbiter có AC 20.\n- Attack roll từ 20 trở lên: đòn đánh trúng Inky Arbiter.\n- Attack roll 15–19: đòn đánh trúng bình mực thay vì Inky Arbiter.\n- Attack roll từ 14 trở xuống: đòn đánh trượt.\nBình mực có 50 hit points và AC 15. Khi còn 0 hit points, bình vỡ tan và để lại một màn chắn mực trong 2 round. Trong thời gian này, chỉ attack roll từ 20 trở lên mới đánh trúng Inky Arbiter, mọi đòn đánh khác đều trượt. Sau khi màn chắn biến mất, nếu Inky Arbiter còn sống, AC của nó trở thành 16.\n\n**Trận Đồ Bão Mực.** Các ấn ký phá khiên xuất hiện trên chiến trường, số lượng bằng số player character. Chúng tồn tại trong 2 round trước khi Mưa Mực đổ xuống. Creature có thể đứng trong ấn ký để tránh Mưa Mực và gây sát thương lên bình mực. Khi các ấn ký kích hoạt, bình mực nhận 1d8 sát thương cho mỗi creature đứng đúng trong ấn ký.\n\n**Mưa Mực.** Cứ mỗi 3 round, một cơn mưa mực ăn mòn trút xuống khu vực bán kính 30 ft. với tâm là Inky Arbiter. Mỗi creature trong khu vực phải thực hiện Dexterity saving throw DC 18. Nếu thất bại, creature nhận (số creature trong khu vực)d8 poison damage và bị poisoned trong 2 round. Nếu thành công, creature chỉ nhận một nửa sát thương và không bị poisoned.\n\n**Bình Mực Mất Kiên Nhẫn.** Nếu cả đội vượt quá giới hạn thời gian do DM đặt ra, các ấn ký phá khiên sẽ không xuất hiện nữa và Inky Arbiter trút xuống một trận Mưa Mực thảm khốc. Theo thứ tự initiative, mọi creature tự động nhận 5d6 + 8 force damage, không có saving throw. Nếu còn ít nhất một creature sống sót sau hiệu ứng này, Inky Arbiter biến đổi sang Dạng Cà Phê và sử dụng stat block của Caffeine Scourge.",
-              "text_en": "**Nobody Drinks the Ink.** Any creature hit by the Ink’s splash gains the following effects (maximum once per turn). These effects stack and last until the end of the Ink’s next turn: Advantage on all d20 rolls, +10 ft. to its movement speed. In addition, the creature gains 1 level of exhaustion. This exhaustion does not end when the effects expire and can only be removed by finishing a long rest.\n\n**Ink Jar.** The Ink is encased within a natural ink jar. While the jar is intact, the Ink has AC 20.\n- Attack roll 20 or higher: the attack hits the Ink.\n- Attack roll 15–19: the attack hits the ink jar instead.\n- Attack roll 14 or lower: the attack misses.\nThe ink jar has 50 hit points and AC 15. When the jar is reduced to 0 hit points, it shatters and leaves behind a lingering ink barrier for 2 rounds. During this time, only attack rolls of 20 or higher can hit the Ink; all other attacks miss. After the barrier ends, if the Ink is still alive, its Armor Class becomes 16.\n\n**Inkstorm Formation.** Shield-breaking sigils appear on the battlefield, with a number equal to the number of player characters. These sigils last for 2 round before Ink Rain occurs. A creature can stand inside a sigil to avoid Ink Rain and deal damage to the ink jar. When the sigils trigger, the ink jar takes 1d8 damage for each creature correctly standing inside a sigil.\n\n**Ink Rain.** Every 3 rounds, a rain of corrosive ink pours down in a 30-foot-radius centered on the Ink. Each creature in the area must make a DC 18 Dexterity saving throw. On a failure save, the creature takes (number of creatures in the area)d8 poison damage and is poisoned for 2 rounds. Success: The creature takes half damage and isn’t poisoned.\n\n**Impatient Ink Jar.** If the party exceeds a time limit set by the DM, shield-breaking sigils fail to appear, and the Ink unleashes a catastrophic Ink Rain. Every creature in initiative order automatically takes 5d6 + 8 force damage, with no saving throw. If at least one creature survives this effect, the Ink transforms into its Coffee Form, using the stat block of a Caffeine Scourge."
+              "text": "**Đừng Ai Uống Mực.** Mọi creature bị mực của Inky Arbiter bắn trúng sẽ nhận các hiệu ứng sau (tối đa một lần mỗi lượt). Các hiệu ứng này cộng dồn và kéo dài đến hết lượt kế tiếp của Inky Arbiter: advantage với mọi d20 roll, tốc độ di chuyển +10 ft. Đồng thời, creature đó nhận 1 level exhaustion. Exhaustion này không mất đi khi các hiệu ứng trên kết thúc mà chỉ được xóa bỏ sau khi hoàn thành một long rest.\n\n**Bình Mực.** Inky Arbiter được bao bọc trong một bình mực tự nhiên. Khi bình còn nguyên vẹn, Inky Arbiter có AC 20.\n- Attack roll từ 20 trở lên: đòn đánh trúng Inky Arbiter.\n- Attack roll 15–19: đòn đánh trúng bình mực thay vì Inky Arbiter.\n- Attack roll từ 14 trở xuống: đòn đánh trượt.\nBình mực có 50 hit points và AC 15. Khi còn 0 hit points, bình vỡ tan và để lại một màn chắn mực trong 2 round. Trong thời gian này, chỉ attack roll từ 20 trở lên mới đánh trúng Inky Arbiter, mọi đòn đánh khác đều trượt. Sau khi màn chắn biến mất, nếu Inky Arbiter còn sống, AC của nó trở thành 16.\n\n**Trận Đồ Bão Mực.** Các ấn ký phá khiên xuất hiện trên chiến trường, số lượng bằng số player character. Chúng tồn tại trong 2 round trước khi Mưa Mực đổ xuống. Creature có thể đứng trong ấn ký để tránh Mưa Mực và gây sát thương lên bình mực. Khi các ấn ký kích hoạt, bình mực nhận 1d8 sát thương cho mỗi creature đứng đúng trong ấn ký.\n\n**Mưa Mực.** Cứ mỗi 3 round, một cơn mưa mực ăn mòn trút xuống khu vực bán kính 30 ft. với tâm là Inky Arbiter. Creature đứng trong ấn ký phá khiên không bị ảnh hưởng. Mỗi creature trong khu vực đứng ngoài ấn ký phải thực hiện Dexterity saving throw DC 18. Nếu thất bại, creature nhận (số creature trong khu vực đứng ngoài ấn ký)d8 poison damage và bị poisoned trong 2 round. Nếu thành công, creature chỉ nhận một nửa sát thương và không bị poisoned.\n\n**Bình Mực Mất Kiên Nhẫn.** Nếu cả đội vượt quá giới hạn thời gian do DM đặt ra, các ấn ký phá khiên sẽ không xuất hiện nữa và Inky Arbiter trút xuống một trận Mưa Mực thảm khốc. Theo thứ tự initiative, mọi creature tự động nhận 5d6 + 8 force damage, không có saving throw. Nếu còn ít nhất một creature sống sót sau hiệu ứng này, Inky Arbiter biến đổi sang Dạng Cà Phê: **Caffeine Scourge – Pha Loãng**.\n\n**Cặn Mực Cô Đặc.** Khi Inky Arbiter về 0 hit points, phần mực còn lại cô đặc thành một Dạng Cà Phê khác, mạnh hơn: **Caffeine Scourge – Đậm Đặc**. Nó xuất hiện tại chỗ của Inky Arbiter và dùng initiative của Inky Arbiter.",
+              "text_en": "**Nobody Drinks the Ink.** Any creature hit by the Ink’s splash gains the following effects (maximum once per turn). These effects stack and last until the end of the Ink’s next turn: Advantage on all d20 rolls, +10 ft. to its movement speed. In addition, the creature gains 1 level of exhaustion. This exhaustion does not end when the effects expire and can only be removed by finishing a long rest.\n\n**Ink Jar.** The Ink is encased within a natural ink jar. While the jar is intact, the Ink has AC 20.\n- Attack roll 20 or higher: the attack hits the Ink.\n- Attack roll 15–19: the attack hits the ink jar instead.\n- Attack roll 14 or lower: the attack misses.\nThe ink jar has 50 hit points and AC 15. When the jar is reduced to 0 hit points, it shatters and leaves behind a lingering ink barrier for 2 rounds. During this time, only attack rolls of 20 or higher can hit the Ink; all other attacks miss. After the barrier ends, if the Ink is still alive, its Armor Class becomes 16.\n\n**Inkstorm Formation.** Shield-breaking sigils appear on the battlefield, with a number equal to the number of player characters. These sigils last for 2 round before Ink Rain occurs. A creature can stand inside a sigil to avoid Ink Rain and deal damage to the ink jar. When the sigils trigger, the ink jar takes 1d8 damage for each creature correctly standing inside a sigil.\n\n**Ink Rain.** Every 3 rounds, a rain of corrosive ink pours down in a 30-foot-radius centered on the Ink. Creatures standing inside a shield-breaking sigil are unaffected. Each creature in the area outside the sigils must make a DC 18 Dexterity saving throw. On a failed save, the creature takes (number of creatures in the area outside the sigils)d8 poison damage and is poisoned for 2 rounds. Success: The creature takes half damage and isn’t poisoned.\n\n**Impatient Ink Jar.** If the party exceeds a time limit set by the DM, shield-breaking sigils fail to appear, and the Ink unleashes a catastrophic Ink Rain. Every creature in initiative order automatically takes 5d6 + 8 force damage, with no saving throw. If at least one creature survives this effect, the Ink transforms into its Coffee Form: **Caffeine Scourge – Pha Loãng** (Diluted).\n\n**Concentrated Dregs.** When the Ink drops to 0 hit points, the remaining ink condenses into a different, stronger Coffee Form: **Caffeine Scourge – Đậm Đặc** (Concentrated). It appears in the Ink’s place and uses the Ink’s initiative."
             }
           ]
         },
