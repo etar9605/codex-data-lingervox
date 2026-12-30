@@ -8,18 +8,103 @@
     "Chronos Mirror",
     "Gương Vỡ Thời Gian"
   ],
-  "lead": "Mảnh vỡ từ chiếc gương nguyên thủy có khả năng ngưng đọng khoảnh khắc hiện tại hoặc làm chậm nhịp đập của vạn vật xung quanh.",
+  "lead": "Mảnh vỡ từ chiếc gương nguyên thủy có khả năng ngưng đọng khoảnh khắc hiện tại.",
   "summary": "",
-  "revision": 3,
-  "relationships": [],
+  "revision": 4,
+  "relationships": [
+    {
+      "targetId": "record_ayinviel",
+      "name": "Ayinviel",
+      "relation": "Người sở hữu",
+      "detail": ""
+    }
+  ],
   "sections": [
+    {
+      "id": "hinh_dang",
+      "title": "Hình dạng",
+      "blocks": [
+        {
+          "kind": "quote",
+          "text": "“Đừng soi quá lâu. Người trong gương không bắt chước bạn đâu, hắn chỉ đang đợi đến lượt mình đi ra thôi.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Một mảnh gương vừa bằng lòng bàn tay, mặt gương lành lạnh, không bám bụi, cũng không mờ đi vì hơi thở. Ai soi vào cũng thấy mình hiện ra chậm hơn một nhịp: tay đã hạ xuống rồi, mà người trong gương vẫn còn đang vẫy chào."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Không ai biết chiếc gương nguyên thủy lớn chừng nào, thuộc về ai, và vì sao mà vỡ. Những mảnh còn lại vẫn nằm rải rác đâu đó, lẫn giữa đống đồ đạc của những người không ai nghĩ tới."
+        }
+      ]
+    },
     {
       "id": "usage",
       "title": "Tác dụng",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Chính cổ vật này đã giúp Ayinviel tạo ra hàng trăm phân thân hoàn hảo mà không tiêu hao nhiều sinh lực nguyên thần."
+          "text": "Gương không thay đổi dòng thời gian. Nó chỉ giữ lại một khoảnh khắc ở bên trong, còn thời gian bên ngoài vẫn trôi như bình thường."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Khoảnh khắc bị giữ không mất đi. Nó ở lại trong gương, nguyên vẹn, và nếu người cầm gương đủ sức gọi, nó sẽ bước ra ngoài. Vì thế phân thân của Kính Thời Không không phải ảo ảnh. Đó là chính người soi, ở đúng độ tuổi của ngày hôm ấy, và biết rõ mình là một khoảnh khắc được gọi về."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Phân thân và bản thể dùng chung một bộ não, nên suy nghĩ và hành động giống hệt nhau. Phân thân thấy hay nghe được điều gì thì bản thể cũng biết, và ngược lại. Chỉ có ký ức là khác: mỗi phân thân nhớ được tối đa một ngày, tính từ khoảnh khắc được gọi ra trở về trước. Phân thân thiếu niên chỉ nhớ một ngày thời thiếu niên, phân thân thanh niên chỉ nhớ một ngày thời thanh niên."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Người dùng có thể gọi phân thân có ký ức ngắn hơn, thậm chí chỉ một phút. Nhưng ký ức càng ngắn thì phân thân càng kém ổn định và kém linh hoạt."
+        }
+      ]
+    },
+    {
+      "id": "cai_gia",
+      "title": "Cái giá",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Khoảnh khắc nào đã bị gương giữ, người soi không còn nhớ nữa. Soi càng nhiều, phân thân càng đông, ký ức càng thủng lỗ chỗ, như tấm áo choàng rách sau mỗi một trận chiến."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Phân thân nhớ điều mà bản thể đã quên. Bản thể có thể hỏi, và sẽ được nghe kể lại. Chỉ là nghe kể thì biết, mà không còn thấy mình ở trong câu chuyện ấy nữa rồi."
+        }
+      ]
+    },
+    {
+      "id": "chi_so",
+      "title": "Chỉ số",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Magic item, Rất hiếm (yêu cầu attunement)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gương có 3 charges, hồi lại toàn bộ vào lúc bình minh. Save DC của gương là 16."
+        },
+        {
+          "kind": "callout",
+          "title": "Giữ Đòn (1 charge)",
+          "body": "Như một phản ứng khi bạn nhận sát thương, dùng 1 charge để gương giữ lại khoảnh khắc trúng đòn. Bạn chưa nhận sát thương ngay. Đến cuối lượt kế tiếp của bạn, gương trả khoảnh khắc đó ra và bạn nhận một nửa sát thương."
+        },
+        {
+          "kind": "callout",
+          "title": "Đứng Yên (2 charges)",
+          "body": "Như một hành động, dùng 2 charges và chọn một creature bạn nhìn thấy trong vòng 30 feet. Mục tiêu phải thành công Wisdom save, nếu không sẽ bị ngưng đọng đến hết lượt kế tiếp của nó: incapacitated, tốc độ bằng 0, đồng thời không nhận sát thương hay hiệu ứng mới nào."
+        },
+        {
+          "kind": "callout",
+          "title": "Người Trong Gương (3 charges)",
+          "body": "Như một hành động, dùng 3 charges để gọi một khoảnh khắc của bạn bước ra ở ô trống trong vòng 5 feet. Phân thân tồn tại 1 phút, có AC và các save của bạn, có 1 hit point. Trong lượt của mình, bạn có thể di chuyển nó tối đa 30 feet (không tốn hành động), và có thể tấn công hoặc cast spell như thể đang đứng ở vị trí của nó. Bạn và phân thân chung một ý thức: nó thấy hay nghe điều gì, bạn đều biết."
+        },
+        {
+          "kind": "callout",
+          "title": "Cái Giá",
+          "body": "Mỗi lần dùng Người Trong Gương, nhân vật quên hẳn một ký ức dài tối đa một ngày, do bạn và DM cùng chọn. Chỉ wish do người khác thực hiện cho bạn mới lấy lại được."
         }
       ]
     }
