@@ -8,13 +8,18 @@
   "aliases": [],
   "lead": "",
   "summary": "",
-  "revision": 1,
+  "revision": 2,
   "relationships": [],
   "sections": [
     {
       "id": "mo_ta",
       "title": "",
       "blocks": [
+        {
+          "kind": "image",
+          "text": "Tờ ghi chú số 12",
+          "url": "to_ghi_chu_so_12"
+        },
         {
           "kind": "paragraph",
           "text": "*Tờ ghi chú được tìm thấy giữa những trang sách của cuốn Lý luận thời gian vuông góc. Giấy cũ, thoảng hương trà, chữ viết như vẽ đồng cỏ.*"
