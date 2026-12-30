@@ -1,0 +1,29 @@
+{
+  "recordId": "record_to_ghi_chu_so_12",
+  "title": "Tờ ghi chú số 12",
+  "subtitle": "",
+  "category": "items",
+  "categoryName": "Vật Phẩm",
+  "typeLabel": "RECORD · ITEM",
+  "aliases": [],
+  "lead": "",
+  "summary": "",
+  "revision": 1,
+  "relationships": [],
+  "sections": [
+    {
+      "id": "mo_ta",
+      "title": "",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "*Tờ ghi chú được tìm thấy giữa những trang sách của cuốn Lý luận thời gian vuông góc. Giấy cũ, thoảng hương trà, chữ viết như vẽ đồng cỏ.*"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sách nói thời gian ở đâu cũng trôi như nhau, không chừa một nơi nào. Ta đã thử.\n\nTa thắp một cây nến, cầm trên tay mà soi gương. Đợi nến cháy hết, sáp nguội thành vũng ở chân đèn, ta mới gọi kẻ trong gương bước ra ngoài.\n\nNgọn lửa vẫn còn ấm. Trên tay hắn, cây nến vẫn còn dài.\n\nCùng một cây nến, cùng một người, cùng một căn phòng. Nếu thời gian đi qua tất cả những khoảng bằng nhau, thì quãng cháy của cây nến kia đã đi đâu mất rồi?\n\nTa không làm thời gian dừng lại. Ngoài cửa sổ, trời vẫn sáng dần lên.\n\nVậy là cuốn sách đã sai, ở ít nhất một thời điểm. Nhưng chưa đủ để chứng minh...\n\n[...]"
+        }
+      ]
+    }
+  ]
+}
