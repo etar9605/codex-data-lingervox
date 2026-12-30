@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.79_1798660541029",
-  "toVersion": "2.1.79",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.79",
+  "packageId": "wu_github_v2.1.80_1798661440790",
+  "toVersion": "2.1.80",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.80",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-30T19:55:41.029Z",
+  "createdAt": "2026-12-30T20:10:40.790Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -2562,7 +2562,7 @@
     {
       "recordId": "record_kinh_thoi_khong",
       "title": "Kính Thời Không",
-      "subtitle": "Pháp Bảo Ngưng Đọng Dòng Thời Gian",
+      "subtitle": "Vật Phẩm Ma Thuật",
       "category": "items",
       "typeLabel": "RECORD · ARTIFACT",
       "aliases": [
@@ -2571,7 +2571,7 @@
       ],
       "lead": "Mảnh vỡ từ chiếc gương nguyên thủy có khả năng ngưng đọng khoảnh khắc hiện tại.",
       "summary": "",
-      "revision": 4,
+      "revision": 5,
       "relationships": [
         {
           "targetId": "record_ayinviel",
@@ -2585,6 +2585,11 @@
           "id": "hinh_dang",
           "title": "Hình dạng",
           "blocks": [
+            {
+              "kind": "image",
+              "text": "Kính Thời Không",
+              "url": "kinh_thoi_khong"
+            },
             {
               "kind": "quote",
               "text": "“Đừng soi quá lâu. Người trong gương không bắt chước bạn đâu, hắn chỉ đang đợi đến lượt mình đi ra thôi.”"
