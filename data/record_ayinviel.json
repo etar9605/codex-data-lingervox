@@ -20,7 +20,7 @@
   "lead_en": "Known as the servant who dared to betray the Lord of Lies, Ayinviel is a time wizard renowned for the knowledge of one of the foremost sages of the age and for a fighting style as brutal as it is dazzling.",
   "summary": "Được biết đến như kẻ tôi tớ dám phản bội Chúa Tể Dối Trá, Ayinviel là thuật sĩ thời gian nổi danh với tri thức của một hiền triết bậc nhất đương thời và phong cách chiến đấu tàn bạo mà hoa mỹ.",
   "summary_en": "Known as the servant who dared to betray the Lord of Lies, Ayinviel is a time wizard renowned for the knowledge of one of the foremost sages of the age and for a fighting style as brutal as it is dazzling.",
-  "revision": 4,
+  "revision": 5,
   "relationships": [
     {
       "targetId": "record_illiasviel",
@@ -45,6 +45,12 @@
       "name": "12 hiệp sĩ Vụ Nguyệt",
       "relation": "Kiểm soát",
       "detail": "Từ khi hiệp sĩ Isode chết, ghế hiệp sĩ Vụ Nguyệt số 12 bị bỏ trống. Kẻ nào dám cuồng ngôn bình phẩm ác ý về Isode hoặc dám ngồi vào vị trí hiệp sĩ Vụ Nguyệt số 12 này, Ayinviel sẽ giết sạch cả nhà kẻ đó khiến cho trong suốt 135 năm trị vì của vua Amon Đệ Nhị - Amon Zerbrec, danh tiếng Thuật Sĩ Ma Quỷ của Ayinviel là nỗi sợ của rất nhiều người trong và ngoài Zerbrechens."
+    },
+    {
+      "targetId": "record_kinh_thoi_khong",
+      "name": "Kính Thời Không",
+      "relation": "Pháp bảo",
+      "detail": "Mảnh gương giúp Ayinviel tạo ra hàng trăm phân thân."
     }
   ],
   "sections": [
@@ -171,6 +177,58 @@
           "kind": "paragraph",
           "text": "Ayinviel là một bán tiefling, có mẹ là con người. Xuất thân này khiến hắn bị người người đuổi đánh khi còn nhỏ yếu. Cha Ayin bị mạo hiểm giả do dân làng thuê giết còn mẹ bị dân làng hỏa thiêu vì tội lỗi sinh hạ đứa con của quỷ. Hắn chật vật sống đến 5 tuổi thì được cưu mang bởi Illiasviel khi đó cũng chỉ là một đứa trẻ mồ côi 10 tuổi.\n\nSau này Illiasviel vì để có thể bảo vệ và nuôi sống Ayin nên khi vừa đủ 18 tuổi liền đầu nhập vào quân đội.\n\nAyin là đứa bé ngoan ngoãn hiền lành, dù bị người dân đuổi đánh cũng không oán hận, vì để Illiasviel không phiền lòng, hết lần này đến lần khác cố gắng chung sống hòa thuận với họ. Nếu không cần thiết liền sẽ không ra ngoài chọc phiền toái. Ayin biết vì hắn mà Illiasviel phải chịu không ít bất công trong quân ngũ, vốn là một cô gái, có thể làm quân nhân đã không dễ dàng, cho nên khi những binh lính khác đến tìm hắn đánh đập nhục mạ hoặc sai bảo hắn, hắn đều không phản kháng, chỉ cầu xin bọn họ che chở cho Isode.\n\nKhi Illiasviel thăng cấp, trở nên có tiếng nói hơn một chút trong quân đội liền gửi Ayin đến một thư viện chạy việc vặt, cô biết trường học bình thường kì thị chủng tộc của Ayin, còn Học Viện Hoàng Gia thì quá đắt đỏ, hơn nữa đám con cháu quý tộc ở đó còn khắc nghiệt hơn, Ayin khó mà đi học đàng hoàng. Cô biết Ayin có thiên phú đọc sách, cũng đặc biệt nhanh nhạy với phép thuật, nếu cứ để cậu vùi mặt vào làm mấy việc linh tinh của dân làng sẽ mất đi tương lai.\n\nAyinviel vừa được tiếp xúc với sách vở và phép thuật liền bộc lộ tài năng kinh người, rất nhanh đã trở thành một thuật sĩ được thủ thư ở thư viện coi trọng.\n\nChiến tranh xảy ra, Illiasviel lúc này đã trở thành Isode, hiệp sĩ Vụ Nguyệt thứ 12 cực kỳ có danh vọng, tất nhiên phải ra chiến trường. Còn Ayinviel là một thanh niên 24 tuổi đẹp trai tao nhã, đưa tay nhấc chân đều tỏa ra khí chất hiền giả khiến người khác nể trọng, dù vậy cũng chỉ là một thuật sĩ cấp 5 mà pháp sư hoàng gia thấp nhất cũng là cấp 7, không thể xin đi cùng Isode.\n\nHai năm sau đó, tin báo Isode chết trận gửi về, Ayinviel sụp đổ, Thuật Sĩ Ma Quỷ - Bạo Tạc Vương ra đời.\n\n[...]",
           "text_en": "Ayinviel is a half-tiefling whose mother was human. Because of this origin, he was chased and beaten by everyone when he was small and weak. Ayin's father was killed by adventurers hired by the villagers, while his mother was burned at the stake by the villagers for the crime of giving birth to a devil's child. He struggled to survive until the age of 5, when he was taken in by Illiasviel, who was then herself only a 10-year-old orphan.\n\nLater, in order to protect and provide for Ayin, Illiasviel joined the army as soon as she turned 18.\n\nAyin was a good and gentle child. Even when the townsfolk chased and beat him, he bore no grudge, and so as not to trouble Illiasviel he tried again and again to live in peace with them. Unless it was necessary, he did not go out and invite trouble. Ayin knew that because of him Illiasviel suffered no small amount of injustice in the army, where it was already hard enough for a girl to be a soldier. So when other soldiers came to beat, insult or order him around, he never fought back, and only begged them to look after Isode.\n\nWhen Illiasviel was promoted and gained a little more say in the army, she sent Ayin to run errands at a library. She knew that ordinary schools discriminated against Ayin's race, while the Royal Academy was far too expensive, and the noble children there were harsher still, so Ayin could hardly study there in peace. She knew that Ayin had a gift for reading and was especially quick with magic, and that if she let him bury himself in odd jobs for the villagers, he would lose his future.\n\nAs soon as Ayinviel came into contact with books and magic, he showed astonishing talent, and very quickly became a wizard held in high regard by the librarian.\n\nWar broke out. By then Illiasviel had become Isode, the highly renowned 12th Mistmoon Knight, and naturally had to go to the battlefield. Ayinviel was a handsome and refined young man of 24 whose every gesture carried the air of a sage and earned him the respect of others. Even so, he was only a 5th-level wizard, while the lowest of the royal mages was 7th level, so he could not ask to go with Isode.\n\nTwo years later, news came that Isode had fallen in battle. Ayinviel broke down, and the Demon Wizard - the Blast King - was born.\n\n[...]"
+        }
+      ]
+    },
+    {
+      "id": "ayin_va_chiec_guong",
+      "title": "Ayinviel và chiếc gương",
+      "title_en": "Ayinviel and the Mirror",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Chính [[record_kinh_thoi_khong|Kính Thời Không]] đã giúp Ayinviel tạo ra hàng trăm phân thân hoàn hảo mà không tiêu hao nhiều sinh lực nguyên thần. Hắn không cần tạo ra ai cả. Hắn chỉ gọi, và những ngày cũ của hắn lần lượt cất tiếng trả lời.",
+          "text_en": "It was the [[record_kinh_thoi_khong|Chronos Mirror]] that let Ayinviel create hundreds of perfect doubles without spending much of his own life force. He has no need to create anyone. He only calls, and one by one his old days answer."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Hồi còn chạy việc ở thư viện, Ayinviel từng thấy một mảnh gương nằm lẫn trong đồ đạc của ông thủ thư. Cậu thiếu niên tò mò ngó vào soi, rồi rời đi và chẳng có ấn tượng gì, như chưa bao giờ nhìn thấy.",
+          "text_en": "Back when he was still running errands at the library, Ayinviel once saw a shard of mirror lying among the librarian's belongings. The curious boy peered into it, then walked away with no impression of it at all, as if he had never seen it."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nhiều năm sau, khi mảnh gương đã ở trong tay, hắn chỉ nhìn qua là hiểu: thứ này giữ được hiện tại, mà không gọi lại được những ngày đã qua.",
+          "text_en": "Many years later, when the shard was finally in his hands, one glance was enough for him to understand: this thing can hold the present, but it cannot call back the days already gone."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Kẻ khác có lẽ sẽ soi suốt đêm, sẽ cầu xin, sẽ chờ. Hắn thì không, vì hắn đã biết trước câu trả lời. Hắn có thể nhân mình lên hàng trăm lần, mà không tạo nổi một hình bóng của người mà hắn thương nhất, dù chỉ lờ mờ.",
+          "text_en": "Someone else might have gazed into it all night, might have begged, might have waited. He did not, because he already knew the answer. He can multiply himself hundreds of times over, yet he cannot make a single likeness of the one he loves most, not even a faint one."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Thông minh quá đôi khi cũng không phải chuyện tốt, hắn không thể tự lừa chính mình.",
+          "text_en": "Being too clever is not always a blessing: he cannot deceive himself."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Từ đó hắn có hàng trăm phân thân, mỗi kẻ là hắn của một ngày khác nhau. Kẻ trẻ nhất là một thiếu niên, tay còn dính bụi sách. Nhìn thấy cậu, hắn mới biết mình đã gặp chiếc gương này từ rất lâu rồi.",
+          "text_en": "From then on he had hundreds of doubles, each of them himself from a different day. The youngest is a boy with book dust still on his hands. Only when he saw the boy did he learn that he had met this mirror long ago."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ayinviel có thể gọi phân thân với ký ức dài ngắn tùy ý. Nhưng ký ức càng ngắn thì phân thân càng kém ổn định, nên trừ khi cần hy sinh phân thân, hắn không gọi phân thân có ký ức ngắn hơn một ngày.",
+          "text_en": "Ayinviel can call doubles whose memories are as long or as short as he likes. But the shorter the memory, the less stable the double, so unless he needs to sacrifice one, he does not call a double with less than a day of memory."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Chúng trò chuyện thay hắn, chiến đấu thay hắn, cười thay hắn. Chỉ có một kẻ hắn chưa từng dám gọi: kẻ giữ ký ức cuối cùng về cô. Chỉ cần hỏi, kẻ ấy sẽ kể. Nhưng hắn sợ phải nghe về cô như nghe chuyện của một người xa lạ.",
+          "text_en": "They talk in his place, fight in his place, smile in his place. There is only one he has never dared to call: the one who keeps his last memory of her. He would only have to ask, and that one would tell him. But he is afraid of hearing about her as if she were a stranger."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Có lẽ vì vậy mà phần ký ức ấm áp duy nhất, hắn không dám để trong đầu. Hắn cất nó vào một [[record_nhan_ao_anh|chiếc nhẫn bạc]].",
+          "text_en": "Perhaps that is why he does not dare to keep his only warm memories in his head. He put them away in a [[record_nhan_ao_anh|silver ring]]."
         }
       ]
     }
