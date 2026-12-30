@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.76_1798658440930",
-  "toVersion": "2.1.76",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.76",
+  "packageId": "wu_github_v2.1.77_1798658762315",
+  "toVersion": "2.1.77",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.77",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-30T19:20:40.930Z",
+  "createdAt": "2026-12-30T19:26:02.315Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -4964,13 +4964,18 @@
       "aliases": [],
       "lead": "",
       "summary": "",
-      "revision": 1,
+      "revision": 2,
       "relationships": [],
       "sections": [
         {
           "id": "mo_ta",
           "title": "",
           "blocks": [
+            {
+              "kind": "image",
+              "text": "Tờ ghi chú số 12",
+              "url": "to_ghi_chu_so_12"
+            },
             {
               "kind": "paragraph",
               "text": "*Tờ ghi chú được tìm thấy giữa những trang sách của cuốn Lý luận thời gian vuông góc. Giấy cũ, thoảng hương trà, chữ viết như vẽ đồng cỏ.*"
