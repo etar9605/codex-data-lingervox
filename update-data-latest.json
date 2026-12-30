@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.81_1798664776175",
-  "toVersion": "2.1.81",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.81",
+  "packageId": "wu_github_v2.1.82_1798664976346",
+  "toVersion": "2.1.82",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.82",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-30T21:06:16.175Z",
+  "createdAt": "2026-12-30T21:09:36.346Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -4816,14 +4816,17 @@
       "operation": "update",
       "recordId": "record_thanh_kiem_rung_mua",
       "title": "Thanh kiếm rừng mưa",
+      "title_en": "The Rainforest Sword",
       "subtitle": "Người Đếm Bước Trong Mưa",
+      "subtitle_en": "The Girl Who Counted Steps in the Rain",
       "category": "lore",
       "categoryName": "Tri Thức",
       "typeLabel": "RECORD · LORE",
       "aliases": [],
       "lead": "Truyền thuyết dân gian xứ Tikva về một nữ dũng giả và thanh kiếm của cô ấy, một thanh kiếm luôn tìm mọi cách để trở về rừng mưa nơi cô ấy đã dừng bước.",
+      "lead_en": "A folk legend of Tikva about a heroine and her sword, a sword that always finds some way back to the rainforest where her steps came to rest.",
       "summary": "",
-      "revision": 2,
+      "revision": 3,
       "relationships": [],
       "sections": [
         {
@@ -4832,15 +4835,18 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Ở rừng mưa Tikva, người ta kể rằng Neria từng một mình chém ngã ba trăm kỵ binh."
+              "text": "Ở rừng mưa Tikva, người ta kể rằng Neria từng một mình chém ngã ba trăm kỵ binh.",
+              "text_en": "In the rainforest of Tikva, they say that Neria once cut down three hundred horsemen all alone."
             },
             {
               "kind": "paragraph",
-              "text": "Cuốn sổ mục nát của trạm gác cũ thì chỉ ghi: *“Mưa chín đêm. Một cô gái hái nấm đưa bốn mươi mốt người ra khỏi rừng. Quên hỏi tên.”*"
+              "text": "Cuốn sổ mục nát của trạm gác cũ thì chỉ ghi: *“Mưa chín đêm. Một cô gái hái nấm đưa bốn mươi mốt người ra khỏi rừng. Quên hỏi tên.”*",
+              "text_en": "The rotting ledger of the old watch post says only: *“Nine nights of rain. A mushroom girl brought forty-one people out of the forest. Forgot to ask her name.”*"
             },
             {
               "kind": "paragraph",
-              "text": "Chuyện thật nằm giữa hai điều ấy."
+              "text": "Chuyện thật nằm giữa hai điều ấy.",
+              "text_en": "The truth lies somewhere between the two."
             }
           ]
         },
@@ -4850,29 +4856,36 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Neria hái nấm để sống, và cô sợ bóng tối."
+              "text": "Neria hái nấm để sống, và cô sợ bóng tối.",
+              "text_en": "Neria gathered mushrooms for a living, and she was afraid of the dark."
             },
             {
               "kind": "paragraph",
-              "text": "Năm cô mười sáu, chị gái Maren vào rừng lúc chiều rồi không về. Neria xách đèn chạy theo, vừa chạy vừa đếm bước cho đỡ sợ. Đến bước thứ một trăm, mưa dập tắt đèn. Cô nghe tiếng chị gọi, xa lắm, nhưng còn nghe được."
+              "text": "Năm cô mười sáu, chị gái Maren vào rừng lúc chiều rồi không về. Neria xách đèn chạy theo, vừa chạy vừa đếm bước cho đỡ sợ. Đến bước thứ một trăm, mưa dập tắt đèn. Cô nghe tiếng chị gọi, xa lắm, nhưng còn nghe được.",
+              "text_en": "The year she was sixteen, her older sister Maren went into the forest late one afternoon and did not come home. Neria ran after her with a lantern, counting her steps to keep the fear down. At the hundredth step, the rain put the lantern out. She could hear her sister calling, very far away, but still there to be heard."
             },
             {
               "kind": "paragraph",
-              "text": "Và cô quay về."
+              "text": "Và cô quay về.",
+              "text_en": "And she turned back."
             },
             {
               "kind": "paragraph",
-              "text": "Không ai trách cô. Mẹ chỉ lặng lẽ dọn thêm một cái bát mỗi bữa, suốt nhiều năm. Giá mà có ai trách, có lẽ cô đã dễ thở hơn."
+              "text": "Không ai trách cô. Mẹ chỉ lặng lẽ dọn thêm một cái bát mỗi bữa, suốt nhiều năm. Giá mà có ai trách, có lẽ cô đã dễ thở hơn.",
+              "text_en": "No one blamed her. Her mother only set out one extra bowl at every meal, without a word, for years. Had anyone blamed her, perhaps it would have been easier to breathe."
             },
             {
               "kind": "paragraph",
-              "text": "Từ đó, cứ đêm mưa, Neria lại ra bìa rừng. Cô đi một trăm bước, rồi thêm một bước nữa, rồi về. Đêm sau, thêm một bước nữa."
+              "text": "Từ đó, cứ đêm mưa, Neria lại ra bìa rừng. Cô đi một trăm bước, rồi thêm một bước nữa, rồi về. Đêm sau, thêm một bước nữa.",
+              "text_en": "From then on, every night it rained, Neria went back to the edge of the forest. She walked a hundred steps, then one step more, then went home. The next night, one step more."
             },
             {
               "kind": "paragraph",
-              "text": "Nhờ thế cô biết một điều cả làng không biết: khi mưa xuống, nấm trong rừng sẽ sáng, và chúng chỉ mọc ở nơi từng có người đi qua. Như thể khu rừng cũng đang cố nhớ."
+              "text": "Nhờ thế cô biết một điều cả làng không biết: khi mưa xuống, nấm trong rừng sẽ sáng, và chúng chỉ mọc ở nơi từng có người đi qua. Như thể khu rừng cũng đang cố nhớ.",
+              "text_en": "That was how she learned something no one else in the village knew: when the rain comes down, the mushrooms in the forest begin to glow, and they grow only where someone has walked before. As though the forest, too, were trying to remember."
             }
-          ]
+          ],
+          "title_en": "I."
         },
         {
           "id": "sec_thanh_kiem_rung_mua_2",
@@ -4880,61 +4893,76 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Ba năm sau, chiến tranh tới Tikva. Hồi ấy chưa ai gọi vùng đất này là Zerbrechens. Người ta chỉ gọi tên lãnh chúa của mình, và cứ qua một con sông là lại thành kẻ thù."
+              "text": "Ba năm sau, chiến tranh tới Tikva. Hồi ấy chưa ai gọi vùng đất này là Zerbrechens. Người ta chỉ gọi tên lãnh chúa của mình, và cứ qua một con sông là lại thành kẻ thù.",
+              "text_en": "Three years later, war came to Tikva. No one called this land Zerbrechens then. People knew only the name of their own lord, and across every river lived an enemy."
             },
             {
               "kind": "paragraph",
-              "text": "Dân chạy loạn trốn vào rừng, rồi lính bại trận của cả hai phe. Đêm đêm, từ trong màn mưa vọng ra tiếng người gọi nhau. Mỗi đêm lại ít đi một chút."
+              "text": "Dân chạy loạn trốn vào rừng, rồi lính bại trận của cả hai phe. Đêm đêm, từ trong màn mưa vọng ra tiếng người gọi nhau. Mỗi đêm lại ít đi một chút.",
+              "text_en": "Villagers fled into the forest, and after them the beaten soldiers of both sides. Night after night, voices called to one another from behind the rain. Each night there were a few less."
             },
             {
               "kind": "paragraph",
-              "text": "Đêm ấy, có một người phụ nữ vào trú dưới hiên nhà Neria. Vai để trần giữa trời lạnh, tấm áo choàng đỏ rách gần hết. Bên cạnh là một bó kiếm cũ đủ kiểu, như nhặt từ nhiều chiến trường khác nhau. Cô ta rút bừa một thanh ra mài, nghe tiếng gọi trong rừng, rất lâu không nói gì."
+              "text": "Đêm ấy, có một người phụ nữ vào trú dưới hiên nhà Neria. Vai để trần giữa trời lạnh, tấm áo choàng đỏ rách gần hết. Bên cạnh là một bó kiếm cũ đủ kiểu, như nhặt từ nhiều chiến trường khác nhau. Cô ta rút bừa một thanh ra mài, nghe tiếng gọi trong rừng, rất lâu không nói gì.",
+              "text_en": "One such night, a woman took shelter under the eaves of Neria's house. Her shoulders were bare in the cold, and most of her red cloak had been torn away. Beside her lay a bundle of old swords of every make, as if picked up from many different battlefields. She drew one at random and began to sharpen it, listening to the voices in the forest, and for a long while she said nothing."
             },
             {
               "kind": "paragraph",
-              "text": "“Ngươi biết đường trong đó.”"
+              "text": "“Ngươi biết đường trong đó.”",
+              "text_en": "“You know the way in there.”"
             },
             {
               "kind": "paragraph",
-              "text": "“Tôi biết chín trăm bước,” Neria đáp. “Sau đó thì không.”"
+              "text": "“Tôi biết chín trăm bước,” Neria đáp. “Sau đó thì không.”",
+              "text_en": "“I know nine hundred steps of it,” Neria said. “After that, I don't.”"
             },
             {
               "kind": "paragraph",
-              "text": "“Vậy sao còn đứng đây?”"
+              "text": "“Vậy sao còn đứng đây?”",
+              "text_en": "“Then why are you still standing here?”"
             },
             {
               "kind": "paragraph",
-              "text": "“Tôi sợ.”"
+              "text": "“Tôi sợ.”",
+              "text_en": "“I'm afraid.”"
             },
             {
               "kind": "paragraph",
-              "text": "Neria chờ một tiếng cười khinh. Nhưng người phụ nữ chỉ gật đầu, như vừa nghe một câu trả lời đúng."
+              "text": "Neria chờ một tiếng cười khinh. Nhưng người phụ nữ chỉ gật đầu, như vừa nghe một câu trả lời đúng.",
+              "text_en": "Neria waited for a scornful laugh. But the woman only nodded, as if she had just heard the right answer."
             },
             {
               "kind": "paragraph",
-              "text": "“Sợ là tốt. Kẻ không biết sợ thường không đưa được ai về.” Cô ta xé một dải áo choàng, kéo tay Neria lại, buộc một nút thật chặt. “Buộc cho từng người. Buộc cả lên cành cây, chỗ nào ngươi đã đi qua. Trong bóng tối, người ta không cần thấy đường. Người ta cần biết đã có ai đó đi trước mình.”"
+              "text": "“Sợ là tốt. Kẻ không biết sợ thường không đưa được ai về.” Cô ta xé một dải áo choàng, kéo tay Neria lại, buộc một nút thật chặt. “Buộc cho từng người. Buộc cả lên cành cây, chỗ nào ngươi đã đi qua. Trong bóng tối, người ta không cần thấy đường. Người ta cần biết đã có ai đó đi trước mình.”",
+              "text_en": "“Good. Those who don't know fear seldom bring anyone home.” She tore a strip from her cloak, pulled Neria's hand toward her, and tied it in a very tight knot. “Tie one on each of them. Tie them to the branches too, wherever you have passed. In the dark, people don't need to see the road. They need to know that someone has walked it before them.”"
             },
             {
               "kind": "paragraph",
-              "text": "Cô ta nhìn mảnh vải trên tay, giọng thấp xuống."
+              "text": "Cô ta nhìn mảnh vải trên tay, giọng thấp xuống.",
+              "text_en": "She looked down at the cloth in her hand, and her voice dropped."
             },
             {
               "kind": "paragraph",
-              "text": "“Trước đây ta chỉ dùng nó để đắp cho người ta thôi. Buộc thì hơn.”"
+              "text": "“Trước đây ta chỉ dùng nó để đắp cho người ta thôi. Buộc thì hơn.”",
+              "text_en": "“Until now I have only ever used it to cover people. Tying is better.”"
             },
             {
               "kind": "paragraph",
-              "text": "Sáng ra, hiên nhà trống không. Phần áo choàng còn lại được gấp vụng về trên bậc cửa. Cạnh đó, thanh kiếm mài dở đêm qua cắm xuống đất. Nó chẳng có gì đặc biệt, trừ mấy chữ mới khắc trên lưỡi, xấu đến nỗi không ai trong làng đọc nổi."
+              "text": "Sáng ra, hiên nhà trống không. Phần áo choàng còn lại được gấp vụng về trên bậc cửa. Cạnh đó, thanh kiếm mài dở đêm qua cắm xuống đất. Nó chẳng có gì đặc biệt, trừ mấy chữ mới khắc trên lưỡi, xấu đến nỗi không ai trong làng đọc nổi.",
+              "text_en": "By morning there was no one under the eaves. What was left of the cloak lay clumsily folded on the doorstep. Beside it, the sword from the night before stood planted in the ground, only half sharpened. There was nothing special about it, except for a few words freshly carved into the blade, in a hand so ugly that no one in the village could read them."
             },
             {
               "kind": "paragraph",
-              "text": "Neria nhìn mãi, chỉ đoán được chữ cuối cùng. Hình như là tên cô."
+              "text": "Neria nhìn mãi, chỉ đoán được chữ cuối cùng. Hình như là tên cô.",
+              "text_en": "Neria looked for a long time and could guess only the last word. It seemed to be her name."
             },
             {
               "kind": "paragraph",
-              "text": "Mà đêm qua, cô chưa hề nói tên mình."
+              "text": "Mà đêm qua, cô chưa hề nói tên mình.",
+              "text_en": "But she had never told the woman her name."
             }
-          ]
+          ],
+          "title_en": "II."
         },
         {
           "id": "sec_thanh_kiem_rung_mua_3",
@@ -4942,29 +4970,36 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Neria không biết dùng kiếm. Cô dùng nó phát dây leo, dò bùn, và chống khi chân không còn đứng vững."
+              "text": "Neria không biết dùng kiếm. Cô dùng nó phát dây leo, dò bùn, và chống khi chân không còn đứng vững.",
+              "text_en": "Neria did not know how to use a sword. She used it to cut through vines, to test the mud, and to lean on when her legs would no longer hold her."
             },
             {
               "kind": "paragraph",
-              "text": "Đêm đầu tiên, cô bước qua bước thứ chín trăm. Chân cô run đến mức phải đếm thành tiếng."
+              "text": "Đêm đầu tiên, cô bước qua bước thứ chín trăm. Chân cô run đến mức phải đếm thành tiếng.",
+              "text_en": "On the first night, she went past the nine hundredth step. Her legs shook so badly that she had to count out loud."
             },
             {
               "kind": "paragraph",
-              "text": "*Chín trăm lẻ một.*"
+              "text": "*Chín trăm lẻ một.*",
+              "text_en": "*Nine hundred and one.*"
             },
             {
               "kind": "paragraph",
-              "text": "Cô tìm thấy một bà cụ và hai đứa trẻ. Đêm sau là một người lính mất giày. Đêm sau nữa là hai kẻ thù đang ôm nhau cho khỏi chết cóng. Cô buộc vải đỏ vào cổ tay từng người, và không hỏi ai thuộc phe nào."
+              "text": "Cô tìm thấy một bà cụ và hai đứa trẻ. Đêm sau là một người lính mất giày. Đêm sau nữa là hai kẻ thù đang ôm nhau cho khỏi chết cóng. Cô buộc vải đỏ vào cổ tay từng người, và không hỏi ai thuộc phe nào.",
+              "text_en": "She found an old woman and two children. The next night, a soldier who had lost his boots. The night after that, two enemies holding on to each other so as not to freeze to death. She tied red cloth around every wrist, and never asked anyone which side they were on."
             },
             {
               "kind": "paragraph",
-              "text": "“Đi theo tiếng tôi đếm,” cô nói. “Còn nghe tôi đếm là còn đường về.”"
+              "text": "“Đi theo tiếng tôi đếm,” cô nói. “Còn nghe tôi đếm là còn đường về.”",
+              "text_en": "“Follow the sound of my counting,” she told them. “As long as you can hear me count, there is still a way home.”"
             },
             {
               "kind": "paragraph",
-              "text": "Có người không qua khỏi trên lưng cô. Cô vẫn cõng họ ra, vẫn buộc vải, vẫn đếm cho đến bước cuối cùng."
+              "text": "Có người không qua khỏi trên lưng cô. Cô vẫn cõng họ ra, vẫn buộc vải, vẫn đếm cho đến bước cuối cùng.",
+              "text_en": "Some of them died on her back. She carried them out all the same, tied the cloth all the same, and kept counting until the very last step."
             }
-          ]
+          ],
+          "title_en": "III."
         },
         {
           "id": "sec_thanh_kiem_rung_mua_4",
@@ -4972,37 +5007,46 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Đêm thứ chín, khi cô dẫn những người sau cùng ra tới bìa rừng, kỵ binh đã đứng chờ."
+              "text": "Đêm thứ chín, khi cô dẫn những người sau cùng ra tới bìa rừng, kỵ binh đã đứng chờ.",
+              "text_en": "On the ninth night, when she led the last of them to the edge of the forest, the horsemen were already waiting."
             },
             {
               "kind": "paragraph",
-              "text": "Viên chỉ huy đòi giao nộp lính địch. Sau lưng Neria, không ai còn sức chạy. Cô cắm kiếm xuống đất, không phải để thách thức, mà vì nếu không vịn vào nó, cô sẽ ngã."
+              "text": "Viên chỉ huy đòi giao nộp lính địch. Sau lưng Neria, không ai còn sức chạy. Cô cắm kiếm xuống đất, không phải để thách thức, mà vì nếu không vịn vào nó, cô sẽ ngã.",
+              "text_en": "Their commander demanded that the enemy soldiers be handed over. Behind Neria, no one had the strength left to run. She drove the sword into the ground, not as a challenge, but because without it to hold on to, she would have fallen."
             },
             {
               "kind": "paragraph",
-              "text": "“Trong này cũng có người của ông,” cô nói. “Tôi không nhớ ai với ai nữa. Tôi chỉ nhớ có bốn mươi mốt người.”"
+              "text": "“Trong này cũng có người của ông,” cô nói. “Tôi không nhớ ai với ai nữa. Tôi chỉ nhớ có bốn mươi mốt người.”",
+              "text_en": "“Some of these are your people too,” she said. “I no longer remember who belongs to whom. I only remember that there are forty-one of them.”"
             },
             {
               "kind": "paragraph",
-              "text": "Không ai lên tiếng."
+              "text": "Không ai lên tiếng.",
+              "text_en": "No one spoke."
             },
             {
               "kind": "paragraph",
-              "text": "“Và trong rừng vẫn còn một người đang gọi. Nếu ông muốn giết tôi, xin đợi tôi đón cậu ấy ra đã.”"
+              "text": "“Và trong rừng vẫn còn một người đang gọi. Nếu ông muốn giết tôi, xin đợi tôi đón cậu ấy ra đã.”",
+              "text_en": "“And there is still someone in the forest, calling. If you mean to kill me, please wait until I have brought him out.”"
             },
             {
               "kind": "paragraph",
-              "text": "Mưa rơi trên giáp sắt. Rất lâu sau, viên chỉ huy xuống ngựa. Khi cất lời, giọng ông không còn là giọng của một người chỉ huy."
+              "text": "Mưa rơi trên giáp sắt. Rất lâu sau, viên chỉ huy xuống ngựa. Khi cất lời, giọng ông không còn là giọng của một người chỉ huy.",
+              "text_en": "Rain fell on iron armor. After a very long time, the commander got down from his horse. When he spoke, his voice was no longer a commander's voice."
             },
             {
               "kind": "paragraph",
-              "text": "“Em trai tôi tên là Tobin. Nó mười bảy tuổi.”"
+              "text": "“Em trai tôi tên là Tobin. Nó mười bảy tuổi.”",
+              "text_en": "“My little brother's name is Tobin. He is seventeen.”"
             },
             {
               "kind": "paragraph",
-              "text": "Neria gật đầu. Cô nhổ thanh kiếm lên, chống nó mà quay người đi vào rừng."
+              "text": "Neria gật đầu. Cô nhổ thanh kiếm lên, chống nó mà quay người đi vào rừng.",
+              "text_en": "Neria nodded. She pulled the sword from the ground and, leaning on it, turned and walked back into the forest."
             }
-          ]
+          ],
+          "title_en": "IV."
         },
         {
           "id": "sec_thanh_kiem_rung_mua_5",
@@ -5010,41 +5054,51 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Gần sáng, Tobin bước ra, một mình, cổ tay buộc dải vải đỏ cuối cùng."
+              "text": "Gần sáng, Tobin bước ra, một mình, cổ tay buộc dải vải đỏ cuối cùng.",
+              "text_en": "Near dawn, Tobin came out, alone, the last strip of red cloth tied around his wrist."
             },
             {
               "kind": "paragraph",
-              "text": "Cậu kể rằng họ đã đi gần tới nơi thì cô dừng lại. Bên gốc cây già có một cây nấm nhỏ, sáng hơn mọi cây nấm khác. Cô quỳ xuống trước nó, thật lâu, như người về nhà muộn mà không biết phải xin lỗi thế nào."
+              "text": "Cậu kể rằng họ đã đi gần tới nơi thì cô dừng lại. Bên gốc cây già có một cây nấm nhỏ, sáng hơn mọi cây nấm khác. Cô quỳ xuống trước nó, thật lâu, như người về nhà muộn mà không biết phải xin lỗi thế nào.",
+              "text_en": "He said they had almost reached the edge when she stopped. At the foot of an old tree grew one small mushroom, brighter than all the others. She knelt before it for a long time, like someone who has come home late and does not know how to say sorry."
             },
             {
               "kind": "paragraph",
-              "text": "Rồi cô bảo cậu cứ đi tiếp, đường thẳng rồi, không lạc được đâu."
+              "text": "Rồi cô bảo cậu cứ đi tiếp, đường thẳng rồi, không lạc được đâu.",
+              "text_en": "Then she told him to go on ahead. The way was straight from there; he could not get lost."
             },
             {
               "kind": "paragraph",
-              "text": "“Còn chị?”"
+              "text": "“Còn chị?”",
+              "text_en": "“What about you?”"
             },
             {
               "kind": "paragraph",
-              "text": "Cô mỉm cười. Nụ cười mà đến tận khi già, Tobin vẫn chưa thấy ai cười nhẹ nhõm đến thế."
+              "text": "Cô mỉm cười. Đến tận khi già, Tobin vẫn chưa gặp lại nụ cười nào nhẹ nhõm đến thế.",
+              "text_en": "She smiled. Even when he was an old man, Tobin had never again seen a smile so light."
             },
             {
               "kind": "paragraph",
-              "text": "“Tôi từng quay về một lần rồi.”"
+              "text": "“Tôi từng quay về một lần rồi.”",
+              "text_en": "“I turned back once already.”"
             },
             {
               "kind": "paragraph",
-              "text": "Cậu bước đi, và nghe tiếng đếm vang lên sau lưng, đều đặn, cho đến khi ra tới ánh sáng."
+              "text": "Cậu bước đi, và nghe tiếng đếm vang lên sau lưng, đều đặn, cho đến khi ra tới ánh sáng.",
+              "text_en": "He walked on, and heard the counting rise behind him, steady and even, until he came out into the light."
             },
             {
               "kind": "paragraph",
-              "text": "Người ta tìm cô suốt một mùa mưa. Cuối cùng, họ chỉ tìm thấy thanh kiếm, cắm giữa rừng sâu, ở nơi chưa ai từng đi tới."
+              "text": "Người ta tìm cô suốt một mùa mưa. Cuối cùng, họ chỉ tìm thấy thanh kiếm, cắm giữa rừng sâu, ở nơi chưa ai từng đi tới.",
+              "text_en": "They searched for her for a whole rainy season. In the end they found only the sword, standing deep in the forest, in a place where no one had ever been."
             },
             {
               "kind": "paragraph",
-              "text": "Mưa Tikva dai dẳng, hoa chưa kịp nở đã nát. Vậy mà quanh lưỡi kiếm ấy, hoa nở kín mặt đất."
+              "text": "Mưa Tikva dai dẳng, hoa chưa kịp nở đã nát. Vậy mà quanh lưỡi kiếm ấy, hoa nở kín mặt đất.",
+              "text_en": "The rain of Tikva never lets up, and flowers there are beaten to pieces before they can open. Yet all around that blade, the ground was covered in bloom."
             }
-          ]
+          ],
+          "title_en": "V."
         },
         {
           "id": "sec_thanh_kiem_rung_mua_6",
@@ -5052,33 +5106,41 @@
           "blocks": [
             {
               "kind": "paragraph",
-              "text": "Những người sống sót trở về đều buộc dải vải của mình lên cành cây trước nhà. Người nào không qua khỏi thì người thân buộc thay. Vải bạc màu dần, rồi mục, như mọi thứ trên đời."
+              "text": "Những người sống sót trở về đều buộc dải vải của mình lên cành cây trước nhà. Người nào không qua khỏi thì người thân buộc thay. Vải bạc màu dần, rồi mục, như mọi thứ trên đời.",
+              "text_en": "Those who lived went home and tied their strips of cloth to the trees before their doors. For those who had not, their families tied the cloth instead. The red faded little by little, then rotted away, like everything else in this world."
             },
             {
               "kind": "paragraph",
-              "text": "Họ về những ngôi nhà ở hai bên chiến tuyến. Nhiều đời sau, khi chiến tuyến không còn nữa, con cháu họ mới nhận ra nhà nào cũng có một cái cây như thế."
+              "text": "Họ về những ngôi nhà ở hai bên chiến tuyến. Nhiều đời sau, khi chiến tuyến không còn nữa, con cháu họ mới nhận ra nhà nào cũng có một cái cây như thế.",
+              "text_en": "They had gone home to houses on both sides of the battle line. Many generations later, when the line was no longer there, their descendants came to see that every house had a tree like that."
             },
             {
               "kind": "paragraph",
-              "text": "Nhưng những dải vải trong rừng Tikva thì vẫn đỏ. Người làng này nghĩ người làng kia thay. Người làng kia cũng nghĩ vậy."
+              "text": "Nhưng những dải vải trong rừng Tikva thì vẫn đỏ. Người làng này nghĩ người làng kia thay. Người làng kia cũng nghĩ vậy.",
+              "text_en": "But the strips of cloth in the forest of Tikva are still red. The people of one village think the people of the other replace them. The people of the other think the same."
             },
             {
               "kind": "paragraph",
-              "text": "Đã có người nhổ thanh kiếm lên mang đi. Người thì bán, người thì giữ làm của gia truyền. Nhưng rồi một đêm mưa nào đó, họ tỉnh dậy và thấy chỗ treo kiếm trống không."
+              "text": "Đã có người nhổ thanh kiếm lên mang đi. Người thì bán, người thì giữ làm của gia truyền. Nhưng rồi một đêm mưa nào đó, họ tỉnh dậy và thấy chỗ treo kiếm trống không.",
+              "text_en": "There have been those who pulled up the sword and carried it off. Some sold it; some kept it as an heirloom. Then, one rainy night or another, they would wake to find the place where it had hung empty."
             },
             {
               "kind": "paragraph",
-              "text": "Giữa rừng Tikva, hoa lại nở quanh lưỡi kiếm. Không ai hái."
+              "text": "Giữa rừng Tikva, hoa lại nở quanh lưỡi kiếm. Không ai hái.",
+              "text_en": "Deep in Tikva, flowers bloom around the blade again. No one picks them."
             },
             {
               "kind": "paragraph",
-              "text": "Còn trẻ con đi lạc ở Tikva bao giờ cũng tìm được đường về. Hỏi làm sao ra được, đứa nào cũng kể giống nhau: trời mưa, nấm sáng lên từng cây một, cách nhau đúng một bước chân."
+              "text": "Còn trẻ con đi lạc ở Tikva bao giờ cũng tìm được đường về. Hỏi làm sao ra được, đứa nào cũng kể giống nhau: trời mưa, nấm sáng lên từng cây một, cách nhau đúng một bước chân.",
+              "text_en": "And children who lose their way in Tikva always find the way home. Ask them how, and every one of them tells it the same: it was raining, and the mushrooms lit up one by one, exactly one step apart."
             },
             {
               "kind": "paragraph",
-              "text": "Và ở đâu đó phía trước, có ai đang đếm."
+              "text": "Và ở đâu đó phía trước, có ai đang đếm.",
+              "text_en": "And somewhere up ahead, someone was counting."
             }
-          ]
+          ],
+          "title_en": "VI."
         }
       ]
     },
