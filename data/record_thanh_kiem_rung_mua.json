@@ -12,7 +12,7 @@
   "lead": "Truyền thuyết dân gian xứ Tikva về một nữ dũng giả và thanh kiếm của cô ấy, một thanh kiếm luôn tìm mọi cách để trở về rừng mưa nơi cô ấy đã dừng bước.",
   "lead_en": "A folk legend of Tikva about a heroine and her sword, a sword that always finds some way back to the rainforest where her steps came to rest.",
   "summary": "",
-  "revision": 3,
+  "revision": 4,
   "relationships": [],
   "sections": [
     {
@@ -260,13 +260,18 @@
         },
         {
           "kind": "paragraph",
-          "text": "Cô mỉm cười. Đến tận khi già, Tobin vẫn chưa gặp lại nụ cười nào nhẹ nhõm đến thế.",
-          "text_en": "She smiled. Even when he was an old man, Tobin had never again seen a smile so light."
+          "text": "Cô mỉm cười.",
+          "text_en": "She smiled."
         },
         {
           "kind": "paragraph",
           "text": "“Tôi từng quay về một lần rồi.”",
           "text_en": "“I turned back once already.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Đến tận khi già, Tobin vẫn chưa gặp lại nụ cười nào nhẹ nhõm đến thế.",
+          "text_en": "Even when he was an old man, Tobin had never again seen a smile so light."
         },
         {
           "kind": "paragraph",
