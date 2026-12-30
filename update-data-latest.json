@@ -1,10 +1,10 @@
 {
   "format": "lingervox-world-update",
-  "packageId": "wu_github_v2.1.75_1798624675049",
-  "toVersion": "2.1.75",
-  "title": "Bản Cập Nhật Điển Tịch v2.1.75",
+  "packageId": "wu_github_v2.1.76_1798658440930",
+  "toVersion": "2.1.76",
+  "title": "Bản Cập Nhật Điển Tịch v2.1.76",
   "description": "Cập nhật dữ liệu Điển tịch từ GitHub",
-  "createdAt": "2026-12-30T09:57:55.049Z",
+  "createdAt": "2026-12-30T19:20:40.930Z",
   "signature": "LVX-AUTO-GEN-SIG",
   "checksum": "auto",
   "changes": [
@@ -4948,6 +4948,36 @@
             {
               "kind": "paragraph",
               "text": "Tiểu thuyết tình yêu thiếu nữ, bên trong ghi chép những câu chuyện của những nhân vật kỳ lạ. Với những người không thích đọc sách, chúng đều là những câu chuyện lãng mạn dài dòng và quái gở.\n\nKhi đọc nó, chỉ mình bạn có thể nhìn thấy những chuyện xảy ra trong đó dưới dạng hình ảnh.\n\nRoll một Intelligence Check, DC 13. Nếu thành công, bạn làm chủ được cuốn sách, bạn có thể thay đổi cốt truyện trong cuốn sách, viết những câu chuyện mới theo ý muốn, mọi thứ bạn ghi vào trong những trang giấy trắng phía sau đều sẽ biến thành ảo ảnh có thể nhìn thấy được. Nếu thất bại cuốn sách sẽ tan biến.\n\nIntelligence lớn hơn 16, bạn có thể cho phép người khác cũng nhìn thấy những gì bạn thấy trong sách."
+            }
+          ]
+        }
+      ],
+      "operation": "update"
+    },
+    {
+      "recordId": "record_to_ghi_chu_so_12",
+      "title": "Tờ ghi chú số 12",
+      "subtitle": "",
+      "category": "items",
+      "categoryName": "Vật Phẩm",
+      "typeLabel": "RECORD · ITEM",
+      "aliases": [],
+      "lead": "",
+      "summary": "",
+      "revision": 1,
+      "relationships": [],
+      "sections": [
+        {
+          "id": "mo_ta",
+          "title": "",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "*Tờ ghi chú được tìm thấy giữa những trang sách của cuốn Lý luận thời gian vuông góc. Giấy cũ, thoảng hương trà, chữ viết như vẽ đồng cỏ.*"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Sách nói thời gian ở đâu cũng trôi như nhau, không chừa một nơi nào. Ta đã thử.\n\nTa thắp một cây nến, cầm trên tay mà soi gương. Đợi nến cháy hết, sáp nguội thành vũng ở chân đèn, ta mới gọi kẻ trong gương bước ra ngoài.\n\nNgọn lửa vẫn còn ấm. Trên tay hắn, cây nến vẫn còn dài.\n\nCùng một cây nến, cùng một người, cùng một căn phòng. Nếu thời gian đi qua tất cả những khoảng bằng nhau, thì quãng cháy của cây nến kia đã đi đâu mất rồi?\n\nTa không làm thời gian dừng lại. Ngoài cửa sổ, trời vẫn sáng dần lên.\n\nVậy là cuốn sách đã sai, ở ít nhất một thời điểm. Nhưng chưa đủ để chứng minh...\n\n[...]"
             }
           ]
         }
